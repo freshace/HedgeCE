@@ -1,0 +1,766 @@
+movie_companies imdb_mc,title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_mii.info_type_id,=,112,imdb_mc.company_type_id,=,2#715
+movie_companies imdb_mc,title imdb_t#imdb_mc.movie_id=imdb_t.id#imdb_mc.company_type_id,=,2#1334883
+movie_companies imdb_mc,movie_info_idx imdb_mii#imdb_mc.movie_id=imdb_mii.movie_id#imdb_mc.company_type_id,=,2,imdb_mii.info_type_id,=,112#715
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_mii.info_type_id,=,112#250
+movie_companies imdb_mc,title imdb_t,movie_info_idx imdb_mii#imdb_mc.movie_id=imdb_t.id,imdb_t.id=imdb_mii.movie_id#imdb_mc.company_type_id,=,2,imdb_mii.info_type_id,=,112#715
+movie_companies imdb_mc,title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_mii.info_type_id,=,113,imdb_mc.company_type_id,=,2,imdb_t.production_year,>,2005,imdb_t.production_year,<,2010#9
+movie_companies imdb_mc,title imdb_t#imdb_mc.movie_id=imdb_t.id#imdb_mc.company_type_id,=,2,imdb_t.production_year,>,2005,imdb_t.production_year,<,2010#211875
+movie_companies imdb_mc,movie_info_idx imdb_mii#imdb_mc.movie_id=imdb_mii.movie_id#imdb_mc.company_type_id,=,2,imdb_mii.info_type_id,=,113#22
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2010,imdb_mii.info_type_id,=,113#3
+movie_companies imdb_mc,title imdb_t,movie_info_idx imdb_mii#imdb_mc.movie_id=imdb_t.id,imdb_t.id=imdb_mii.movie_id#imdb_mc.company_type_id,=,2,imdb_t.production_year,>,2005,imdb_t.production_year,<,2010,imdb_mii.info_type_id,=,113#9
+movie_companies imdb_mc,title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_mii.info_type_id,=,112,imdb_mc.company_type_id,=,2,imdb_t.production_year,>,2010#47
+movie_companies imdb_mc,title imdb_t#imdb_mc.movie_id=imdb_t.id#imdb_mc.company_type_id,=,2,imdb_t.production_year,>,2010#176197
+movie_companies imdb_mc,movie_info_idx imdb_mii#imdb_mc.movie_id=imdb_mii.movie_id#imdb_mc.company_type_id,=,2,imdb_mii.info_type_id,=,112#715
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2010,imdb_mii.info_type_id,=,112#12
+movie_companies imdb_mc,title imdb_t,movie_info_idx imdb_mii#imdb_mc.movie_id=imdb_t.id,imdb_t.id=imdb_mii.movie_id#imdb_mc.company_type_id,=,2,imdb_t.production_year,>,2010,imdb_mii.info_type_id,=,112#47
+movie_companies imdb_mc,title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_mii.info_type_id,=,113,imdb_mc.company_type_id,=,2,imdb_t.production_year,>,2000#16
+movie_companies imdb_mc,title imdb_t#imdb_mc.movie_id=imdb_t.id#imdb_mc.company_type_id,=,2,imdb_t.production_year,>,2000#620001
+movie_companies imdb_mc,movie_info_idx imdb_mii#imdb_mc.movie_id=imdb_mii.movie_id#imdb_mc.company_type_id,=,2,imdb_mii.info_type_id,=,113#22
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2000,imdb_mii.info_type_id,=,113#6
+movie_companies imdb_mc,title imdb_t,movie_info_idx imdb_mii#imdb_mc.movie_id=imdb_t.id,imdb_t.id=imdb_mii.movie_id#imdb_mc.company_type_id,=,2,imdb_t.production_year,>,2000,imdb_mii.info_type_id,=,113#16
+movie_companies imdb_mc,title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_mk.keyword_id,=,117#148552
+movie_companies imdb_mc,title imdb_t#imdb_mc.movie_id=imdb_t.id##2609129
+movie_companies imdb_mc,movie_keyword imdb_mk#imdb_mc.movie_id=imdb_mk.movie_id#imdb_mk.keyword_id,=,117#148552
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_mk.keyword_id,=,117#41840
+movie_companies imdb_mc,title imdb_t,movie_keyword imdb_mk#imdb_mc.movie_id=imdb_t.id,imdb_t.id=imdb_mk.movie_id#imdb_mk.keyword_id,=,117#148552
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2005#62682210
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2005#4922353
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2005#1253091
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id##235420310
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2005#62682210
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010#11990578
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2010#1726523
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010#299534
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id##235420310
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010#11990578
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,1990#157041539
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,1990#9092678
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,1990#2742670
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id##235420310
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,1990#157041539
+title imdb_t,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2005,imdb_mii.info_type_id,=,101#850677
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2005,imdb_mii.info_type_id,=,101#143567
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2005#1253091
+movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mii.movie_id=imdb_mk.movie_id#imdb_mii.info_type_id,=,101#3461792
+title imdb_t,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2005,imdb_mii.info_type_id,=,101#850677
+title imdb_t,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_mii.info_type_id,=,101#179616
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2010,imdb_mii.info_type_id,=,101#43838
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010#299534
+movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mii.movie_id=imdb_mk.movie_id#imdb_mii.info_type_id,=,101#3461792
+title imdb_t,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_mii.info_type_id,=,101#179616
+title imdb_t,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,1990,imdb_mii.info_type_id,=,101#2031666
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,1990,imdb_mii.info_type_id,=,101#303486
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,1990#2742670
+movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mii.movie_id=imdb_mk.movie_id#imdb_mii.info_type_id,=,101#3461792
+title imdb_t,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,1990,imdb_mii.info_type_id,=,101#2031666
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_mc.company_type_id,=,2#6333728
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2005#4922353
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_mc.company_type_id,=,2#450556
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mc.company_type_id,=,2#19468002
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_mc.company_type_id,=,2#6333728
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2010,imdb_mc.company_type_id,=,2#1931628
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2010#1726523
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2010,imdb_mc.company_type_id,=,2#176197
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mc.company_type_id,=,2#19468002
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2010,imdb_mc.company_type_id,=,2#1931628
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,1990,imdb_mc.company_type_id,=,2#12738511
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,1990#9092678
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,1990,imdb_mc.company_type_id,=,2#794787
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mc.company_type_id,=,2#19468002
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,1990,imdb_mc.company_type_id,=,2#12738511
+movie_keyword imdb_mk,title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2010,imdb_mk.keyword_id,=,8200#1224
+movie_keyword imdb_mk,title imdb_t#imdb_mk.movie_id=imdb_t.id#imdb_mk.keyword_id,=,8200,imdb_t.production_year,>,2010#11
+movie_keyword imdb_mk,cast_info imdb_ci#imdb_mk.movie_id=imdb_ci.movie_id#imdb_mk.keyword_id,=,8200#1242
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2010#5935230
+movie_keyword imdb_mk,title imdb_t,cast_info imdb_ci#imdb_mk.movie_id=imdb_t.id,imdb_t.id=imdb_ci.movie_id#imdb_mk.keyword_id,=,8200,imdb_t.production_year,>,2010#1224
+movie_keyword imdb_mk,title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2014#13221
+movie_keyword imdb_mk,title imdb_t#imdb_mk.movie_id=imdb_t.id#imdb_t.production_year,>,2014#1054
+movie_keyword imdb_mk,cast_info imdb_ci#imdb_mk.movie_id=imdb_ci.movie_id##215765477
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2014#3099
+movie_keyword imdb_mk,title imdb_t,cast_info imdb_ci#imdb_mk.movie_id=imdb_t.id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2014#13221
+movie_keyword imdb_mk,title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2014,imdb_mk.keyword_id,=,8200#33
+movie_keyword imdb_mk,title imdb_t#imdb_mk.movie_id=imdb_t.id#imdb_mk.keyword_id,=,8200,imdb_t.production_year,>,2014#2
+movie_keyword imdb_mk,cast_info imdb_ci#imdb_mk.movie_id=imdb_ci.movie_id#imdb_mk.keyword_id,=,8200#1242
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2014#3099
+movie_keyword imdb_mk,title imdb_t,cast_info imdb_ci#imdb_mk.movie_id=imdb_t.id,imdb_t.id=imdb_ci.movie_id#imdb_mk.keyword_id,=,8200,imdb_t.production_year,>,2014#33
+movie_keyword imdb_mk,title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_mk.keyword_id,=,8200#1224
+movie_keyword imdb_mk,title imdb_t#imdb_mk.movie_id=imdb_t.id#imdb_mk.keyword_id,=,8200,imdb_t.production_year,>,2000#11
+movie_keyword imdb_mk,cast_info imdb_ci#imdb_mk.movie_id=imdb_ci.movie_id#imdb_mk.keyword_id,=,8200#1242
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000#21334720
+movie_keyword imdb_mk,title imdb_t,cast_info imdb_ci#imdb_mk.movie_id=imdb_t.id,imdb_t.id=imdb_ci.movie_id#imdb_mk.keyword_id,=,8200,imdb_t.production_year,>,2000#1224
+movie_keyword imdb_mk,title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000#114182642
+movie_keyword imdb_mk,title imdb_t#imdb_mk.movie_id=imdb_t.id#imdb_t.production_year,>,2000#1970380
+movie_keyword imdb_mk,cast_info imdb_ci#imdb_mk.movie_id=imdb_ci.movie_id##215765477
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000#21334720
+movie_keyword imdb_mk,title imdb_t,cast_info imdb_ci#imdb_mk.movie_id=imdb_t.id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000#114182642
+cast_info imdb_ci,title imdb_t#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,1980,imdb_t.production_year,<,1995#4533382
+cast_info imdb_ci,title imdb_t#imdb_ci.movie_id=imdb_t.id#imdb_t.production_year,>,1980,imdb_t.production_year,<,1995#4533382
+cast_info imdb_ci,title imdb_t#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,1980,imdb_t.production_year,<,1984#695701
+cast_info imdb_ci,title imdb_t#imdb_ci.movie_id=imdb_t.id#imdb_t.production_year,>,1980,imdb_t.production_year,<,1984#695701
+cast_info imdb_ci,title imdb_t#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,1980,imdb_t.production_year,<,2010#21454165
+cast_info imdb_ci,title imdb_t#imdb_ci.movie_id=imdb_t.id#imdb_t.production_year,>,1980,imdb_t.production_year,<,2010#21454165
+cast_info imdb_ci,title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_ci.role_id,=,2#13355828
+cast_info imdb_ci,title imdb_t#imdb_ci.movie_id=imdb_t.id#imdb_ci.role_id,=,2#7451973
+cast_info imdb_ci,movie_companies imdb_mc#imdb_ci.movie_id=imdb_mc.movie_id#imdb_ci.role_id,=,2#13355828
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id##2609129
+cast_info imdb_ci,title imdb_t,movie_companies imdb_mc#imdb_ci.movie_id=imdb_t.id,imdb_t.id=imdb_mc.movie_id#imdb_ci.role_id,=,2#13355828
+cast_info imdb_ci,title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_ci.role_id,=,4#4450853
+cast_info imdb_ci,title imdb_t#imdb_ci.movie_id=imdb_t.id#imdb_ci.role_id,=,4#2728943
+cast_info imdb_ci,movie_companies imdb_mc#imdb_ci.movie_id=imdb_mc.movie_id#imdb_ci.role_id,=,4#4450853
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id##2609129
+cast_info imdb_ci,title imdb_t,movie_companies imdb_mc#imdb_ci.movie_id=imdb_t.id,imdb_t.id=imdb_mc.movie_id#imdb_ci.role_id,=,4#4450853
+cast_info imdb_ci,title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_ci.role_id,=,7#794591
+cast_info imdb_ci,title imdb_t#imdb_ci.movie_id=imdb_t.id#imdb_ci.role_id,=,7#276403
+cast_info imdb_ci,movie_companies imdb_mc#imdb_ci.movie_id=imdb_mc.movie_id#imdb_ci.role_id,=,7#794591
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id##2609129
+cast_info imdb_ci,title imdb_t,movie_companies imdb_mc#imdb_ci.movie_id=imdb_t.id,imdb_t.id=imdb_mc.movie_id#imdb_ci.role_id,=,7#794591
+cast_info imdb_ci,title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2015,imdb_ci.role_id,=,2#4893440
+cast_info imdb_ci,title imdb_t#imdb_ci.movie_id=imdb_t.id#imdb_ci.role_id,=,2,imdb_t.production_year,>,2005,imdb_t.production_year,<,2015#3211898
+cast_info imdb_ci,movie_companies imdb_mc#imdb_ci.movie_id=imdb_mc.movie_id#imdb_ci.role_id,=,2#13355828
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2015#828838
+cast_info imdb_ci,title imdb_t,movie_companies imdb_mc#imdb_ci.movie_id=imdb_t.id,imdb_t.id=imdb_mc.movie_id#imdb_ci.role_id,=,2,imdb_t.production_year,>,2005,imdb_t.production_year,<,2015#4893440
+cast_info imdb_ci,title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2007,imdb_t.production_year,<,2010,imdb_ci.role_id,=,2#1381288
+cast_info imdb_ci,title imdb_t#imdb_ci.movie_id=imdb_t.id#imdb_ci.role_id,=,2,imdb_t.production_year,>,2007,imdb_t.production_year,<,2010#882675
+cast_info imdb_ci,movie_companies imdb_mc#imdb_ci.movie_id=imdb_mc.movie_id#imdb_ci.role_id,=,2#13355828
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2007,imdb_t.production_year,<,2010#221088
+cast_info imdb_ci,title imdb_t,movie_companies imdb_mc#imdb_ci.movie_id=imdb_t.id,imdb_t.id=imdb_mc.movie_id#imdb_ci.role_id,=,2,imdb_t.production_year,>,2007,imdb_t.production_year,<,2010#1381288
+title imdb_t,cast_info imdb_ci,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2005,imdb_ci.role_id,=,1#8720023
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2005,imdb_ci.role_id,=,1#4864041
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005#829639
+cast_info imdb_ci,movie_companies imdb_mc#imdb_ci.movie_id=imdb_mc.movie_id#imdb_ci.role_id,=,1#27322258
+title imdb_t,cast_info imdb_ci,movie_companies imdb_mc#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_ci.role_id,=,1#8720023
+title imdb_t,cast_info imdb_ci,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2010,imdb_ci.role_id,=,1#2873214
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2010,imdb_ci.role_id,=,1#1759319
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2010#294635
+cast_info imdb_ci,movie_companies imdb_mc#imdb_ci.movie_id=imdb_mc.movie_id#imdb_ci.role_id,=,1#27322258
+title imdb_t,cast_info imdb_ci,movie_companies imdb_mc#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2010,imdb_ci.role_id,=,1#2873214
+title imdb_t,cast_info imdb_ci,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,1990#56965403
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,1990#26775477
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,1990#1508127
+cast_info imdb_ci,movie_companies imdb_mc#imdb_ci.movie_id=imdb_mc.movie_id##80274241
+title imdb_t,cast_info imdb_ci,movie_companies imdb_mc#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,1990#56965403
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2,imdb_t.production_year,>,1950,imdb_t.production_year,<,2000#7153
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,1950,imdb_t.production_year,<,2000,imdb_mk.keyword_id,=,398#5181
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,1950,imdb_t.production_year,<,2000,imdb_mc.company_type_id,=,2#511921
+movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mk.movie_id=imdb_mc.movie_id#imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#14102
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,1950,imdb_t.production_year,<,2000,imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#7153
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#14102
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_mk.keyword_id,=,398#10544
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_mc.company_type_id,=,2#1334883
+movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mk.movie_id=imdb_mc.movie_id#imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#14102
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#14102
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,1950#31339132
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,1950#3961736
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,1950#2229308
+movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mk.movie_id=imdb_mc.movie_id##34863638
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,1950#31339132
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_mii.info_type_id,=,101,imdb_mi.info_type_id,=,3,imdb_t.production_year,>,2005,imdb_t.production_year,<,2008,imdb_mc.company_type_id,=,2#75440
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2008,imdb_mi.info_type_id,=,3#107622
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2008,imdb_mii.info_type_id,=,101#39862
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2008,imdb_mc.company_type_id,=,2#97755
+movie_info imdb_mi,movie_info_idx imdb_mii#imdb_mi.movie_id=imdb_mii.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,101#546205
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,3,imdb_mc.company_type_id,=,2#1528236
+movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_mii.movie_id=imdb_mc.movie_id#imdb_mii.info_type_id,=,101,imdb_mc.company_type_id,=,2#584222
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2008,imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,101#45776
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2008,imdb_mi.info_type_id,=,3,imdb_mc.company_type_id,=,2#118187
+title imdb_t,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2008,imdb_mii.info_type_id,=,101,imdb_mc.company_type_id,=,2#52944
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,101,imdb_mc.company_type_id,=,2#815636
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mii.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2008,imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,101,imdb_mc.company_type_id,=,2#75440
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_mii.info_type_id,=,113,imdb_mi.info_type_id,=,105#72
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_mi.info_type_id,=,105#121863
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_mii.info_type_id,=,113#10
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id##2609129
+movie_info imdb_mi,movie_info_idx imdb_mii#imdb_mi.movie_id=imdb_mii.movie_id#imdb_mi.info_type_id,=,105,imdb_mii.info_type_id,=,113#4
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,105#360355
+movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_mii.movie_id=imdb_mc.movie_id#imdb_mii.info_type_id,=,113#120
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_mi.info_type_id,=,105,imdb_mii.info_type_id,=,113#4
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_mi.info_type_id,=,105#360355
+title imdb_t,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_mii.info_type_id,=,113#120
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,105,imdb_mii.info_type_id,=,113#72
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_mi.info_type_id,=,105,imdb_mii.info_type_id,=,113#72
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_mii.info_type_id,=,101,imdb_mi.info_type_id,=,3,imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mc.company_type_id,=,2#305691
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mi.info_type_id,=,3#435634
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mii.info_type_id,=,101#157251
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mc.company_type_id,=,2#381320
+movie_info imdb_mi,movie_info_idx imdb_mii#imdb_mi.movie_id=imdb_mii.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,101#546205
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,3,imdb_mc.company_type_id,=,2#1528236
+movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_mii.movie_id=imdb_mc.movie_id#imdb_mii.info_type_id,=,101,imdb_mc.company_type_id,=,2#584222
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,101#185501
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mi.info_type_id,=,3,imdb_mc.company_type_id,=,2#474153
+title imdb_t,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mii.info_type_id,=,101,imdb_mc.company_type_id,=,2#207561
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,101,imdb_mc.company_type_id,=,2#815636
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,101,imdb_mc.company_type_id,=,2#305691
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,movie_info_idx imdb_mii#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.kind_id,=,1,imdb_mc.company_type_id,=,2,imdb_mii.info_type_id,=,101,imdb_mi.info_type_id,=,16#1919495
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.kind_id,=,1,imdb_mi.info_type_id,=,16#1083597
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.kind_id,=,1,imdb_mc.company_type_id,=,2#640620
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.kind_id,=,1,imdb_mii.info_type_id,=,101#209880
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,16,imdb_mc.company_type_id,=,2#3243070
+movie_info imdb_mi,movie_info_idx imdb_mii#imdb_mi.movie_id=imdb_mii.movie_id#imdb_mi.info_type_id,=,16,imdb_mii.info_type_id,=,101#1118984
+movie_companies imdb_mc,movie_info_idx imdb_mii#imdb_mc.movie_id=imdb_mii.movie_id#imdb_mc.company_type_id,=,2,imdb_mii.info_type_id,=,101#584222
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.kind_id,=,1,imdb_mi.info_type_id,=,16,imdb_mc.company_type_id,=,2#2250196
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.kind_id,=,1,imdb_mi.info_type_id,=,16,imdb_mii.info_type_id,=,101#724731
+title imdb_t,movie_companies imdb_mc,movie_info_idx imdb_mii#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.kind_id,=,1,imdb_mc.company_type_id,=,2,imdb_mii.info_type_id,=,101#302610
+movie_info imdb_mi,movie_companies imdb_mc,movie_info_idx imdb_mii#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_mii.movie_id#imdb_mi.info_type_id,=,16,imdb_mc.company_type_id,=,2,imdb_mii.info_type_id,=,101#2504990
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,movie_info_idx imdb_mii#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.kind_id,=,1,imdb_mi.info_type_id,=,16,imdb_mc.company_type_id,=,2,imdb_mii.info_type_id,=,101#1919495
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2010,imdb_t.kind_id,=,1,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#150780
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2010,imdb_t.kind_id,=,1,imdb_mi.info_type_id,=,8#108646
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2010,imdb_t.kind_id,=,1,imdb_mii.info_type_id,=,101#17526
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_t.kind_id,=,1#164339
+movie_info imdb_mi,movie_info_idx imdb_mii#imdb_mi.movie_id=imdb_mii.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#424997
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,8#5076091
+movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mii.movie_id=imdb_mk.movie_id#imdb_mii.info_type_id,=,101#3461792
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2010,imdb_t.kind_id,=,1,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#20716
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_t.kind_id,=,1,imdb_mi.info_type_id,=,8#209492
+title imdb_t,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_t.kind_id,=,1,imdb_mii.info_type_id,=,101#110975
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#4168677
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mii.movie_id#imdb_t.production_year,>,2010,imdb_t.kind_id,=,1,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#150780
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.kind_id,=,1,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#3243247
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.kind_id,=,1,imdb_mi.info_type_id,=,8#705350
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.kind_id,=,1,imdb_mii.info_type_id,=,101#209880
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.kind_id,=,1#2886675
+movie_info imdb_mi,movie_info_idx imdb_mii#imdb_mi.movie_id=imdb_mii.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#424997
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,8#5076091
+movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mii.movie_id=imdb_mk.movie_id#imdb_mii.info_type_id,=,101#3461792
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.kind_id,=,1,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#238948
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.kind_id,=,1,imdb_mi.info_type_id,=,8#3643079
+title imdb_t,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.kind_id,=,1,imdb_mii.info_type_id,=,101#2503305
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#4168677
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.kind_id,=,1,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#3243247
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2005,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#1043763
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2005,imdb_mi.info_type_id,=,8#455223
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2005,imdb_mii.info_type_id,=,101#143567
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2005#1253091
+movie_info imdb_mi,movie_info_idx imdb_mii#imdb_mi.movie_id=imdb_mii.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#424997
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,8#5076091
+movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mii.movie_id=imdb_mk.movie_id#imdb_mii.info_type_id,=,101#3461792
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2005,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#125530
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2005,imdb_mi.info_type_id,=,8#1384108
+title imdb_t,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2005,imdb_mii.info_type_id,=,101#850677
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#4168677
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2005,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#1043763
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_mi.info_type_id,=,16,imdb_t.production_year,>,2000#512575801
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,16#1798330
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000#1170186
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000#1970380
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,16#10905021
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16#36413233
+movie_companies imdb_mc,movie_keyword imdb_mk#imdb_mc.movie_id=imdb_mk.movie_id##34863638
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,16#6621484
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,16#21795195
+title imdb_t,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000#16657594
+movie_info imdb_mi,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16#753818881
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,16#512575801
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_mi.info_type_id,=,16,imdb_t.production_year,>,2005,imdb_t.production_year,<,2010#206778521
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2010,imdb_mi.info_type_id,=,16#669960
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2010#420388
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2010#777213
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,16#10905021
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16#36413233
+movie_companies imdb_mc,movie_keyword imdb_mk#imdb_mc.movie_id=imdb_mk.movie_id##34863638
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2010,imdb_mi.info_type_id,=,16#2557971
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2010,imdb_mi.info_type_id,=,16#8542397
+title imdb_t,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2010#6670791
+movie_info imdb_mi,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16#753818881
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2010,imdb_mi.info_type_id,=,16#206778521
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_mi.info_type_id,=,16,imdb_t.production_year,>,1990#625302823
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,1990,imdb_mi.info_type_id,=,16#2220025
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,1990#1508127
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,1990#2742670
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,16#10905021
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16#36413233
+movie_companies imdb_mc,movie_keyword imdb_mk#imdb_mc.movie_id=imdb_mk.movie_id##34863638
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,1990,imdb_mi.info_type_id,=,16#8193781
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,1990,imdb_mi.info_type_id,=,16#27653388
+title imdb_t,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,1990#22579666
+movie_info imdb_mi,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16#753818881
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,1990,imdb_mi.info_type_id,=,16#625302823
+cast_info imdb_ci,title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_mk.keyword_id,=,117#7796926
+cast_info imdb_ci,title imdb_t#imdb_ci.movie_id=imdb_t.id##36244344
+cast_info imdb_ci,movie_keyword imdb_mk#imdb_ci.movie_id=imdb_mk.movie_id#imdb_mk.keyword_id,=,117#1038393
+cast_info imdb_ci,movie_companies imdb_mc#imdb_ci.movie_id=imdb_mc.movie_id##80274241
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_mk.keyword_id,=,117#41840
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id##2609129
+movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mk.movie_id=imdb_mc.movie_id#imdb_mk.keyword_id,=,117#148552
+cast_info imdb_ci,title imdb_t,movie_keyword imdb_mk#imdb_ci.movie_id=imdb_t.id,imdb_t.id=imdb_mk.movie_id#imdb_mk.keyword_id,=,117#1038393
+cast_info imdb_ci,title imdb_t,movie_companies imdb_mc#imdb_ci.movie_id=imdb_t.id,imdb_t.id=imdb_mc.movie_id##80274241
+cast_info imdb_ci,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_ci.movie_id=imdb_mk.movie_id,imdb_ci.movie_id=imdb_mc.movie_id#imdb_mk.keyword_id,=,117#7796926
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_mk.keyword_id,=,117#148552
+cast_info imdb_ci,title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_ci.movie_id=imdb_t.id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_mk.keyword_id,=,117#7796926
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_mi.info_type_id,=,105,imdb_mii.info_type_id,=,100#1831108
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_mi.info_type_id,=,105#121863
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_mii.info_type_id,=,100#459925
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id##36244344
+movie_info imdb_mi,movie_info_idx imdb_mii#imdb_mi.movie_id=imdb_mii.movie_id#imdb_mi.info_type_id,=,105,imdb_mii.info_type_id,=,100#45431
+movie_info imdb_mi,cast_info imdb_ci#imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,105#2766914
+movie_info_idx imdb_mii,cast_info imdb_ci#imdb_mii.movie_id=imdb_ci.movie_id#imdb_mii.info_type_id,=,100#13626495
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_mi.info_type_id,=,105,imdb_mii.info_type_id,=,100#45431
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_mi.info_type_id,=,105#2766914
+title imdb_t,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_mii.info_type_id,=,100#13626495
+movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,105,imdb_mii.info_type_id,=,100#1831108
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mii.movie_id#imdb_mi.info_type_id,=,105,imdb_mii.info_type_id,=,100#1831108
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,101,imdb_t.production_year,>,2008,imdb_t.production_year,<,2014#2936093
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2008,imdb_t.production_year,<,2014,imdb_mi.info_type_id,=,3#457047
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2008,imdb_t.production_year,<,2014,imdb_mii.info_type_id,=,101#84173
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2008,imdb_t.production_year,<,2014#10385830
+movie_info imdb_mi,movie_info_idx imdb_mii#imdb_mi.movie_id=imdb_mii.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,101#546205
+movie_info imdb_mi,cast_info imdb_ci#imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,3#26038298
+movie_info_idx imdb_mii,cast_info imdb_ci#imdb_mii.movie_id=imdb_ci.movie_id#imdb_mii.info_type_id,=,101#13626495
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2008,imdb_t.production_year,<,2014,imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,101#96377
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2008,imdb_t.production_year,<,2014,imdb_mi.info_type_id,=,3#7290341
+title imdb_t,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2008,imdb_t.production_year,<,2014,imdb_mii.info_type_id,=,101#2840669
+movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,101#16461908
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2008,imdb_t.production_year,<,2014,imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,101#2936093
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#16461908
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_mi.info_type_id,=,3#1533909
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_mii.info_type_id,=,100#459925
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id##36244344
+movie_info imdb_mi,movie_info_idx imdb_mii#imdb_mi.movie_id=imdb_mii.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#546205
+movie_info imdb_mi,cast_info imdb_ci#imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,3#26038298
+movie_info_idx imdb_mii,cast_info imdb_ci#imdb_mii.movie_id=imdb_ci.movie_id#imdb_mii.info_type_id,=,100#13626495
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#546205
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_mi.info_type_id,=,3#26038298
+title imdb_t,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_mii.info_type_id,=,100#13626495
+movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#16461908
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#16461908
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_ci.role_id,=,2,imdb_mi.info_type_id,=,16,imdb_t.production_year,>,2005,imdb_t.production_year,<,2009#24675801
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2009,imdb_mi.info_type_id,=,16#495374
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2009#305063
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2009,imdb_ci.role_id,=,2#1191990
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,16#10905021
+movie_info imdb_mi,cast_info imdb_ci#imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#14802622
+movie_companies imdb_mc,cast_info imdb_ci#imdb_mc.movie_id=imdb_ci.movie_id#imdb_ci.role_id,=,2#13355828
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2009,imdb_mi.info_type_id,=,16#1816973
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2009,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#2647115
+title imdb_t,movie_companies imdb_mc,cast_info imdb_ci#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2009,imdb_ci.role_id,=,2#1837455
+movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#132317651
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_t.production_year,<,2009,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#24675801
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_ci.role_id,=,2,imdb_mi.info_type_id,=,16#132317651
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_mi.info_type_id,=,16#3036719
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id##2609129
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_ci.role_id,=,2#7451973
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,16#10905021
+movie_info imdb_mi,cast_info imdb_ci#imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#14802622
+movie_companies imdb_mc,cast_info imdb_ci#imdb_mc.movie_id=imdb_ci.movie_id#imdb_ci.role_id,=,2#13355828
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_mi.info_type_id,=,16#10905021
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#14802622
+title imdb_t,movie_companies imdb_mc,cast_info imdb_ci#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_ci.role_id,=,2#13355828
+movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#132317651
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#132317651
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_ci.role_id,=,2,imdb_mi.info_type_id,=,16,imdb_t.production_year,>,2000#90649862
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,16#1798330
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000#1170186
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_ci.role_id,=,2#4402268
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,16#10905021
+movie_info imdb_mi,cast_info imdb_ci#imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#14802622
+movie_companies imdb_mc,cast_info imdb_ci#imdb_mc.movie_id=imdb_ci.movie_id#imdb_ci.role_id,=,2#13355828
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,16#6621484
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#9273829
+title imdb_t,movie_companies imdb_mc,cast_info imdb_ci#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_ci.role_id,=,2#6991479
+movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#132317651
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#90649862
+title imdb_t,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,1950,imdb_t.kind_id,=,1#151179813
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,1950,imdb_t.kind_id,=,1#8852321
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,1950,imdb_t.kind_id,=,1#2343162
+cast_info imdb_ci,movie_keyword imdb_mk#imdb_ci.movie_id=imdb_mk.movie_id##215765477
+title imdb_t,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,1950,imdb_t.kind_id,=,1#151179813
+title imdb_t,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_t.kind_id,=,1#84217062
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_t.kind_id,=,1#4911717
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_t.kind_id,=,1#1053171
+cast_info imdb_ci,movie_keyword imdb_mk#imdb_ci.movie_id=imdb_mk.movie_id##215765477
+title imdb_t,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_t.kind_id,=,1#84217062
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc,movie_info imdb_mi#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mi.movie_id#imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2,imdb_t.production_year,>,1950,imdb_t.production_year,<,2000#333474
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,1950,imdb_t.production_year,<,2000,imdb_mk.keyword_id,=,398#5181
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,1950,imdb_t.production_year,<,2000,imdb_mc.company_type_id,=,2#511921
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,1950,imdb_t.production_year,<,2000#5528038
+movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mk.movie_id=imdb_mc.movie_id#imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#14102
+movie_keyword imdb_mk,movie_info imdb_mi#imdb_mk.movie_id=imdb_mi.movie_id#imdb_mk.keyword_id,=,398#327572
+movie_companies imdb_mc,movie_info imdb_mi#imdb_mc.movie_id=imdb_mi.movie_id#imdb_mc.company_type_id,=,2#19468002
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,1950,imdb_t.production_year,<,2000,imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#7153
+title imdb_t,movie_keyword imdb_mk,movie_info imdb_mi#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,1950,imdb_t.production_year,<,2000,imdb_mk.keyword_id,=,398#169531
+title imdb_t,movie_companies imdb_mc,movie_info imdb_mi#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,1950,imdb_t.production_year,<,2000,imdb_mc.company_type_id,=,2#7274879
+movie_keyword imdb_mk,movie_companies imdb_mc,movie_info imdb_mi#imdb_mk.movie_id=imdb_mc.movie_id,imdb_mk.movie_id=imdb_mi.movie_id#imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#777546
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc,movie_info imdb_mi#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,1950,imdb_t.production_year,<,2000,imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#333474
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc,movie_info imdb_mi#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mi.movie_id#imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2,imdb_t.production_year,>,2000,imdb_t.production_year,<,2010#307213
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mk.keyword_id,=,398#2699
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mc.company_type_id,=,2#381320
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010#4558882
+movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mk.movie_id=imdb_mc.movie_id#imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#14102
+movie_keyword imdb_mk,movie_info imdb_mi#imdb_mk.movie_id=imdb_mi.movie_id#imdb_mk.keyword_id,=,398#327572
+movie_companies imdb_mc,movie_info imdb_mi#imdb_mc.movie_id=imdb_mi.movie_id#imdb_mc.company_type_id,=,2#19468002
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#3411
+title imdb_t,movie_keyword imdb_mk,movie_info imdb_mi#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mk.keyword_id,=,398#95564
+title imdb_t,movie_companies imdb_mc,movie_info imdb_mi#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mc.company_type_id,=,2#6872379
+movie_keyword imdb_mk,movie_companies imdb_mc,movie_info imdb_mi#imdb_mk.movie_id=imdb_mc.movie_id,imdb_mk.movie_id=imdb_mi.movie_id#imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#777546
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc,movie_info imdb_mi#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#307213
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc,movie_info imdb_mi#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mi.movie_id#imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2,imdb_t.production_year,>,1950,imdb_t.production_year,<,2010#658557
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,1950,imdb_t.production_year,<,2010,imdb_mk.keyword_id,=,398#8209
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,1950,imdb_t.production_year,<,2010,imdb_mc.company_type_id,=,2#917428
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,1950,imdb_t.production_year,<,2010#10383437
+movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mk.movie_id=imdb_mc.movie_id#imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#14102
+movie_keyword imdb_mk,movie_info imdb_mi#imdb_mk.movie_id=imdb_mi.movie_id#imdb_mk.keyword_id,=,398#327572
+movie_companies imdb_mc,movie_info imdb_mi#imdb_mc.movie_id=imdb_mi.movie_id#imdb_mc.company_type_id,=,2#19468002
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,1950,imdb_t.production_year,<,2010,imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#10936
+title imdb_t,movie_keyword imdb_mk,movie_info imdb_mi#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,1950,imdb_t.production_year,<,2010,imdb_mk.keyword_id,=,398#272734
+title imdb_t,movie_companies imdb_mc,movie_info imdb_mi#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,1950,imdb_t.production_year,<,2010,imdb_mc.company_type_id,=,2#14623457
+movie_keyword imdb_mk,movie_companies imdb_mc,movie_info imdb_mi#imdb_mk.movie_id=imdb_mc.movie_id,imdb_mk.movie_id=imdb_mi.movie_id#imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#777546
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc,movie_info imdb_mi#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,1950,imdb_t.production_year,<,2010,imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#658557
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2008,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#8275169
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2008,imdb_mi.info_type_id,=,8#296199
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2008,imdb_mii.info_type_id,=,101#84174
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2008#684042
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2008#524576
+movie_info imdb_mi,movie_info_idx imdb_mii#imdb_mi.movie_id=imdb_mii.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#424997
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,8#5076091
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,8#2565724
+movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mii.movie_id=imdb_mk.movie_id#imdb_mii.info_type_id,=,101#3461792
+movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_mii.movie_id=imdb_mc.movie_id#imdb_mii.info_type_id,=,101#1354883
+movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mk.movie_id=imdb_mc.movie_id##34863638
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2008,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#71285
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2008,imdb_mi.info_type_id,=,8#731643
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2008,imdb_mi.info_type_id,=,8#494243
+title imdb_t,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2008,imdb_mii.info_type_id,=,101#447627
+title imdb_t,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2008,imdb_mii.info_type_id,=,101#248594
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2008#5553478
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#4168677
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#1582553
+movie_info imdb_mi,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mk.movie_id,imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,8#50645370
+movie_info_idx imdb_mii,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mii.movie_id=imdb_mk.movie_id,imdb_mk.movie_id=imdb_mc.movie_id#imdb_mii.info_type_id,=,101#33227886
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2008,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#532005
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2008,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#289007
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2008,imdb_mi.info_type_id,=,8#8559047
+title imdb_t,movie_info_idx imdb_mii,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2008,imdb_mii.info_type_id,=,101#5265503
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mk.movie_id,imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#49077237
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2008,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#8275169
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2009,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#5060606
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2009,imdb_mi.info_type_id,=,8#233592
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2009,imdb_mii.info_type_id,=,101#64063
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2009#475878
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2009#409251
+movie_info imdb_mi,movie_info_idx imdb_mii#imdb_mi.movie_id=imdb_mii.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#424997
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,8#5076091
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,8#2565724
+movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mii.movie_id=imdb_mk.movie_id#imdb_mii.info_type_id,=,101#3461792
+movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_mii.movie_id=imdb_mc.movie_id#imdb_mii.info_type_id,=,101#1354883
+movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mk.movie_id=imdb_mc.movie_id##34863638
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2009,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#53013
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2009,imdb_mi.info_type_id,=,8#488089
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2009,imdb_mi.info_type_id,=,8#374517
+title imdb_t,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2009,imdb_mii.info_type_id,=,101#305628
+title imdb_t,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2009,imdb_mii.info_type_id,=,101#183850
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2009#3655294
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#4168677
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#1582553
+movie_info imdb_mi,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mk.movie_id,imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,8#50645370
+movie_info_idx imdb_mii,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mii.movie_id=imdb_mk.movie_id,imdb_mk.movie_id=imdb_mc.movie_id#imdb_mii.info_type_id,=,101#33227886
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2009,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#346794
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2009,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#208040
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2009,imdb_mi.info_type_id,=,8#5280948
+title imdb_t,movie_info_idx imdb_mii,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2009,imdb_mii.info_type_id,=,101#3432100
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mk.movie_id,imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#49077237
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2009,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#5060606
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_ci.role_id,=,2,imdb_mi.info_type_id,=,16,imdb_t.production_year,>,2010#1352809555
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,16#436548
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2010#294635
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2010,imdb_ci.role_id,=,2#1127791
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010#299534
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,16#10905021
+movie_info imdb_mi,cast_info imdb_ci#imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#14802622
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16#36413233
+movie_companies imdb_mc,cast_info imdb_ci#imdb_mc.movie_id=imdb_ci.movie_id#imdb_ci.role_id,=,2#13355828
+movie_companies imdb_mc,movie_keyword imdb_mk#imdb_mc.movie_id=imdb_mk.movie_id##34863638
+cast_info imdb_ci,movie_keyword imdb_mk#imdb_ci.movie_id=imdb_mk.movie_id#imdb_ci.role_id,=,2#35805959
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,16#1258211
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#1984439
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,16#2742272
+title imdb_t,movie_companies imdb_mc,cast_info imdb_ci#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2010,imdb_ci.role_id,=,2#1637102
+title imdb_t,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010#2116623
+title imdb_t,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_ci.role_id,=,2#2583747
+movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#132317651
+movie_info imdb_mi,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16#753818881
+movie_info imdb_mi,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_ci.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#540412309
+movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mc.movie_id=imdb_ci.movie_id,imdb_mc.movie_id=imdb_mk.movie_id#imdb_ci.role_id,=,2#434306424
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#17669965
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,16#67597282
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#50166855
+title imdb_t,movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_ci.role_id,=,2#32897373
+movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_ci.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#12882774489
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#1352809555
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_ci.role_id,=,2,imdb_mi.info_type_id,=,16,imdb_t.production_year,>,2010,imdb_mc.company_id,=,22956#191935
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,16#436548
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2010,imdb_mc.company_id,=,22956#37
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2010,imdb_ci.role_id,=,2#1127791
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010#299534
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,16,imdb_mc.company_id,=,22956#1680
+movie_info imdb_mi,cast_info imdb_ci#imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#14802622
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16#36413233
+movie_companies imdb_mc,cast_info imdb_ci#imdb_mc.movie_id=imdb_ci.movie_id#imdb_mc.company_id,=,22956,imdb_ci.role_id,=,2#339
+movie_companies imdb_mc,movie_keyword imdb_mk#imdb_mc.movie_id=imdb_mk.movie_id#imdb_mc.company_id,=,22956#2756
+cast_info imdb_ci,movie_keyword imdb_mk#imdb_ci.movie_id=imdb_mk.movie_id#imdb_ci.role_id,=,2#35805959
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,16,imdb_mc.company_id,=,22956#430
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#1984439
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,16#2742272
+title imdb_t,movie_companies imdb_mc,cast_info imdb_ci#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2010,imdb_mc.company_id,=,22956,imdb_ci.role_id,=,2#86
+title imdb_t,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_mc.company_id,=,22956#449
+title imdb_t,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_ci.role_id,=,2#2583747
+movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,16,imdb_mc.company_id,=,22956,imdb_ci.role_id,=,2#13040
+movie_info imdb_mi,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16,imdb_mc.company_id,=,22956#133709
+movie_info imdb_mi,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_ci.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#540412309
+movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mc.movie_id=imdb_ci.movie_id,imdb_mc.movie_id=imdb_mk.movie_id#imdb_mc.company_id,=,22956,imdb_ci.role_id,=,2#20207
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,16,imdb_mc.company_id,=,22956,imdb_ci.role_id,=,2#2967
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,16,imdb_mc.company_id,=,22956#21091
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#50166855
+title imdb_t,movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_mc.company_id,=,22956,imdb_ci.role_id,=,2#3340
+movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_ci.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16,imdb_mc.company_id,=,22956,imdb_ci.role_id,=,2#1135407
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,16,imdb_mc.company_id,=,22956,imdb_ci.role_id,=,2#191935
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_ci.role_id,=,2,imdb_mi.info_type_id,=,16,imdb_t.production_year,>,2000#9537310863
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,16#1798330
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000#1170186
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_ci.role_id,=,2#4402268
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000#1970380
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,16#10905021
+movie_info imdb_mi,cast_info imdb_ci#imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#14802622
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16#36413233
+movie_companies imdb_mc,cast_info imdb_ci#imdb_mc.movie_id=imdb_ci.movie_id#imdb_ci.role_id,=,2#13355828
+movie_companies imdb_mc,movie_keyword imdb_mk#imdb_mc.movie_id=imdb_mk.movie_id##34863638
+cast_info imdb_ci,movie_keyword imdb_mk#imdb_ci.movie_id=imdb_mk.movie_id#imdb_ci.role_id,=,2#35805959
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,16#6621484
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#9273829
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,16#21795195
+title imdb_t,movie_companies imdb_mc,cast_info imdb_ci#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_ci.role_id,=,2#6991479
+title imdb_t,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000#16657594
+title imdb_t,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_ci.role_id,=,2#18054021
+movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#132317651
+movie_info imdb_mi,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16#753818881
+movie_info imdb_mi,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_ci.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#540412309
+movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mc.movie_id=imdb_ci.movie_id,imdb_mc.movie_id=imdb_mk.movie_id#imdb_ci.role_id,=,2#434306424
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#90649862
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,16#512575801
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#365166393
+title imdb_t,movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_ci.role_id,=,2#251883732
+movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_ci.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#12882774489
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#9537310863
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#492943940
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_mi.info_type_id,=,3#1533909
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_mii.info_type_id,=,100#459925
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id##36244344
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id##4523930
+movie_info imdb_mi,movie_info_idx imdb_mii#imdb_mi.movie_id=imdb_mii.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#546205
+movie_info imdb_mi,cast_info imdb_ci#imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,3#26038298
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,3#8855087
+movie_info_idx imdb_mii,cast_info imdb_ci#imdb_mii.movie_id=imdb_ci.movie_id#imdb_mii.info_type_id,=,100#13626495
+movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mii.movie_id=imdb_mk.movie_id#imdb_mii.info_type_id,=,100#3461792
+cast_info imdb_ci,movie_keyword imdb_mk#imdb_ci.movie_id=imdb_mk.movie_id##215765477
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#546205
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_mi.info_type_id,=,3#26038298
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_mi.info_type_id,=,3#8855087
+title imdb_t,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_mii.info_type_id,=,100#13626495
+title imdb_t,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_mii.info_type_id,=,100#3461792
+title imdb_t,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id##215765477
+movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#16461908
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#7567972
+movie_info imdb_mi,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_ci.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,3#510924327
+movie_info_idx imdb_mii,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mii.movie_id=imdb_ci.movie_id,imdb_mii.movie_id=imdb_mk.movie_id#imdb_mii.info_type_id,=,100#200542501
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#16461908
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#7567972
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_mi.info_type_id,=,3#510924327
+title imdb_t,movie_info_idx imdb_mii,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_mii.info_type_id,=,100#200542501
+movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_ci.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#492943940
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#492943940
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100,imdb_t.production_year,>,2010#32355583
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,3#276630
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2010,imdb_mii.info_type_id,=,100#43838
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2010#5935230
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010#299534
+movie_info imdb_mi,movie_info_idx imdb_mii#imdb_mi.movie_id=imdb_mii.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#546205
+movie_info imdb_mi,cast_info imdb_ci#imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,3#26038298
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,3#8855087
+movie_info_idx imdb_mii,cast_info imdb_ci#imdb_mii.movie_id=imdb_ci.movie_id#imdb_mii.info_type_id,=,100#13626495
+movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mii.movie_id=imdb_mk.movie_id#imdb_mii.info_type_id,=,100#3461792
+cast_info imdb_ci,movie_keyword imdb_mk#imdb_ci.movie_id=imdb_mk.movie_id##215765477
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#46654
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,3#4308755
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,3#464073
+title imdb_t,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2010,imdb_mii.info_type_id,=,100#1490360
+title imdb_t,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_mii.info_type_id,=,100#179616
+title imdb_t,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010#17278181
+movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#16461908
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#7567972
+movie_info imdb_mi,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_ci.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,3#510924327
+movie_info_idx imdb_mii,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mii.movie_id=imdb_ci.movie_id,imdb_mii.movie_id=imdb_mk.movie_id#imdb_mii.info_type_id,=,100#200542501
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mii.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#1436245
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mii.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#306625
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_mi.movie_id=imdb_ci.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,3#35755063
+title imdb_t,movie_info_idx imdb_mii,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2010,imdb_mii.info_type_id,=,100#14791511
+movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_ci.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#492943940
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2010,imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#32355583
+title imdb_t,cast_info imdb_ci,movie_keyword imdb_mk,movie_info_idx imdb_mii#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2000,imdb_t.kind_id,=,1,imdb_mii.info_type_id,=,101#81495003
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_t.kind_id,=,1#4911717
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_t.kind_id,=,1#1053171
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2000,imdb_t.kind_id,=,1,imdb_mii.info_type_id,=,101#86572
+cast_info imdb_ci,movie_keyword imdb_mk#imdb_ci.movie_id=imdb_mk.movie_id##215765477
+cast_info imdb_ci,movie_info_idx imdb_mii#imdb_ci.movie_id=imdb_mii.movie_id#imdb_mii.info_type_id,=,101#13626495
+movie_keyword imdb_mk,movie_info_idx imdb_mii#imdb_mk.movie_id=imdb_mii.movie_id#imdb_mii.info_type_id,=,101#3461792
+title imdb_t,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_t.kind_id,=,1#84217062
+title imdb_t,cast_info imdb_ci,movie_info_idx imdb_mii#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2000,imdb_t.kind_id,=,1,imdb_mii.info_type_id,=,101#2693690
+title imdb_t,movie_keyword imdb_mk,movie_info_idx imdb_mii#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2000,imdb_t.kind_id,=,1,imdb_mii.info_type_id,=,101#897347
+cast_info imdb_ci,movie_keyword imdb_mk,movie_info_idx imdb_mii#imdb_ci.movie_id=imdb_mk.movie_id,imdb_mk.movie_id=imdb_mii.movie_id#imdb_mii.info_type_id,=,101#200542501
+title imdb_t,cast_info imdb_ci,movie_keyword imdb_mk,movie_info_idx imdb_mii#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2000,imdb_t.kind_id,=,1,imdb_mii.info_type_id,=,101#81495003
+title imdb_t,cast_info imdb_ci,movie_keyword imdb_mk,movie_info_idx imdb_mii#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2005,imdb_t.kind_id,=,1,imdb_mii.info_type_id,=,101#51282842
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2005,imdb_t.kind_id,=,1#3785589
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2005,imdb_t.kind_id,=,1#682355
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2005,imdb_t.kind_id,=,1,imdb_mii.info_type_id,=,101#58024
+cast_info imdb_ci,movie_keyword imdb_mk#imdb_ci.movie_id=imdb_mk.movie_id##215765477
+cast_info imdb_ci,movie_info_idx imdb_mii#imdb_ci.movie_id=imdb_mii.movie_id#imdb_mii.info_type_id,=,101#13626495
+movie_keyword imdb_mk,movie_info_idx imdb_mii#imdb_mk.movie_id=imdb_mii.movie_id#imdb_mii.info_type_id,=,101#3461792
+title imdb_t,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2005,imdb_t.kind_id,=,1#53765709
+title imdb_t,cast_info imdb_ci,movie_info_idx imdb_mii#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2005,imdb_t.kind_id,=,1,imdb_mii.info_type_id,=,101#1839592
+title imdb_t,movie_keyword imdb_mk,movie_info_idx imdb_mii#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2005,imdb_t.kind_id,=,1,imdb_mii.info_type_id,=,101#547364
+cast_info imdb_ci,movie_keyword imdb_mk,movie_info_idx imdb_mii#imdb_ci.movie_id=imdb_mk.movie_id,imdb_mk.movie_id=imdb_mii.movie_id#imdb_mii.info_type_id,=,101#200542501
+title imdb_t,cast_info imdb_ci,movie_keyword imdb_mk,movie_info_idx imdb_mii#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2005,imdb_t.kind_id,=,1,imdb_mii.info_type_id,=,101#51282842
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc,movie_info imdb_mi#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mi.movie_id#imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2,imdb_t.production_year,=,1998#19006
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,=,1998,imdb_mk.keyword_id,=,398#271
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,=,1998,imdb_mc.company_type_id,=,2#20455
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,=,1998#250661
+movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mk.movie_id=imdb_mc.movie_id#imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#14102
+movie_keyword imdb_mk,movie_info imdb_mi#imdb_mk.movie_id=imdb_mi.movie_id#imdb_mk.keyword_id,=,398#327572
+movie_companies imdb_mc,movie_info imdb_mi#imdb_mc.movie_id=imdb_mi.movie_id#imdb_mc.company_type_id,=,2#19468002
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,=,1998,imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#372
+title imdb_t,movie_keyword imdb_mk,movie_info imdb_mi#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,=,1998,imdb_mk.keyword_id,=,398#8543
+title imdb_t,movie_companies imdb_mc,movie_info imdb_mi#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,=,1998,imdb_mc.company_type_id,=,2#370041
+movie_keyword imdb_mk,movie_companies imdb_mc,movie_info imdb_mi#imdb_mk.movie_id=imdb_mc.movie_id,imdb_mk.movie_id=imdb_mi.movie_id#imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#777546
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc,movie_info imdb_mi#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,=,1998,imdb_mk.keyword_id,=,398,imdb_mc.company_type_id,=,2#19006
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#26718423
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,8#641527
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2000,imdb_mii.info_type_id,=,101#221314
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000#1970380
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000#1170186
+movie_info imdb_mi,movie_info_idx imdb_mii#imdb_mi.movie_id=imdb_mii.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#424997
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,8#5076091
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,8#2565724
+movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mii.movie_id=imdb_mk.movie_id#imdb_mii.info_type_id,=,101#3461792
+movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_mii.movie_id=imdb_mc.movie_id#imdb_mii.info_type_id,=,101#1354883
+movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mk.movie_id=imdb_mc.movie_id##34863638
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#198913
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,8#2283714
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,8#1195290
+title imdb_t,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_mii.info_type_id,=,101#1402930
+title imdb_t,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_mii.info_type_id,=,101#646073
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000#16657594
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#4168677
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#1582553
+movie_info imdb_mi,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mk.movie_id,imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,8#50645370
+movie_info_idx imdb_mii,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mii.movie_id=imdb_mk.movie_id,imdb_mk.movie_id=imdb_mc.movie_id#imdb_mii.info_type_id,=,101#33227886
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#1801122
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#784265
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,8#27360458
+title imdb_t,movie_info_idx imdb_mii,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_mii.info_type_id,=,101#16001104
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mk.movie_id,imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#49077237
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#26718423
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#15813608
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2005,imdb_mi.info_type_id,=,8#455223
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2005,imdb_mii.info_type_id,=,101#143567
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2005#1253091
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005#829639
+movie_info imdb_mi,movie_info_idx imdb_mii#imdb_mi.movie_id=imdb_mii.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#424997
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,8#5076091
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,8#2565724
+movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mii.movie_id=imdb_mk.movie_id#imdb_mii.info_type_id,=,101#3461792
+movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_mii.movie_id=imdb_mc.movie_id#imdb_mii.info_type_id,=,101#1354883
+movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mk.movie_id=imdb_mc.movie_id##34863638
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2005,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#125530
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2005,imdb_mi.info_type_id,=,8#1384108
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_mi.info_type_id,=,8#813700
+title imdb_t,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2005,imdb_mii.info_type_id,=,101#850677
+title imdb_t,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_mii.info_type_id,=,101#427700
+title imdb_t,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005#10326085
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#4168677
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#1582553
+movie_info imdb_mi,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mk.movie_id,imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,8#50645370
+movie_info_idx imdb_mii,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mii.movie_id=imdb_mk.movie_id,imdb_mk.movie_id=imdb_mc.movie_id#imdb_mii.info_type_id,=,101#33227886
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2005,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#1043763
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#508388
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_mi.info_type_id,=,8#16264315
+title imdb_t,movie_info_idx imdb_mii,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_mii.info_type_id,=,101#9861464
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mk.movie_id,imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#49077237
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2005,imdb_mi.info_type_id,=,8,imdb_mii.info_type_id,=,101#15813608
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_ci.role_id,=,2,imdb_mi.info_type_id,=,16,imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mk.keyword_id,=,7084#1067496
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mi.info_type_id,=,16#1185103
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010#760935
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_ci.role_id,=,2#2832163
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mk.keyword_id,=,7084#199
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,16#10905021
+movie_info imdb_mi,cast_info imdb_ci#imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#14802622
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16,imdb_mk.keyword_id,=,7084#4801
+movie_companies imdb_mc,cast_info imdb_ci#imdb_mc.movie_id=imdb_ci.movie_id#imdb_ci.role_id,=,2#13355828
+movie_companies imdb_mc,movie_keyword imdb_mk#imdb_mc.movie_id=imdb_mk.movie_id#imdb_mk.keyword_id,=,7084#3218
+cast_info imdb_ci,movie_keyword imdb_mk#imdb_ci.movie_id=imdb_mk.movie_id#imdb_ci.role_id,=,2,imdb_mk.keyword_id,=,7084#1821
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mi.info_type_id,=,16#4733307
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#6395484
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mi.info_type_id,=,16,imdb_mk.keyword_id,=,7084#3456
+title imdb_t,movie_companies imdb_mc,cast_info imdb_ci#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_ci.role_id,=,2#4673376
+title imdb_t,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mk.keyword_id,=,7084#2178
+title imdb_t,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_ci.role_id,=,2,imdb_mk.keyword_id,=,7084#1254
+movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#132317651
+movie_info imdb_mi,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16,imdb_mk.keyword_id,=,7084#114260
+movie_info imdb_mi,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_ci.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2,imdb_mk.keyword_id,=,7084#57861
+movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mc.movie_id=imdb_ci.movie_id,imdb_mc.movie_id=imdb_mk.movie_id#imdb_ci.role_id,=,2,imdb_mk.keyword_id,=,7084#32299
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#64293817
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mi.info_type_id,=,16,imdb_mk.keyword_id,=,7084#83888
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2,imdb_mk.keyword_id,=,7084#41636
+title imdb_t,movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_ci.role_id,=,2,imdb_mk.keyword_id,=,7084#23853
+movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_ci.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2,imdb_mk.keyword_id,=,7084#1499619
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2010,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2,imdb_mk.keyword_id,=,7084#1067496
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_ci.role_id,=,2,imdb_mi.info_type_id,=,16,imdb_t.production_year,>,2000,imdb_t.production_year,<,2005,imdb_mk.keyword_id,=,7084#268172
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2005,imdb_mi.info_type_id,=,16#380792
+title imdb_t,movie_companies imdb_mc#imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2005#253054
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2005,imdb_ci.role_id,=,2#888285
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2005,imdb_mk.keyword_id,=,7084#100
+movie_info imdb_mi,movie_companies imdb_mc#imdb_mi.movie_id=imdb_mc.movie_id#imdb_mi.info_type_id,=,16#10905021
+movie_info imdb_mi,cast_info imdb_ci#imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#14802622
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16,imdb_mk.keyword_id,=,7084#4801
+movie_companies imdb_mc,cast_info imdb_ci#imdb_mc.movie_id=imdb_ci.movie_id#imdb_ci.role_id,=,2#13355828
+movie_companies imdb_mc,movie_keyword imdb_mk#imdb_mc.movie_id=imdb_mk.movie_id#imdb_mk.keyword_id,=,7084#3218
+cast_info imdb_ci,movie_keyword imdb_mk#imdb_ci.movie_id=imdb_mk.movie_id#imdb_ci.role_id,=,2,imdb_mk.keyword_id,=,7084#1821
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2005,imdb_mi.info_type_id,=,16#1672786
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2005,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#2055206
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2005,imdb_mi.info_type_id,=,16,imdb_mk.keyword_id,=,7084#1084
+title imdb_t,movie_companies imdb_mc,cast_info imdb_ci#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2005,imdb_ci.role_id,=,2#1571072
+title imdb_t,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2005,imdb_mk.keyword_id,=,7084#777
+title imdb_t,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2005,imdb_ci.role_id,=,2,imdb_mk.keyword_id,=,7084#467
+movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#132317651
+movie_info imdb_mi,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16,imdb_mk.keyword_id,=,7084#114260
+movie_info imdb_mi,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_ci.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2,imdb_mk.keyword_id,=,7084#57861
+movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mc.movie_id=imdb_ci.movie_id,imdb_mc.movie_id=imdb_mk.movie_id#imdb_ci.role_id,=,2,imdb_mk.keyword_id,=,7084#32299
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2005,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2#22138603
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_mc.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2005,imdb_mi.info_type_id,=,16,imdb_mk.keyword_id,=,7084#22926
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2005,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2,imdb_mk.keyword_id,=,7084#11235
+title imdb_t,movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2005,imdb_ci.role_id,=,2,imdb_mk.keyword_id,=,7084#7143
+movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mc.movie_id,imdb_mi.movie_id=imdb_ci.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2,imdb_mk.keyword_id,=,7084#1499619
+title imdb_t,movie_info imdb_mi,movie_companies imdb_mc,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mc.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_t.production_year,<,2005,imdb_mi.info_type_id,=,16,imdb_ci.role_id,=,2,imdb_mk.keyword_id,=,7084#268172
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100,imdb_t.production_year,>,2000#258385218
+title imdb_t,movie_info imdb_mi#imdb_t.id=imdb_mi.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,3#815187
+title imdb_t,movie_info_idx imdb_mii#imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2000,imdb_mii.info_type_id,=,100#221314
+title imdb_t,cast_info imdb_ci#imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000#21334720
+title imdb_t,movie_keyword imdb_mk#imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000#1970380
+movie_info imdb_mi,movie_info_idx imdb_mii#imdb_mi.movie_id=imdb_mii.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#546205
+movie_info imdb_mi,cast_info imdb_ci#imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,3#26038298
+movie_info imdb_mi,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,3#8855087
+movie_info_idx imdb_mii,cast_info imdb_ci#imdb_mii.movie_id=imdb_ci.movie_id#imdb_mii.info_type_id,=,100#13626495
+movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mii.movie_id=imdb_mk.movie_id#imdb_mii.info_type_id,=,100#3461792
+cast_info imdb_ci,movie_keyword imdb_mk#imdb_ci.movie_id=imdb_mk.movie_id##215765477
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#257633
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,3#14392622
+title imdb_t,movie_info imdb_mi,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,3#3564358
+title imdb_t,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_mii.info_type_id,=,100#7097988
+title imdb_t,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_mii.info_type_id,=,100#1402930
+title imdb_t,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000#114182642
+movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_ci.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#16461908
+movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#7567972
+movie_info imdb_mi,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_ci.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,3#510924327
+movie_info_idx imdb_mii,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mii.movie_id=imdb_ci.movie_id,imdb_mii.movie_id=imdb_mk.movie_id#imdb_mii.info_type_id,=,100#200542501
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#8005670
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#2912311
+title imdb_t,movie_info imdb_mi,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,3#268238061
+title imdb_t,movie_info_idx imdb_mii,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_mii.info_type_id,=,100#104984070
+movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci,movie_keyword imdb_mk#imdb_mi.movie_id=imdb_mii.movie_id,imdb_mi.movie_id=imdb_ci.movie_id,imdb_mi.movie_id=imdb_mk.movie_id#imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#492943940
+title imdb_t,movie_info imdb_mi,movie_info_idx imdb_mii,cast_info imdb_ci,movie_keyword imdb_mk#imdb_t.id=imdb_mi.movie_id,imdb_t.id=imdb_mii.movie_id,imdb_t.id=imdb_ci.movie_id,imdb_t.id=imdb_mk.movie_id#imdb_t.production_year,>,2000,imdb_mi.info_type_id,=,3,imdb_mii.info_type_id,=,100#258385218
