@@ -752,7 +752,7 @@ def build_tableS1_supp(
 
     tex = [
         f"% Supplementary Table S1: PG-anchored {MODEL_NAME}@PG static & 24-tier drift safety audit",
-        "\\begin{table*}[t]",
+        "\\begin{table*}[!htb]",
         "\\centering",
         "\\scriptsize",
         (
@@ -844,7 +844,7 @@ def build_tableS2_supp_plugin_quantiles(plugin_rep: dict) -> Tuple[str, str]:
     n_bases = len({r["base_display"] for r in plugin_rep["rows"]})
     tex = [
         f"% Supplementary Table S2: Full Q50-Q99 + Max quantiles across {n_cfg} plug-in configs",
-        "\\begin{table*}[t]",
+        "\\begin{table*}[!htb]",
         "\\centering",
         "\\scriptsize",
         (
@@ -925,7 +925,7 @@ def build_tableS3_supp_drift_quantiles(drift_rep: dict) -> Tuple[str, str]:
 
     tex = [
         f"% Supplementary Table S3: Full Q50-Q99 tier-averaged quantiles across 24-tier SQL drift",
-        "\\begin{table*}[t]",
+        "\\begin{table*}[!htb]",
         "\\centering",
         "\\scriptsize",
         (
@@ -995,7 +995,7 @@ def build_tableS4_supp_ablation_3datasets(ablations: Dict[str, dict]) -> Tuple[s
 
     tex = [
         "% Supplementary Table S4: Full 3-dataset component ablation quantiles and Holm p-values",
-        "\\begin{table*}[t]",
+        "\\begin{table*}[!htb]",
         "\\centering",
         "\\scriptsize",
         (
@@ -1092,7 +1092,7 @@ def build_tableS5_supp_drift_ablation(drift_st: dict, drift_pl: dict) -> Tuple[s
 
     tex = [
         "% Supplementary Table S5: Full 24-tier SQL drift ablation across standalone & PG modes",
-        "\\begin{table*}[t]",
+        "\\begin{table*}[!htb]",
         "\\centering",
         "\\scriptsize",
         (

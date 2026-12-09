@@ -1,11 +1,13 @@
 % ====================================================================
 % Supplementary Material - HedgeCE (Information Systems)
 % ====================================================================
-\documentclass[final,5p,times,twocolumn]{elsarticle}
+\documentclass[final,3p,times]{elsarticle}
 
+\geometry{reset,a4paper,left=1.5cm,right=1.5cm,top=2.0cm,bottom=2.0cm}
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
 \usepackage{booktabs}
+\usepackage{microtype}
 \usepackage{placeins}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
 
@@ -13,6 +15,18 @@
 \renewcommand{\thetable}{S\arabic{table}}
 \newcommand{\method}{\texttt{HedgeCE}}
 \newcommand{\plugin}[1]{\texttt{HedgeCE@#1}}
+
+\raggedbottom
+\makeatletter
+\setlength{\@fptop}{0pt}
+\makeatother
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.90}
+\renewcommand{\textfraction}{0.05}
+\renewcommand{\floatpagefraction}{0.80}
+\setcounter{topnumber}{4}
+\setcounter{bottomnumber}{4}
+\setcounter{totalnumber}{8}
 
 \begin{document}
 
@@ -47,48 +61,43 @@
 
 For DBMS deployments that maintain native optimizer estimates, \method{} attaches directly atop PostgreSQL (\plugin{PG}) through the same dual-spine interface. Table~\ref{tab:supp_pg_drift} audits static test accuracy on STATS and all 24 SQL drift tiers (47,200 queries) under PostgreSQL spine anchoring.
 
-\input{tables/tabS1_supp_pg_drift}
-
 \subsection*{Key Audit Findings}
 \begin{enumerate}
     \item \textbf{Static STATS Pool Parity and Plug-In Alignment (Part~A):} After canonical SQL deduplication removes all 92 overlapping queries (leaving 49,908 disjoint training queries across both the \texttt{stats\_planner} and plug-in matched pools), \plugin{PG} lowers geometric mean Q-error ($\mathrm{GM\text{-}Q}$) from $3.325$ to $2.759$ ($Q_{50}$ $1.87 \to 1.63$, $Q_{95}$ $73.35 \to 45.21$, $p_{\text{Holm}}{<}0.001$) on the main \texttt{stats\_planner} run and to $2.766$ ($Q_{50}$ $1.87 \to 1.62$, $p_{\text{Holm}}{<}0.001$) on the matched plug-in benchmark.
     \item \textbf{Drift Containment Under 24-Tier SQL Drift (Part~B):} Without online feedback, unweighted \texttt{Equal-3 (PG)} outperforms PostgreSQL on 21/24 tiers in tail metric, regressing behind PostgreSQL on 3/24 tiers (\texttt{table\_2}, \texttt{table\_6}, \texttt{label\_small}). Across all 47,200 drift queries, feedback-enabled \plugin{PG}\,\texttt{(w/ FB)} achieves \textbf{24/24} $\mathrm{GM\text{-}Q}$ wins, \textbf{23/24} $Q_{95}$ wins, and \textbf{24/24} $Q_{99}$ wins over native PostgreSQL, lowering overall mean $\mathrm{GM\text{-}Q}$ from $244.8$ to $14.03$ ($12.38$ \texttt{w/o FB}), mean $Q_{50}$ from $188.8$ to $5.55$ ($4.45$ \texttt{w/o FB}), and mean $Q_{95}$ from $503{,}116$ to $190{,}475$.
 \end{enumerate}
 
-\FloatBarrier
+\input{tables/tabS1_supp_pg_drift}
+
 \section*{S2. Complete Plug-In Quantile Ladder ($Q_{50}$--$Q_{99}$ and Max)}
 
 Table~\ref{tab:supp_plugin_quantiles} reports the full Q-error quantile ladder ($Q_{50}, Q_{75}, Q_{90}, Q_{95}, Q_{99}, \mathrm{Max}$) and $\mathrm{GM\text{-}Q}$ across all 12 plug-in configurations (4 base estimators $\times$ 3 datasets). Across all 12 configurations, \plugin{X} significantly lowers $\log Q$ over base $X$ in \textbf{11/12} cases ($p_{\text{Holm}}{\le}0.004$) and beats base $X$ on $Q_{50}$, $\mathrm{GM\text{-}Q}$, and $Q_{95}$ in \textbf{11/12} cases as well as $Q_{99}$ in \textbf{10/12} cases, cutting $Q_{99}$ on MSCN from $2{,}991 \to 1{,}111$ (STATS), $101.4 \to 23.92$ (IMDB), and $910.7 \to 22.78$ (ERGAST-F1), and cutting $Q_{95}/Q_{99}$ on FactorJoin from $79.50/1{,}077 \to 18.13/233.8$ (STATS) and $54.83/371.5 \to 6.09/21.38$ (ERGAST-F1). The two boundary cases occur on IMDB/\plugin{PRICE} (where $1.5$-entmax prunes $w_{\text{anchor}} \to 0$, trading higher central error for lower $Q_{95}/Q_{99}$) and IMDB/\plugin{FactorJoin} (where FactorJoin's 11.2\% schema-supported training pool improves $Q_{50}$ $2.84 \to 1.38$ and $\mathrm{GM\text{-}Q}$ $3.312 \to 2.368$ while inflating $Q_{95}/Q_{99}$ tails).
 
 \input{tables/tabS2_supp_plugin_quantiles}
 
-\FloatBarrier
 \section*{S3. Complete 24-Tier SQL Drift Quantile Ladder by Family}
 
 Table~\ref{tab:supp_drift_quantiles} reports tier-averaged Q-error quantiles ($Q_{50}$--$Q_{99}$) and $\mathrm{GM\text{-}Q}$ across all four Workload-Drift-Benchmark shift families (47,200 queries). Standalone \method{}\,\texttt{(w/ FB)} achieves the lowest overall upper-tail errors across all four external baselines ($Q_{90}/Q_{95}/Q_{99}$: $483.1 / 2{,}324 / 41{,}721$ vs.\ $24{,}535 / 503{,}116 / 335.7\text{M}$ for PostgreSQL, $4{,}812 / 162{,}386 / 48.05\text{M}$ for PRICE, $1{,}723 / 18{,}784 / 683{,}540$ for MSCN, and $10{,}364 / 227{,}099 / 49.88\text{M}$ for FactorJoin).
 
 \input{tables/tabS3_supp_drift_quantiles}
 
-\FloatBarrier
 \section*{S4. Full Three-Dataset Static Component Ablation Quantiles and Significance}
 
 Table~\ref{tab:supp_ablation_3datasets} provides the complete per-dataset ablation across STATS, IMDB, and ERGAST-F1 with full $Q_{50}$--$Q_{99}$ and Max quantiles, $\mathrm{GM\text{-}Q}$, $\Delta\log Q$ vs.\ full \method{}, raw 2,000-draw paired template-cluster bootstrap $p_{\text{boot}}$, and sequential Holm-Bonferroni corrected $p_{\text{Holm}}$.
 
 \input{tables/tabS4_supp_ablation_3datasets}
 
-\FloatBarrier
 \section*{S5. Full 24-Tier SQL Drift Ablation (Standalone and Planner Modes)}
 
 Table~\ref{tab:supp_drift_ablation} dissects each architectural module across all 24 SQL drift tiers (47,200 queries) in both standalone (\method{}) and planner-anchored (\plugin{PG}) modes without and with online execution feedback (\texttt{w/o FB} vs.\ \texttt{w/ FB}). Removing the runtime $[lo, hi]$ output clamp (\texttt{w/o [lo, hi] Out-Clamp}) yields $0/24$ output changes ($+0.000$\,nats), confirming its contribution enters via normalized bound features, whereas removing online \texttt{DriftMonitor} and \texttt{evidence\_veto} (\texttt{w/o Online Veto} or \texttt{w/o Router \& Veto}) degrades standalone mean $Q_{95}$ from $2{,}324$ to $6{,}890$--$6{,}970$ and reduces $Q_{95}$ wins against PostgreSQL in \plugin{PG} from $23/24$ to $21/24$. Per-family inspection explains why \texttt{w/o Schema-RAG} ($8.93 / 2{,}219$) and \texttt{w/ Dense Softmax} ($9.35 / 2{,}227$) achieve lower overall standalone averages than full \method{} ($11.07 / 2{,}324$) under \texttt{w/ FB}: the advantage originates strictly in \textbf{Value Shift} ($8.73 / 313.5$ and $10.10 / 368.8$ vs.\ $15.26 / 630.4$), where novel filter constants trigger degraded global memory lookups ($\mathbb{I}_{\text{cov}}=0$) and pull $1.5$-entmax mass away from direct tree $T_2$ ($7.17 / 178.3$). Across structural and label shifts (\texttt{Table Count}, \texttt{Predicate Count}, and \texttt{Label Shift}), full \method{} matches or outperforms both ablations ($16.18 / 8{,}749$, $5.77 / 661.2$, and $5.43 / 516.1$), and in \plugin{PG} full \method{} outperforms \texttt{Dense Softmax}, \texttt{w/o Schema-RAG}, and \texttt{Equal-3} across both \texttt{w/o FB} ($12.38 / 179{,}457$) and \texttt{w/ FB} $Q_{95}$ ($190{,}475$). Similarly, \texttt{Single Expert N} lowers PG-anchored drift extremes ($10.66 / 28{,}120$) solely by avoiding residual tree $L$'s extrapolation ($1.43\text{M}$), at the expense of significantly worse static accuracy on every dataset ($p_{\text{Holm}}{<}0.001$ in Table~\ref{tab:supp_ablation_3datasets}).
 
 \input{tables/tabS5_supp_drift_ablation}
 
-\FloatBarrier
 \section*{S6. Metric Transparency Note: From $\mathrm{CVaR}_{0.90}(\log Q)$ to Standard Q-Error Quantiles}
 
 During early prototyping, we monitored the upper-decile mean logarithmic Q-error, $\mathrm{CVaR}_{0.90}(\log Q) = \frac{1}{|S_{0.90}|}\sum_{q \in S_{0.90}} \log Q(q)$ (where $S_{0.90}$ is the worst 10\% of test queries by $\log Q$), as an auxiliary scalar diagnostic. For the final manuscript, we deliberately replaced $\mathrm{CVaR}_{0.90}(\log Q)$ with the stricter, community-standard Q-error quantile ladder ($Q_{50}, Q_{75}, Q_{90}, Q_{95}, Q_{99}, \mathrm{Max}$) paired with $\mathrm{GM\text{-}Q} = \exp(\mathrm{mean}(\log Q))$ and $p_{\text{Holm}}$ on $\log Q$: reporting explicit upper quantiles ($Q_{95}$ and $Q_{99}$) exposes worst-case tail excursions directly without averaging away individual extremes, and eliminates non-standard tail definitions. For full audit transparency, Table~\ref{tab:supp_cvar90} reports $\mathrm{CVaR}_{0.90}(\log Q)$ alongside $\mathrm{GM\text{-}Q}$ across the standalone benchmarks and all twelve plug-in configurations.
 
-\begin{table*}[t]
+\begin{table}[!htb]
 \centering
 \scriptsize
 \caption{Supplementary $\mathrm{CVaR}_{0.90}(\log Q)$ transparency summary across standalone benchmarks (Top) and 12 plug-in configurations (Bottom), showing $\Delta\mathrm{CVaR}_{0.90}$ and Holm-corrected bootstrap significance vs.\ base $X$.}
@@ -121,14 +130,13 @@ ERGAST-F1 & MSCN & 4.866 & \textbf{2.245} & $-$2.621 & ${<}0.001$ \\
 ERGAST-F1 & FactorJoin & 4.328 & \textbf{2.005} & $-$2.323 & ${<}0.001$ \\
 \bottomrule
 \end{tabular}
-\end{table*}
+\end{table}
 
-\FloatBarrier
 \section*{S7. Learned Meta-Stacking and Per-Query Oracle Routing Bounds}
 
 Table~\ref{tab:supp_stacking_oracle} compares \method{} against fixed OOF meta-learners (\texttt{RidgeStacking}, \texttt{HuberStacking}, and \texttt{LGBMStacking}, all trained on the exact same 4-column OOF candidate matrix $[a_{\text{cat}}, L, T_2, N]$ across the canonical deduplicated pools; \texttt{LGBMStacking} uses 250 trees, 63 leaves, and residual target prediction matching our tree expert capacity) and two post-hoc per-query selection oracles (\texttt{OracleExperts3} over $\{L, T_2, N\}$ and \texttt{OracleAll4} including Catalog Spine). Across STATS and ERGAST-F1, \method{} attains lower $\mathrm{GM\text{-}Q}$ than all three meta-stackers ($p_{\text{Holm}}{\le}0.004$ on STATS, $p_{\text{Holm}}{<}0.001$ on ERGAST-F1), while statistically matching fair 4-candidate \texttt{LGBMStacking} on IMDB ($1.776$ vs.\ $1.754$, $p_{\text{Holm}}{=}0.477$). Under 24-tier SQL drift, unconstrained Ridge/Huber place extrapolative coefficients $>1$ on $T_2$ ($1.221$ / $1.191$ on STATS) and negative weights on $L$ ($-0.322$ / $-0.286$), reducing Value-Shift $\mathrm{GM\text{-}Q}$ in \texttt{w/o FB} at the cost of higher unguarded $Q_{99}$ variance ($223\text{k}$--$226\text{k}$, and $204\text{k}$ for \texttt{LGBMStacking} at higher $Q_{95}{=}7{,}025$, vs.\ $192\text{k} / 6{,}890$ for \method{}), and converge near $Q_{95} \approx 2{,}207$--$2{,}324$ when shared \texttt{evidence\_veto} is applied.
 
-\begin{table*}[t]
+\begin{table}[!htb]
 \centering
 \scriptsize
 \caption{Comparison of \method{} against learned 4-candidate OOF meta-stackers (\texttt{Ridge}, \texttt{Huber}, \texttt{LightGBM}) and post-hoc per-query selection oracles (\texttt{OracleExperts3}, \texttt{OracleAll4}) across static benchmarks (Top) and STATS 24-tier SQL drift (Bottom). $p_{\text{Holm}}$ compares $\log Q$ against \method{} across the 4 non-oracle comparators on static benchmarks.}
@@ -178,14 +186,13 @@ w/ FB & \textbf{HedgeCE} & 6.07 & 483.1 & 2,324 & 41,721 & 11.07 & Active \textt
 Oracle & \textit{OracleExperts3 / OracleAll4} & \textit{2.16 / 1.90} & \textit{380.1 / 79.4} & \textit{1,991 / 708.4} & \textit{49,703 / 17,699} & \textit{5.187 / 3.786} & Per-query hindsight best \\
 \bottomrule
 \end{tabular}
-\end{table*}
+\end{table}
 
-\FloatBarrier
 \section*{S8. Fair Online Feedback Baselines and Persistent Mixed Streams}
 
-To separate the benefit of causal online bias adaptation from \method{}'s backbone and verify behavior without per-tier resets, Table~\ref{tab:supp_drift_fairness} evaluates: (A) standalone \texttt{PG+BiasCorr\_gated} (PostgreSQL adjusted purely with the exact $W{=}256$ residual tracker, gated at $|\bar{r}_W|{\ge}0.25, c_W{\ge}0.70$, without \method{}'s catalog $[lo, hi]$ clamp) and \texttt{PG+BiasCorr\_always} (always applying $-\bar{r}_W$), alongside \texttt{Equal-3 + Veto}; and (B) two continuous 47,200-query streams using ONE persistent monitor without resets---\texttt{block\_interleaved} (500-query blocks interleaved across all 24 shifts) and \texttt{global\_shuffle} (query-by-query i.i.d.\ uniform shuffle). Across 3 stream random seeds $\{42, 43, 44\}$ for Protocol~B, \method{}\,\texttt{(w/ FB)} remains consistent: \texttt{block\_interleaved} Tier-Mean $Q_{95}{=}2{,}730{\pm}74, Q_{99}{=}43{,}582{\pm}2{,}510$ ($\mathrm{GM\text{-}Q}{=}13.56{\pm}0.45$); \texttt{global\_shuffle} $Q_{95}{=}6{,}522{\pm}27, Q_{99}{=}55{,}775{\pm}221$ ($\mathrm{GM\text{-}Q}{=}68.05{\pm}0.24$).
+To separate the benefit of causal online bias adaptation from \method{}'s backbone and verify behavior without per-tier resets, Table~\ref{tab:supp_drift_fairness} evaluates: (A) standalone \texttt{PG+BiasCorr\_gated} (PostgreSQL adjusted purely with the exact $W{=}256$ residual tracker, gated at $|\bar{r}_W|{\ge}0.25, c_W{\ge}0.70$, without \method{}'s catalog $[lo, hi]$ clamp) and \texttt{PG+BiasCorr\_always} (always applying $-\bar{r}_W$), alongside \texttt{Equal-3 + Veto}; and (B) two continuous 47,200-query streams using ONE persistent monitor without resets---\texttt{block\_interleaved} (500-query blocks interleaved across all 24 shifts) and \texttt{global\_shuffle} (query-by-query i.i.d.\ uniform shuffle). Across 3 stream random seeds $\{42, 43, 44\}$ for Protocol~B, \method{}\,\texttt{(w/ FB)} remains consistent: \texttt{block\_interleaved} Tier-Mean $Q_{95}{=}2{,}730{\pm}74$, $Q_{99}{=}43{,}582{\pm}2{,}510$ ($\mathrm{GM\text{-}Q}{=}13.56{\pm}0.45$); \texttt{global\_shuffle} $Q_{95}{=}6{,}522{\pm}27$, $Q_{99}{=}55{,}775{\pm}221$ ($\mathrm{GM\text{-}Q}{=}68.05{\pm}0.24$).
 
-\begin{table*}[t]
+\begin{table}[!htb]
 \centering
 \scriptsize
 \caption{Fair online feedback comparison and continuous 47,200-query persistent streams (single monitor, zero resets; seed 42 stream order, with 3-seed $\{42,43,44\}$ dispersion reported in Section~S8). Pure \texttt{PG+BiasCorr} runs without HedgeCE's catalog $[lo, hi]$ clamp. Protocol~A resets per tier; Protocol~B reports both 24-tier mean metrics and pooled metrics across one unbroken stream.}
@@ -219,14 +226,13 @@ Protocol / Stream & Variant & $Q_{50}$ $\downarrow$ & $\mathrm{GM\text{-}Q}$ $\d
  & \textbf{HedgeCE (w/o FB)} & 5.47 / 3.81 & 11.37 / 8.556 & 6,890 / 878.2 & 191,771 / 45,792 \\
 \bottomrule
 \end{tabular}
-\end{table*}
+\end{table}
 
-\FloatBarrier
 \section*{S9. JOB-Light Real PG16 Execution Time and Full-Query Subplan Latency}
 
 To address end-to-end execution runtime and complete optimizer subplan evaluation latency beyond single-subplan microbenchmarks, Table~\ref{tab:supp_exec_subplan_latency} reports: (Part~A) wall-clock PostgreSQL~16.6 \texttt{EXPLAIN (ANALYZE, FORMAT JSON)} execution and planning times across all 67 multi-table JOB-Light queries under the exact \texttt{Rows(...)} hints evaluated in Table~5 (30,000\,ms statement timeout, deterministic serial workers, 1 timed execution pass per distinct physical EXPLAIN tree after single-pass per-query buffer warmup); and (Part~B) end-to-end CPU inference latency per complete SQL query summed across all enumerated connected multi-table subplans ($\ge 2$ tables) across every multi-table query in STATS, IMDB, ERGAST-F1, and JOB-Light (3 reps) under both sequential \texttt{predict\_one} and batched \texttt{predict} paths. On JOB-Light execution latency, paired log-execution deltas vs.\ PG16 do not achieve Holm significance across the 5 non-oracle estimators ($p_{\text{Holm}}{\ge}0.955$) or for oracle \texttt{TrueCard} ($p_{\text{boot}}{=}0.037$, 6-way $p_{\text{Holm}}{=}0.222$) because five 4--5-table queries saturate the 30\,s limit across all estimators and PostgreSQL's analytical cost constants occasionally misorder slower vs.\ faster plans even under exact ground-truth cardinalities. Across multi-subplan inference, batched evaluation processes entire query enumeration trees in $1.51$--$2.17$\,ms median ($1.95$--$3.05$\,ms mean) on CPU.
 
-\begin{table*}[t]
+\begin{table}[!htb]
 \centering
 \scriptsize
 \caption{End-to-end wall-clock PG~16.6 execution latency on JOB-Light (Part~A, $N{=}67$, 30,000\,ms cap, 1 execution pass per distinct plan) and full-workload per-query CPU inference latency across all connected multi-table subplans per query (Part~B, 3 reps). Plan Mean (ms) averages strictly over non-timeout executions; $\Delta\log\mathrm{Exec}$ compares vs.\ \texttt{PG16}, with $p_{\text{Holm}}$ corrected across the 5 non-oracle estimators (oracle \texttt{TrueCard} 6-way $p_{\text{Holm}}{=}0.222$).}
@@ -255,6 +261,6 @@ ERGAST-F1 (802) & 5.15 & 3 / 48 & 1.96 & \textbf{8.42} & 3.23 & 1.65 & 4.97 & 2.
 JOB-Light (67) & 6.52 & 7 / 15 & 3.58 & 9.40 & 3.87 & 2.11 & 4.98 & 2.40 \\
 \bottomrule
 \end{tabular}
-\end{table*}
+\end{table}
 
 \end{document}

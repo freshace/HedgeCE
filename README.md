@@ -5,7 +5,7 @@ Official implementation and reproducibility package for **"HedgeCE: Risk-Hedged 
 **HedgeCE** is a risk-hedged sparse gating framework over heterogeneous experts supporting both **self-contained standalone deployment (`HedgeCE`)** and **non-intrusive plug-in mounting atop existing estimators (`HedgeCE@X`)**.
 
 - Main Manuscript PDF: [`paper/main.pdf`](paper/main.pdf) (16 pages)
-- Supplementary Material PDF: [`paper/supplementary.pdf`](paper/supplementary.pdf) (11 pages, Sections S1--S9)
+- Supplementary Material PDF: [`paper/supplementary.pdf`](paper/supplementary.pdf) (7 pages, Sections S1--S9)
 - Step-by-Step Reproducibility Guide: [`REPRODUCE.md`](REPRODUCE.md)
 
 ---
