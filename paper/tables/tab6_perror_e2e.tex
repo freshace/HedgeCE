@@ -1,0 +1,46 @@
+% Table 5: End-to-end PostgreSQL 16.6 Plan-error (P-error) evaluation for HedgeCE
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{End-to-end PostgreSQL~16.6 Plan-error ($\mathrm{P\text{-}error}$) across multi-table workloads (\textbf{bold}: lowest per column; $^{\star\star}/^{\star}$: $p_{\text{Holm}}<0.01/0.05$ vs.\ PostgreSQL).}
+\label{tab:perror_e2e}
+\setlength{\tabcolsep}{3.0pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & $P_{75}$ $\downarrow$ & $P_{90}$ $\downarrow$ & $P_{95}$ $\downarrow$ & $P_{99}$ $\downarrow$ & Mean $\downarrow$ & Max $\downarrow$ \\
+\midrule
+\multicolumn{7}{l}{\textit{STATS ($\ge 3$ tbl) ($N{=}1,813$) }} \\
+PostgreSQL & 1.02 & 1.15 & 1.42 & 6.58 & 1.704 & 553.8 \\
+PRICE & 1.01 & 1.14 & 1.44 & \textbf{3.91} & 1.467 & 549.2 \\
+MSCN & 1.06 & 1.36 & 1.97 & 6.90 & 1.873 & 701.5 \\
+FactorJoin & 1.03 & 1.45 & 2.03 & 5.28 & \textbf{1.239} & \textbf{62.96} \\
+\textbf{HedgeCE} & \textbf{1.00} & 1.13 & 1.31 & 4.31 & 2.838$^{\star}$ & 2,405 \\
+\textbf{HedgeCE@PG} & \textbf{1.00} & \textbf{1.09} & \textbf{1.28} & 10.31 & 2.966 & 1,530 \\
+\midrule
+\multicolumn{7}{l}{\textit{ERGAST-F1 ($\ge 3$ tbl) ($N{=}802$) }} \\
+PostgreSQL & 1.03 & 1.37 & 1.83 & 4.68 & 1.176 & 7.39 \\
+PRICE & 1.04 & 1.34 & 1.77 & 3.07 & 1.132 & 5.43 \\
+MSCN & 1.14 & 1.78 & 2.51 & 5.51 & 1.555 & 63.66 \\
+FactorJoin & 1.02 & 1.38 & 1.94 & 4.84 & 1.186 & 9.38 \\
+\textbf{HedgeCE} & 1.03 & 1.33 & 1.60 & 2.21 & 1.101 & 12.11 \\
+\textbf{HedgeCE@PG} & \textbf{1.01} & \textbf{1.19} & \textbf{1.37} & \textbf{2.08} & \textbf{1.068}$^{\star\star}$ & \textbf{3.01} \\
+\midrule
+\multicolumn{7}{l}{\textit{IMDB ($\ge 3$ tbl) ($N{=}406$) }} \\
+PostgreSQL & 1.06 & 1.36 & 2.01 & 2.99 & 1.171 & 7.26 \\
+PRICE & 1.05 & 1.15 & \textbf{1.26} & 1.78 & 1.051$^{\star\star}$ & \textbf{2.04} \\
+MSCN & 1.15 & 1.50 & 1.79 & 2.69 & 1.150 & 3.53 \\
+FactorJoin & 1.25 & 1.80 & 2.30 & 4.20 & 1.266 & 4.78 \\
+\textbf{HedgeCE} & 1.04 & \textbf{1.12} & 1.31 & 1.79 & 1.053$^{\star\star}$ & 2.64 \\
+\textbf{HedgeCE@PG} & \textbf{1.02} & \textbf{1.12} & 1.27 & \textbf{1.57} & \textbf{1.046}$^{\star\star}$ & 2.64 \\
+\midrule
+\multicolumn{7}{l}{\textit{JOB-Light ($\subset$ IMDB) ($N{=}67$) }} \\
+PostgreSQL & 1.12 & 2.22 & 2.86 & 5.24 & 1.361 & 7.26 \\
+PRICE & 1.08 & 1.18 & 1.24 & 1.56 & 1.062$^{\star\star}$ & 1.79 \\
+MSCN & 1.16 & 1.54 & 1.76 & 2.79 & 1.170 & 2.98 \\
+FactorJoin & 1.31 & 2.11 & 2.68 & 4.33 & 1.365 & 4.58 \\
+\textbf{HedgeCE} & 1.04 & 1.15 & 1.29 & 1.65 & 1.057$^{\star\star}$ & 1.79 \\
+\textbf{HedgeCE@PG} & \textbf{1.02} & \textbf{1.10} & \textbf{1.18} & \textbf{1.49} & \textbf{1.039}$^{\star\star}$ & \textbf{1.57} \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,18 @@
+% Deployment footprint, CPU latency, and multi-seed stability for HedgeCE
+\begin{table*}[b]
+\centering
+\scriptsize
+\caption{Deployment footprint, warm single-query CPU latency (ms), and three-seed stability (Mean $\pm$ Std across seeds $\{42,43,44\}$; \textbf{bold}: best per column).}
+\label{tab:deployment_seeds}
+\setlength{\tabcolsep}{5.0pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{lrrrrrrrrrc}
+\toprule
+Dataset & Size (MB) $\downarrow$ & Lat.\ $P_{50}$ $\downarrow$ & Lat.\ $P_{99}$ $\downarrow$ & $Q_{50}$ $\downarrow$ & $Q_{90}$ $\downarrow$ & $Q_{95}$ $\downarrow$ & $\mathrm{GM\text{-}Q}$ $\downarrow$ & Single $L$ $\downarrow$ & Single $T_2$ $\downarrow$ & Wins vs.\ $L$ \\
+\midrule
+STATS & \textbf{10.80} & 0.709 & 1.272 & 1.70$\pm$0.01 & 13.22$\pm$0.44 & 40.71$\pm$2.6 & 2.760$\pm$0.007 & 2.796 & 2.838 & \textbf{3/3} \\
+IMDB & 10.97 & 0.539 & \textbf{0.831} & 1.48$\pm$0.02 & \textbf{3.75}$\pm$0.10 & \textbf{6.12}$\pm$0.5 & 1.771$\pm$0.012 & \textbf{1.824} & \textbf{1.843} & \textbf{3/3} \\
+ERGAST-F1 & 11.21 & \textbf{0.532} & 0.901 & \textbf{1.38}$\pm$0.01 & 4.23$\pm$0.04 & 6.50$\pm$0.3 & \textbf{1.768}$\pm$0.007 & 1.852 & 1.871 & \textbf{3/3} \\
+\bottomrule
+\end{tabular}
+\end{table*}

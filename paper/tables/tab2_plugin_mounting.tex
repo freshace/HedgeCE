@@ -1,0 +1,31 @@
+% Table 2: Plug-in mounting atop external estimators for HedgeCE
+\begin{table*}[t]
+\centering
+\scriptsize
+\caption{Plug-in enhancement (\texttt{HedgeCE@X}) across 12 configurations (\textbf{bold}: lower value per metric pair or largest $\Delta\log Q$ reduction per dataset; $^{\dagger\dagger}$: $p_{\text{Holm}}<0.01$ vs.\ $X$).}
+\label{tab:plugin_mounting}
+\setlength{\tabcolsep}{5.2pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+ & & \multicolumn{2}{c}{$Q_{50}$ $\downarrow$} & \multicolumn{2}{c}{$\mathrm{GM\text{-}Q}$ $\downarrow$} & \multicolumn{2}{c}{$Q_{95}$ $\downarrow$} & \multicolumn{2}{c}{$Q_{99}$ $\downarrow$} & \\
+\cmidrule(lr){3-4} \cmidrule(lr){5-6} \cmidrule(lr){7-8} \cmidrule(lr){9-10}
+Dataset & Base $X$ & $X$ & @$X$ & $X$ & @$X$ & $X$ & @$X$ & $X$ & @$X$ & $\Delta\log Q$ vs.\ $X$ \\
+\midrule
+STATS & PG & 1.87 & \textbf{1.62} & 3.325 & \textbf{2.766} & 73.35 & \textbf{45.61} & \textbf{1,600} & 1,694 & $-$0.184$^{\dagger\dagger}$ \\
+ & PRICE & 1.87 & \textbf{1.73} & 2.948 & \textbf{2.589} & 35.55 & \textbf{23.35} & 580.0 & \textbf{532.0} & $-$0.130$^{\dagger\dagger}$ \\
+ & MSCN & 3.38 & \textbf{2.05} & 5.909 & \textbf{3.416} & 224.6 & \textbf{60.52} & 2,991 & \textbf{1,111} & $-$0.548$^{\dagger\dagger}$ \\
+ & FactorJoin & 2.87 & \textbf{1.67} & 4.282 & \textbf{2.360} & 79.50 & \textbf{18.13} & 1,077 & \textbf{233.8} & \textbf{$-$0.596}$^{\dagger\dagger}$ \\
+\midrule
+IMDB & PG & 1.96 & \textbf{1.40} & 3.108 & \textbf{1.889} & 49.44 & \textbf{9.19} & 879.6 & \textbf{26.80} & $-$0.498$^{\dagger\dagger}$ \\
+ & PRICE & \textbf{1.78} & 2.35 & \textbf{2.452} & 2.773 & 16.15 & \textbf{11.28} & 70.90 & \textbf{24.67} & $+$0.123 \\
+ & MSCN & 2.72 & \textbf{1.48} & 3.468 & \textbf{1.978} & 27.38 & \textbf{9.58} & 101.4 & \textbf{23.92} & \textbf{$-$0.561}$^{\dagger\dagger}$ \\
+ & FactorJoin & 2.84 & \textbf{1.38} & 3.312 & \textbf{2.368} & \textbf{23.17} & 34.78 & \textbf{67.37} & 2,512 & $-$0.335$^{\dagger\dagger}$ \\
+\midrule
+ERGAST-F1 & PG & 1.60 & \textbf{1.37} & 2.410 & \textbf{1.724} & 27.48 & \textbf{5.96} & 114.2 & \textbf{19.60} & $-$0.335$^{\dagger\dagger}$ \\
+ & PRICE & \textbf{1.43} & \textbf{1.43} & 2.062 & \textbf{1.760} & 14.58 & \textbf{5.94} & 67.97 & \textbf{20.39} & $-$0.158$^{\dagger\dagger}$ \\
+ & MSCN & 3.68 & \textbf{1.59} & 5.193 & \textbf{1.955} & 77.87 & \textbf{7.70} & 910.7 & \textbf{22.78} & \textbf{$-$0.977}$^{\dagger\dagger}$ \\
+ & FactorJoin & 1.41 & \textbf{1.31} & 2.488 & \textbf{1.656} & 54.83 & \textbf{6.09} & 371.5 & \textbf{21.38} & $-$0.407$^{\dagger\dagger}$ \\
+\bottomrule
+\end{tabular}
+\end{table*}

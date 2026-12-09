@@ -1,0 +1,20 @@
+# Core runtime dependencies (HedgeCE training, evaluation, PRICE/MSCN/PG plug-in & P-error)
+# Verified runtime environment:
+# numpy==2.2.6, scipy==1.16.3, pandas==2.3.2, scikit-learn==1.7.2,
+# lightgbm==4.6.0, torch==2.12.1, sqlglot==30.8.0, psycopg2-binary==2.9.13,
+# matplotlib==3.10.6, pyyaml==6.0.3, pytest==9.0.3
+#
+# Optional baseline dependency: to run live FactorJoin training or inference
+# (`baselines/factorjoin/*.py`, `--step augment-fj`, `--augment-factorjoin`),
+# also install `pip install -r adace/adacev9/baselines/factorjoin/requirements.txt`.
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+scikit-learn>=1.4
+lightgbm>=4.0
+torch>=2.1
+sqlglot>=25.0
+psycopg2-binary>=2.9
+matplotlib>=3.8
+pyyaml>=6.0
+pytest>=8.0

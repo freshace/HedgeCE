@@ -1,0 +1,23 @@
+% Operational boundary between Equal-3 and standalone HedgeCE
+\begin{table}[b]
+\centering
+\scriptsize
+\caption{Comparison between unweighted \texttt{Equal-3} (\texttt{Eq-3}) and standalone \texttt{HedgeCE} across static benchmarks and 24-tier SQL drift (\textbf{bold}: better per pair).}
+\label{tab:boundary_ablation}
+\setlength{\tabcolsep}{2.0pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{lrrrrrrc}
+\toprule
+ & \multicolumn{2}{c}{$Q_{50}$ $\downarrow$} & \multicolumn{2}{c}{$\mathrm{GM\text{-}Q}$ $\downarrow$} & \multicolumn{2}{c}{$Q_{95}$ $\downarrow$} & \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}
+Workload & Eq-3 & Ours & Eq-3 & Ours & Eq-3 & Ours & $p_{\text{boot}}$ / Drift Wins \\
+\midrule
+STATS & 1.75 & \textbf{1.68} & 2.767 & \textbf{2.749} & \textbf{38.59} & 42.27 & $p{=}0.473$ \\
+IMDB & 1.46 & \textbf{1.45} & \textbf{1.740} & 1.776 & \textbf{5.61} & 6.64 & $p{=}0.066$ \\
+ERGAST-F1 & 1.41 & \textbf{1.38} & 1.829 & \textbf{1.766} & 7.32 & \textbf{6.54} & $p{<}0.001$ \\
+\midrule
+Drift (w/o FB) & \textbf{4.54} & 5.47 & \textbf{10.02} & 11.37 & \textbf{5,332} & 6,890 & 22/24 PG (Eq: 22/24) \\
+Drift (w/ FB) & \textbf{4.54} & 6.07 & \textbf{10.02} & 11.07 & 5,332 & \textbf{2,324} & 14/24 Eq; 24/24 Sp. \\
+\bottomrule
+\end{tabular}
+\end{table}

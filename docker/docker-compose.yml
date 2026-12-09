@@ -1,0 +1,41 @@
+# Isolated HedgeCE PostgreSQL 16.6 + pg_hint_plan 1.6.3 container (port 55433)
+# Separate container, port, and named volume (hedgece_pgdata) from adace-pg16 / mace-pg16.
+name: hedgece
+
+services:
+  hedgece-pg16:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: hedgece-pg:16.6-hint
+    container_name: hedgece-pg16
+    shm_size: 2gb
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_INITDB_ARGS: "--data-checksums"
+    ports:
+      - "55433:5432"
+    volumes:
+      - hedgece_pgdata:/var/lib/postgresql/data
+      - ${HEDGECE_DATASETS_DIR:-../../../../datas/datas/datasets}:/source:ro
+      - ./initdb:/docker-entrypoint-initdb.d:ro
+    command:
+      - postgres
+      - -c
+      - shared_buffers=4GB
+      - -c
+      - work_mem=64MB
+      - -c
+      - maintenance_work_mem=1GB
+      - -c
+      - max_wal_size=8GB
+      - -c
+      - random_page_cost=1.1
+      - -c
+      - track_io_timing=on
+      - -c
+      - pg_hint_plan.enable_hint=on
+    restart: unless-stopped
+
+volumes:
+  hedgece_pgdata:

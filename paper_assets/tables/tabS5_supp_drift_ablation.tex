@@ -1,0 +1,46 @@
+% Supplementary Table S5: Full 24-tier SQL drift ablation across standalone & PG modes
+\begin{table*}[t]
+\centering
+\scriptsize
+\caption{Complete 24-tier WDB SQL drift ablation (47,200 queries) for standalone \texttt{HedgeCE} and plug-in \texttt{HedgeCE@PG} under zero-feedback (\texttt{w/o FB}) and online-feedback (\texttt{w/ FB}) modes. Cells show mean tier $\mathrm{GM\text{-}Q}$ ($\Delta\log Q$ vs.\ Full), mean $Q_{50}$, mean $Q_{95}$, PG wins on $Q_{95}$, and tier W/T/L vs.\ Full on $Q_{95}$ in \texttt{w/ FB}. \textbf{Bold} marks the best value per metric column in each mode block.}
+\label{tab:supp_drift_ablation}
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.12}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+Mode & Variant & w/o FB GM-Q ($\Delta$) & w/o FB $Q_{50}$ & w/o FB $Q_{95}$ & w/o FB PG ($Q_{95}$) & w/ FB GM-Q ($\Delta$) & w/ FB $Q_{50}$ & w/ FB $Q_{95}$ & w/ FB PG ($Q_{95}$) & w/ FB Full W/T/L \\
+\midrule
+Standalone HedgeCE & \textbf{HedgeCE (Full)} & 11.37 & 5.47 & 6,890 & 22/24 & 11.07 & 6.07 & 2,324 & 23/24 & --- \\
+ & w/ Dense Softmax (a=1) & 9.805 ($-$0.138) & 4.19 & 6,565 & 22/24 & 9.354 ($-$0.138) & 4.66 & 2,227 & 23/24 & 3/7/14 \\
+ & w/o Schema-RAG & 9.258 ($-$0.183) & 3.95 & 5,864 & 22/24 & \textbf{8.927} ($-$0.183) & 4.42 & 2,219 & 23/24 & 4/6/14 \\
+ & w/o RAG Z-Scoring & 9.517 ($-$0.163) & 4.21 & 6,415 & 22/24 & 9.146 ($-$0.157) & 4.72 & \textbf{2,210} & 23/24 & 4/10/10 \\
+ & w/o Router \& Veto & 11.37 ($-$0.002) & 5.46 & 6,970 & 22/24 & 11.37 ($+$0.002) & 5.46 & 6,970 & 22/24 & 14/0/10 \\
+ & w/o Q1 (Keep Veto) & 11.37 ($-$0.002) & 5.46 & 6,970 & 22/24 & 11.06 ($-$0.002) & 6.06 & 2,324 & 23/24 & 2/21/1 \\
+ & w/o Online Veto & 11.37 (0.000) & 5.47 & 6,890 & 22/24 & 11.37 ($+$0.004) & 5.47 & 6,890 & 22/24 & 14/0/10 \\
+ & w/o [lo, hi] Out-Clamp & 11.37 (0.000) & 5.47 & 6,890 & 22/24 & 11.07 (0.000) & 6.07 & 2,324 & 23/24 & 0/24/0 \\
+ & Equal-3 & 10.02 ($-$0.111) & 4.54 & \textbf{5,332} & 22/24 & 10.02 ($-$0.107) & 4.54 & 5,332 & 22/24 & 14/0/10 \\
+ & Single Expert L & 10.71 ($-$0.065) & 4.85 & 7,627 & 22/24 & 10.71 ($-$0.062) & 4.85 & 7,627 & 22/24 & 13/0/11 \\
+ & Single Expert T2 & \textbf{9.133} ($-$0.216) & \textbf{3.93} & 7,240 & 22/24 & 9.133 ($-$0.212) & \textbf{3.93} & 7,240 & 22/24 & 14/0/10 \\
+ & Single Expert N & 16.57 ($+$0.321) & 9.07 & 6,059 & 22/24 & 16.57 ($+$0.325) & 9.07 & 6,059 & 22/24 & 22/0/2 \\
+ & Spine Only & 70.02 ($+$0.982) & 67.34 & 6,611 & 23/24 & 70.02 ($+$0.986) & 67.34 & 6,611 & 23/24 & 21/2/1 \\
+ & RAG-as-Candidate Only & 23.34 ($+$0.510) & 16.41 & 7,192 & 20/24 & 23.34 ($+$0.513) & 16.41 & 7,192 & 20/24 & 23/0/1 \\
+\midrule
+Plug-In HedgeCE@PG & \textbf{HedgeCE (Full)} & 12.38 & \textbf{4.45} & 179,457 & 21/24 & 14.03 & 5.55 & 190,475 & 23/24 & --- \\
+ & w/ Dense Softmax (a=1) & 12.66 ($+$0.011) & 4.49 & 212,462 & 21/24 & 14.14 ($+$0.005) & 5.56 & 194,754 & 23/24 & 9/13/2 \\
+ & w/o Schema-RAG & 12.55 ($+$0.007) & 4.48 & 222,560 & 21/24 & 14.08 ($+$0.003) & 5.55 & 197,616 & 23/24 & 8/13/3 \\
+ & w/o RAG Z-Scoring & 12.60 ($+$0.005) & 4.47 & 222,970 & 20/24 & 14.11 ($+$0.002) & 5.55 & 191,547 & 23/24 & 9/11/4 \\
+ & w/o Router \& Veto & 12.37 ($-$0.004) & \textbf{4.45} & 179,489 & 21/24 & 12.37 ($-$0.182) & \textbf{4.45} & 179,489 & 21/24 & 3/0/21 \\
+ & w/o Q1 (Keep Veto) & 12.37 ($-$0.004) & \textbf{4.45} & 179,489 & 21/24 & 14.03 ($-$0.001) & 5.54 & 190,258 & 23/24 & 0/22/2 \\
+ & w/o Online Veto & 12.38 (0.000) & \textbf{4.45} & 179,457 & 21/24 & 12.38 ($-$0.178) & \textbf{4.45} & 179,457 & 21/24 & 3/0/21 \\
+ & w/o [lo, hi] Out-Clamp & 12.38 (0.000) & \textbf{4.45} & 179,457 & 21/24 & 14.03 (0.000) & 5.55 & 190,475 & 23/24 & 0/24/0 \\
+ & Equal-3 & 13.08 ($+$0.045) & 4.56 & 228,823 & 21/24 & 13.08 ($-$0.133) & 4.56 & 228,823 & 21/24 & 11/0/13 \\
+ & Single Expert L & 26.98 ($+$0.529) & 9.14 & 1.43M & 10/24 & 26.98 ($+$0.351) & 9.14 & 1.43M & 10/24 & 22/0/2 \\
+ & Single Expert T2 & 12.76 ($+$0.018) & 4.51 & 243,955 & 21/24 & 12.76 ($-$0.160) & 4.51 & 243,955 & 21/24 & 5/0/19 \\
+ & Single Expert N & \textbf{10.66} ($-$0.043) & 4.54 & \textbf{28,120} & 21/24 & \textbf{10.66} ($-$0.222) & 4.54 & \textbf{28,120} & 21/24 & 7/0/17 \\
+ & Spine Only & 244.8 ($+$1.746) & 188.8 & 503,116 & 24/24 & 244.8 ($+$1.568) & 188.8 & 503,116 & 24/24 & 20/3/1 \\
+ & RAG-as-Candidate Only & 107.7 ($+$1.522) & 75.24 & 776,913 & 9/24 & 107.7 ($+$1.344) & 75.24 & 776,913 & 9/24 & 24/0/0 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

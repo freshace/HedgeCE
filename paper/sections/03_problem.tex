@@ -1,0 +1,49 @@
+% ====================================================================
+% Section 3: Problem Definition
+% ====================================================================
+\section{Problem Definition}
+\label{sec:problem}
+
+\subsection{Supported Query Scope and Dual-Spine Interface}
+\label{sec:prob_scope}
+
+Let $\mathcal{D}$ be a relational database schema with base relations $\{R_1, \dots, R_m\}$. We consider conjunctive Select-Project-Join (SPJ) queries $q = (V_q, E_q, \mathcal{P}_q)$, where $V_q \subseteq \{R_1, \dots, R_m\}$ denotes scanned relation instances with aliases, $E_q$ is a set of equi-join edges $(T_u.c_u = T_v.c_v)$, and $\mathcal{P}_q$ is a conjunction of single-column filter predicates over numeric, categorical, timestamp, and string attributes supporting equality (\texttt{=}, \texttt{!=}), range (\texttt{<}, \texttt{<=}, \texttt{>}, \texttt{>=}, \texttt{BETWEEN}), set membership (\texttt{IN}), and prefix matching (\texttt{LIKE}). Let $y(q) \ge 1$ denote the true cardinality clamped below at $1$, and write $y_{\log}(q) = \log \max(y(q), 1)$.
+
+Every prediction in \method{} starts from a log-space spine anchor $a(q) = \log \max(\hat{y}_{\text{spine}}(q), 1)$ paired with catalog-derived cardinality bounds $[lo(q), hi(q)]$. This unified interface supports two deployment modes with an identical expert-gating core:
+\begin{itemize}
+    \item \textbf{Standalone Mode (\method{}):} The anchor $a(q)$ is computed internally by an endogenous Catalog Spine from local precomputed table synopses (Section~\ref{sec:method_spine}), without calling any external optimizer.
+    \item \textbf{Plug-In Mode (\plugin{X}):} Given an existing black-box estimator $X$ such as PostgreSQL, PRICE, MSCN, or FactorJoin, its scalar log-prediction supplies $a(q) = \log \max(\hat{y}_X(q), 1)$ while \method{} extracts the same local catalog features and bounds directly from the SQL query and local synopses.
+\end{itemize}
+Because downstream experts predict either $y_{\log}(q)$ or the spine residual $r(q) = y_{\log}(q) - a(q)$, switching between standalone and plug-in modes requires changing only the anchor source.
+
+\subsection{Evaluation Metrics and Statistical Testing}
+\label{sec:prob_metrics}
+
+We evaluate estimator quality along two standard axes with distinct quantile notation:
+\begin{enumerate}
+    \item \textbf{Cardinality Q-error ($Q_{50}$--$Q_{99}$, $\mathrm{GM\text{-}Q}$):} Estimation accuracy of predicted cardinality $\hat{y}$ relative to ground truth $y$ is measured by Q-error~\cite{moerkotte2009preventing},
+    \begin{equation}
+    \label{eq:qerror}
+    Q(y, \hat{y}) = \max\!\left(\frac{\max(\hat{y}, 1)}{\max(y, 1)},\; \frac{\max(y, 1)}{\max(\hat{y}, 1)}\right) \ge 1.
+    \end{equation}
+    We report median $Q_{50}$, upper quantiles $Q_{75}, Q_{90}, Q_{95}, Q_{99}$, worst-case $\mathrm{Max}$, arithmetic $\mathrm{Mean}$, and the geometric mean Q-error ($\mathrm{GM\text{-}Q} = \exp\!\big(\frac{1}{N}\sum_{i=1}^N \log Q_i\big)$), whose logarithm equals the mean log-error $\log\text{-MAE}$. Because $\mathrm{GM\text{-}Q}$ weights multiplicative errors uniformly on the log scale without letting one outlier dominate arithmetic Mean, paired statistical comparisons on $\log Q$ test both central accuracy ($Q_{50}$) and overall multiplicative fidelity ($\mathrm{GM\text{-}Q}$) alongside tail quantiles ($Q_{95}$, $Q_{99}$).
+    \item \textbf{End-to-End Plan-error ($\mathrm{P\text{-}error}$):} Physical query-plan quality inside PostgreSQL~16.6 is measured by Plan-error ($\mathrm{P\text{-}error}$)~\cite{han2021cardinality},
+    \begin{equation}
+    \label{eq:perror}
+    \mathrm{P\text{-}error}(q, \hat{c}) = \frac{\mathrm{Cost}(P(\hat{c}), c^\star)}{\mathrm{Cost}(P(c^\star), c^\star)} \ge 1,
+    \end{equation}
+    where $\hat{c}$ contains estimated cardinalities for all connected multi-table subplans ($|S| \ge 2$) of $q$, $c^\star$ contains true subplan cardinalities, $P(\cdot)$ is the physical join and scan plan selected by PostgreSQL under those estimates, and $\mathrm{Cost}(\cdot, c^\star)$ re-costs the fixed physical plan under $c^\star$. We denote $\mathrm{P\text{-}error}$ percentiles as $P_{50}$--$P_{99}$ alongside Mean and Max, and single-query CPU compilation latency percentiles as $\mathrm{Lat.\ }P_{50}$--$P_{99}$.
+\end{enumerate}
+
+Significance tests for paired comparisons ($\log Q$, $Q_{50}$, $Q_{95}$, $Q_{99}$, and paired $\log \mathrm{P\text{-}error}$) use a paired template-cluster bootstrap protocol. Queries sharing the same canonical structural template $t(q)$ exhibit correlated errors and violate i.i.d.\ assumptions. We therefore resample entire template clusters with replacement $B{=}2{,}000$ times, recompute the target metric across paired predictions per draw, and apply sequential Holm-Bonferroni correction~\cite{holm1979simple} ($p_{\text{Holm}}$) across compared baselines. To avoid notation collision, we reserve $Q_{p}$ ($Q_{50}$--$Q_{99}$) for Q-error quantiles and \texttt{R1}/\texttt{R2} (or \texttt{Q1}/\texttt{Q2} stage labels in code) for routing stages; for clarity throughout the text, we refer to the fast consensus path as \emph{consensus stage} (\texttt{Q1}) and the sparse gating stage as \emph{sparse-gate stage} (\texttt{Q2}).
+
+\subsection{System Objectives}
+\label{sec:prob_obj}
+
+Given a historical query pool $\mathcal{D}_{\text{pool}} = \{(q_i, y_i)\}_{i=1}^{N_{\text{pool}}}$ filtered via canonicalized SQL signature deduplication against evaluation workload $\mathcal{D}_{\text{test}}$ (removing any training query sharing sorted relations, normalized join edges, and sorted normalized predicates with any test query to enforce zero pool--test overlap), \method{} targets four objectives:
+\begin{enumerate}
+    \item \textbf{Central and Upper-Tail Accuracy:} Improve median $Q_{50}$, $\mathrm{GM\text{-}Q}$, and tail quantiles $Q_{95}$--$Q_{99}$ simultaneously across diverse relational schemas.
+    \item \textbf{Zero-Retrain Drift Control:} Bound upper-quantile error growth under unseen predicate constants, join depths, filter counts, and cardinality shifts via sparse gating and online feedback veto.
+    \item \textbf{Sub-Millisecond CPU Compilation Latency:} Keep median and mean single-query (\texttt{batch=1}) CPU latency below 1\,ms for practical integration in query optimization loops.
+    \item \textbf{Leak-Free Plug-In Compatibility:} Improve existing DBMS and learned estimators using the same architecture without base retraining or template leakage.
+\end{enumerate}

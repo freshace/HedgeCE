@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.DS_Store
+Thumbs.db
+~$*
+
+# LaTeX build intermediates (keep paper/*.pdf sources & prebuilt assets)
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.spl
+paper/*.blg
+paper/*.bbl
+paper/*.toc
+paper/*.lof
+paper/*.lot
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="78mm" viewBox="0 0 1100 475">
+<defs>
+  <style>
+    .serif { font-family: "Times New Roman", "Liberation Serif", "DejaVu Serif", serif; fill: #111827; }
+    .sans { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+    .lane-a1 { font-size: 11.1px; font-weight: 700; fill: #16325C; }
+    .lane-a2 { font-size: 11.1px; font-weight: 700; fill: #784405; }
+    .lane-b { font-size: 11.5px; font-weight: 700; fill: #224A1B; }
+    .stage-hdr { font-size: 10.1px; font-weight: 700; fill: #111827; }
+    .hdr { font-size: 9.8px; font-weight: bold; fill: #111827; }
+    .sub { font-size: 8.9px; fill: #1F2937; }
+    .foot { font-size: 8.8px; fill: #1F2937; }
+    .ext-sans { font-size: 12.2px; font-weight: 700; fill: #111827; }
+    .ext-math { font-size: 12.2px; font-weight: bold; fill: #111827; }
+    .extsub { font-size: 9.8px; fill: #374151; }
+    .br { font-size: 8.6px; font-weight: bold; fill: #111827; }
+    .fb { font-size: 8.5px; font-style: italic; fill: #7C2D12; }
+  </style>
+  <marker id="arr-k" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.0" markerHeight="6.0" orient="auto">
+    <path d="M 0 1.4 L 9 5 L 0 8.6 z" fill="#1F2937"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="1100" height="475" fill="#FFFFFF"/>
+<svg x="34.0" y="42.0" width="48.0" height="48.0" viewBox="0 0 1024 1024"><path d="M870.4 57.6C780.8 19.2 652.8 0 512 0 371.2 0 243.2 19.2 153.6 57.6 51.2 102.4 0 153.6 0 211.2l0 595.2c0 57.6 51.2 115.2 153.6 153.6C243.2 1004.8 371.2 1024 512 1024c140.8 0 268.8-19.2 358.4-57.6 96-38.4 153.6-96 153.6-153.6L1024 211.2C1024 153.6 972.8 102.4 870.4 57.6L870.4 57.6zM812.8 320C729.6 352 614.4 364.8 512 364.8 403.2 364.8 294.4 352 211.2 320 115.2 294.4 70.4 256 70.4 211.2c0-38.4 51.2-76.8 140.8-108.8C294.4 76.8 403.2 64 512 64c102.4 0 217.6 19.2 300.8 44.8 89.6 32 140.8 70.4 140.8 108.8C953.6 256 908.8 294.4 812.8 320L812.8 320zM819.2 505.6C736 531.2 620.8 550.4 512 550.4c-108.8 0-217.6-19.2-307.2-44.8C115.2 473.6 64 435.2 64 396.8L64 326.4C128 352 172.8 384 243.2 396.8 326.4 416 416 428.8 512 428.8c96 0 185.6-12.8 268.8-32C851.2 384 896 352 960 326.4l0 76.8C960 435.2 908.8 473.6 819.2 505.6L819.2 505.6zM819.2 710.4c-83.2 25.6-198.4 44.8-307.2 44.8-108.8 0-217.6-19.2-307.2-44.8C115.2 684.8 64 646.4 64 601.6L64 505.6c64 32 108.8 57.6 179.2 76.8C326.4 601.6 416 614.4 512 614.4c96 0 185.6-12.8 268.8-32C851.2 563.2 896 537.6 960 505.6l0 96C960 646.4 908.8 684.8 819.2 710.4L819.2 710.4zM512 960c-108.8 0-217.6-19.2-307.2-44.8C115.2 889.6 64 851.2 64 812.8l0-96c64 32 108.8 57.6 179.2 76.8 76.8 19.2 172.8 32 262.4 32 96 0 185.6-12.8 268.8-32 76.8-19.2 121.6-44.8 185.6-76.8l0 96c0 38.4-51.2 76.8-140.8 108.8C736 947.2 614.4 960 512 960L512 960zM512 960" fill="#1F2937"/></svg>
+<text x="58" y="106" class="sans ext-sans" text-anchor="middle">Local</text>
+<text x="58" y="121" class="sans ext-sans" text-anchor="middle">Catalog</text>
+<line x1="88" y1="88" x2="136" y2="88" stroke="#1F2937" stroke-width="1.3" marker-end="url(#arr-k)"/>
+<svg x="33.0" y="288.0" width="50.0" height="50.0" viewBox="0 0 1024 1024"><path d="M301.3 496.7c-23.8 0-40.2-10.5-41.6-26.9H205c0.9 43.4 36.9 70.3 93.9 70.3 59.1 0 95-28.4 95-75.5 0-35.8-20-55.9-64.5-64.5l-29.1-5.6c-23.8-4.7-33.8-11.9-33.8-24.2 0-15 13.3-24.5 33.4-24.5 20.1 0 35.3 11.1 36.6 27h53c-0.9-41.7-37.5-70.3-90.3-70.3-54.4 0-89.7 28.9-89.7 73 0 35.5 21.2 58 62.5 65.8l29.7 5.9c25.8 5.2 35.6 11.9 35.6 24.4 0.1 14.7-14.5 25.1-36 25.1zM928 140H96c-17.7 0-32 14.3-32 32v496c0 17.7 14.3 32 32 32h380v112H304c-8.8 0-16 7.2-16 16v48c0 4.4 3.6 8 8 8h432c4.4 0 8-3.6 8-8v-48c0-8.8-7.2-16-16-16H548V700h380c17.7 0 32-14.3 32-32V172c0-17.7-14.3-32-32-32z m-40 488H136V212h752v416zM828.5 486.7h-95.8V308.5h-57.4V534h153.2zM529.9 540.1c14.1 0 27.2-2 39.1-5.8l13.3 20.3h53.3L607.9 511c21.1-20 33-51.1 33-89.8 0-73.3-43.3-118.8-110.9-118.8s-111.2 45.3-111.2 118.8c-0.1 73.7 43 118.9 111.1 118.9z m0-190c31.6 0 52.7 27.7 52.7 71.1 0 16.7-3.6 30.6-10 40.5l-5.2-6.9h-48.8L542 491c-3.9 0.9-8 1.4-12.2 1.4-31.7 0-52.8-27.5-52.8-71.2 0.1-43.6 21.2-71.1 52.9-71.1z" fill="#1F2937"/></svg>
+<text x="58" y="353" class="sans ext-sans" text-anchor="middle">SQL Query</text>
+<text x="58" y="369" class="sans ext-sans" text-anchor="middle">&#x201C;q&#x201D;</text>
+<line x1="89" y1="326" x2="136" y2="326" stroke="#1F2937" stroke-width="1.3" marker-end="url(#arr-k)"/>
+<svg x="1013.0" y="286.0" width="50.0" height="50.0" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2" fill="none" stroke="#1F2937" stroke-width="1.6"/><path d="M9 4.5 V2.8 C9 2.3 9.4 2 9.9 2 H14.1 C14.6 2 15 2.3 15 2.8 V4.5 Z" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.5"/><path d="M8.5 9.2 H15.5 M8.5 12.2 H12.5" stroke="#1F2937" stroke-width="1.4" stroke-linecap="round"/><path d="M9 17.5 V15.2 M12 17.5 V13.8 M15 17.5 V14.6" stroke="#1F2937" stroke-width="1.6" stroke-linecap="round"/></svg>
+<text x="1038" y="351" class="sans ext-sans" text-anchor="middle">Hedged</text>
+<text x="1038" y="368" class="serif ext-math" text-anchor="middle">&#x0177;<tspan dy="2.5" font-size="8.6">HedgeCE/@X</tspan></text>
+<text x="1038" y="385" class="serif extsub" text-anchor="middle">(Lat. P50 0.53&#x2013;0.71 ms)</text>
+<rect x="122" y="10" width="404" height="162" rx="14.0" fill="#EEF4FA" stroke="#5B86B8" stroke-width="1.35"/>
+<text x="324" y="29" class="sans lane-a1" text-anchor="middle">(a1) Standalone Mode (HedgeCE): Endogenous Catalog Spine</text>
+<rect x="136" y="40" width="178" height="108" rx="9.0" fill="#DAE6F2" stroke="#6E94C2" stroke-width="1.05"/>
+<text x="225" y="56" class="sans stage-hdr" text-anchor="middle">Local Synopses</text>
+<rect x="146" y="65" width="158" height="32" rx="5.5" fill="#FFFFFF" stroke="#1F2937" stroke-width="0.95"/>
+<text x="225" y="84.5" class="serif sub" text-anchor="middle">60k-Row Uniform Sample</text>
+<rect x="146" y="105" width="158" height="32" rx="5.5" fill="#FFFFFF" stroke="#1F2937" stroke-width="0.95"/>
+<text x="225" y="124.5" class="serif sub" text-anchor="middle">64-Bin Hist &#x00B7; Top-64 MCV</text>
+<line x1="314" y1="94" x2="332" y2="94" stroke="#1F2937" stroke-width="1.2" marker-end="url(#arr-k)"/>
+<rect x="332" y="40" width="180" height="108" rx="9.0" fill="#DAE6F2" stroke="#6E94C2" stroke-width="1.05"/>
+<text x="422" y="56" class="sans stage-hdr" text-anchor="middle">Endogenous Anchor</text>
+<rect x="342" y="65" width="160" height="32" rx="5.5" fill="#FFFFFF" stroke="#1F2937" stroke-width="0.95"/>
+<text x="422" y="84.5" class="serif sub" text-anchor="middle">Sample &#x00D7; Fanout + Hub (0.25)</text>
+<rect x="342" y="105" width="160" height="32" rx="5.5" fill="#FFFFFF" stroke="#1F2937" stroke-width="0.95"/>
+<text x="422" y="124.5" class="serif sub" text-anchor="middle"><tspan font-style="italic">a</tspan><tspan dy="2" font-size="7">cat</tspan><tspan dy="-2">(q) &amp; Band [lo, hi]</tspan></text>
+<text x="324" y="162" class="serif foot" text-anchor="middle">Self-contained &#x00B7; Local synopses &#x00B7; 22/24 Q95 drift wins vs. PRICE</text>
+<circle cx="548" cy="91" r="14.5" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.15"/>
+<text x="548" y="94.8" class="sans stage-hdr" text-anchor="middle">OR</text>
+<rect x="570" y="10" width="404" height="162" rx="14.0" fill="#FCF5E5" stroke="#B7791F" stroke-width="1.35"/>
+<text x="772" y="29" class="sans lane-a2" text-anchor="middle">(a2) Plug-In Mode (HedgeCE@X): External Black-Box Spine</text>
+<rect x="584" y="40" width="178" height="108" rx="9.0" fill="#F5E8C8" stroke="#C68E35" stroke-width="1.05"/>
+<text x="673" y="56" class="sans stage-hdr" text-anchor="middle">Frozen Base Estimator X</text>
+<rect x="594" y="65" width="158" height="32" rx="5.5" fill="#FFFFFF" stroke="#1F2937" stroke-width="0.95"/>
+<text x="673" y="84.5" class="serif sub" text-anchor="middle">PG &#x00B7; PRICE &#x00B7; MSCN &#x00B7; FJ</text>
+<rect x="594" y="105" width="158" height="32" rx="5.5" fill="#FFFFFF" stroke="#1F2937" stroke-width="0.95"/>
+<text x="673" y="124.5" class="serif sub" text-anchor="middle">Zero Base Retrain / Intrusion</text>
+<line x1="762" y1="94" x2="780" y2="94" stroke="#1F2937" stroke-width="1.2" marker-end="url(#arr-k)"/>
+<rect x="780" y="40" width="180" height="108" rx="9.0" fill="#F5E8C8" stroke="#C68E35" stroke-width="1.05"/>
+<text x="870" y="56" class="sans stage-hdr" text-anchor="middle">External Anchor</text>
+<rect x="790" y="65" width="160" height="32" rx="5.5" fill="#FFFFFF" stroke="#1F2937" stroke-width="0.95"/>
+<text x="870" y="84.5" class="serif sub" text-anchor="middle">Scalar log &#x0177;<tspan dy="2" font-size="7">X</tspan><tspan dy="-2">(q) Override</tspan></text>
+<rect x="790" y="105" width="160" height="32" rx="5.5" fill="#FFFFFF" stroke="#1F2937" stroke-width="0.95"/>
+<text x="870" y="124.5" class="serif sub" text-anchor="middle"><tspan font-style="italic">a</tspan><tspan dy="2" font-size="7">X</tspan><tspan dy="-2">(q) + Local Band [lo, hi]</tspan></text>
+<text x="772" y="162" class="serif foot" text-anchor="middle">Drop-in uplift &#x00B7; 11/12 Q95 &amp; 11/12 GM-Q wins vs. X</text>
+<polyline points="324,172 324,196 360,196" fill="none" stroke="#1F2937" stroke-width="1.25" marker-end="url(#arr-k)"/>
+<polyline points="772,172 772,196 736,196" fill="none" stroke="#1F2937" stroke-width="1.25" marker-end="url(#arr-k)"/>
+<rect x="362" y="183" width="372" height="26" rx="12.0" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.15"/>
+<text x="548" y="199.5" text-anchor="middle"><tspan class="sans stage-hdr">Unified Spine Interface: </tspan><tspan class="serif hdr"><tspan font-style="italic">a</tspan>(q) &#x2208; {<tspan font-style="italic">a</tspan><tspan dy="2" font-size="7">cat</tspan><tspan dy="-2">, </tspan><tspan font-style="italic">a</tspan><tspan dy="2" font-size="7">X</tspan><tspan dy="-2">}, Band [lo, hi]</tspan></tspan></text>
+<line x1="548" y1="209" x2="548" y2="226" stroke="#1F2937" stroke-width="1.3" marker-end="url(#arr-k)"/>
+<rect x="122" y="226" width="852" height="238" rx="14.0" fill="#EDF4E8" stroke="#6A8D52" stroke-width="1.35"/>
+<text x="548" y="451" class="sans lane-b" text-anchor="middle">(b) Shared Unified Risk-Hedged Sparse Gating Core (Identical Architecture Across Both Spines)</text>
+<rect x="136" y="240" width="204" height="188" rx="10.0" fill="#DCEAD3" stroke="#7FA065" stroke-width="1.05"/>
+<text x="238" y="258" class="sans stage-hdr" text-anchor="middle">Stage I: 44-d Feats &amp; 3 Experts</text>
+<rect x="146" y="268" width="184" height="56" rx="6.0" fill="#FFFFFF" stroke="#1F2937" stroke-width="0.95"/>
+<text x="238" y="290" class="serif hdr" text-anchor="middle">44-d Schema &amp; Stat Feats</text>
+<text x="238" y="309" class="serif sub" text-anchor="middle">22 Topology + 22 Stat &#x2192; Z &#x2208; &#x211D;&#x2074;&#x2074;</text>
+<rect x="146" y="336" width="184" height="56" rx="6.0" fill="#FFFFFF" stroke="#1F2937" stroke-width="0.95"/>
+<text x="238" y="358" class="serif hdr" text-anchor="middle">3 Cross-Fitted Experts</text>
+<text x="238" y="377" class="serif sub" text-anchor="middle">L (Huber) &#x00B7; T2 (L2) &#x00B7; N (MLP)</text>
+<text x="238" y="413" class="serif foot" text-anchor="middle">5-Fold Template GroupKFold OOF</text>
+<line x1="340" y1="326" x2="356" y2="326" stroke="#1F2937" stroke-width="1.25" marker-end="url(#arr-k)"/>
+<rect x="356" y="240" width="174" height="188" rx="10.0" fill="#DCEAD3" stroke="#7FA065" stroke-width="1.05"/>
+<text x="443" y="258" class="sans stage-hdr" text-anchor="middle">Stage II: Schema-RAG &amp; Trigger</text>
+<rect x="366" y="270" width="154" height="50" rx="6.0" fill="#FFFFFF" stroke="#1F2937" stroke-width="0.95"/>
+<text x="443" y="290" class="serif hdr" text-anchor="middle">Two-Level Schema-RAG</text>
+<text x="443" y="308" class="serif sub" text-anchor="middle">Z-kNN &#x2192; <tspan font-style="italic">r</tspan><tspan dy="2" font-size="7">mem</tspan><tspan dy="-2">, </tspan><tspan font-style="italic">d</tspan><tspan dy="2" font-size="7">knn</tspan><tspan dy="-2">, </tspan><tspan font-style="italic">&#x03C3;</tspan><tspan dy="2" font-size="7">r</tspan></text>
+<line x1="443" y1="320" x2="443" y2="336" stroke="#1F2937" stroke-width="1.2" marker-end="url(#arr-k)"/>
+<polygon points="443,336 513,370 443,404 373,370" fill="#FBF0D1" stroke="#1F2937" stroke-width="1.05"/>
+<text x="443" y="366" class="serif hdr" text-anchor="middle">OOD or</text>
+<text x="443" y="380" class="serif hdr" text-anchor="middle"><tspan font-style="italic">s</tspan>(q) &gt; <tspan font-style="italic">&#x03C4;</tspan><tspan dy="2" font-size="7">dis</tspan><tspan dy="-2">?</tspan></text>
+<rect x="570" y="240" width="390" height="188" rx="10.0" fill="#DCEAD3" stroke="#7FA065" stroke-width="1.05"/>
+<text x="765" y="258" class="sans stage-hdr" text-anchor="middle">Stage III: 2-Stage Sparse Router &amp; Guard</text>
+<polyline points="513,370 540,370 540,288 582,288" fill="none" stroke="#1F2937" stroke-width="1.25" marker-end="url(#arr-k)"/>
+<text x="552" y="281" class="serif br" text-anchor="middle">ID, &#x2264;&#x03C4;</text>
+<rect x="582" y="268" width="356" height="42" rx="9.5" fill="#FFFFFF" stroke="#1F2937" stroke-width="0.95"/>
+<text x="760" y="285" class="serif hdr" text-anchor="middle">Q1 Fast Consensus Path (43&#x2013;56%): Skip Neural Gate</text>
+<text x="760" y="301" class="serif sub" text-anchor="middle">Convex [L, T2, N] (w_fast &#x2208; &#x0394;&#x00B2;) &#x2192; Veto / [lo, hi]</text>
+<line x1="513" y1="370" x2="582" y2="370" stroke="#1F2937" stroke-width="1.25" marker-end="url(#arr-k)"/>
+<text x="550" y="383" class="serif br" text-anchor="middle">OOD / &gt;&#x03C4;</text>
+<rect x="582" y="320" width="356" height="80" rx="9.0" fill="#FBF0D1" stroke="#374151" stroke-width="1.05"/>
+<text x="760" y="335" class="sans stage-hdr" text-anchor="middle">Q2 Conditional Sparse Gate &amp; Drift Guard</text>
+<rect x="592" y="344" width="160" height="46" rx="5.5" fill="#FFFFFF" stroke="#1F2937" stroke-width="0.95"/>
+<text x="672.0" y="363" class="serif hdr" text-anchor="middle">Q2 Hedge Gate</text>
+<text x="672.0" y="379" class="serif sub" text-anchor="middle">56-d &#x2192; SiLU MLP &#x2192; 1.5-entmax</text>
+<rect x="770" y="344" width="158" height="46" rx="5.5" fill="#FFFFFF" stroke="#1F2937" stroke-width="0.95"/>
+<text x="849.0" y="363" class="serif hdr" text-anchor="middle">DriftMonitor &amp; Guard</text>
+<text x="849.0" y="379" class="serif sub" text-anchor="middle">evidence_veto(W) &#x00B7; [lo, hi]</text>
+<line x1="752" y1="367" x2="770" y2="367" stroke="#1F2937" stroke-width="1.15" marker-end="url(#arr-k)"/>
+<text x="760" y="415" class="serif fb" text-anchor="middle">Optional Online Feedback: log y &#x2212; a(q) &#x2192; DriftMonitor(W=256) &amp; evidence_veto()</text>
+<polyline points="938,289 950,289 950,326" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+<polyline points="938,360 950,360 950,326" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+<line x1="950" y1="326" x2="1010" y2="326" stroke="#1F2937" stroke-width="1.3" marker-end="url(#arr-k)"/>
+</svg>

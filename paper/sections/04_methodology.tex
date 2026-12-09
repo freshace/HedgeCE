@@ -1,0 +1,155 @@
+% ====================================================================
+% Section 4: Methodology
+% ====================================================================
+\section{The \method{} Framework}
+\label{sec:method}
+
+This section presents the end-to-end design of \method{}. After an overview of the dual-spine architecture (Section~\ref{sec:method_overview}), we detail the dual spine and 44-dimensional schema-and-statistics representation (Section~\ref{sec:method_spine}), the three heterogeneous cross-fitted experts (Section~\ref{sec:method_experts}), the z-scored two-level Schema-RAG historical query memory (Section~\ref{sec:method_rag}), the 56-dimensional $1.5$-entmax sparse gate (Section~\ref{sec:method_gate}), and the two-stage sparse router with sliding-window online feedback control (Section~\ref{sec:method_scheduler}).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_architecture.pdf}
+\caption{\textbf{Dual-spine architecture of \method{}.} \textbf{(a1)} Standalone mode (\method{}) computes an endogenous Catalog Spine $a_{\text{cat}}(q)$ and cardinality bounds $[lo(q), hi(q)]$ from local table synopses. \textbf{(a2)} Plug-in mode (\plugin{X}) accepts a scalar log-prediction $a_X(q)$ from any frozen base estimator $X$ alongside the same local bounds. Both paths converge into \textbf{(b)} the shared risk-hedged sparse gating core.}
+\label{fig:arch}
+\end{figure*}
+
+\subsection{Dual-Spine Architecture Overview}
+\label{sec:method_overview}
+
+As illustrated in Figure~\ref{fig:arch}, \method{} is organized around a dual-spine architecture in which two interchangeable anchor front-ends feed an identical risk-hedged estimation core. In standalone mode (Figure~\ref{fig:arch}a1), an endogenous Catalog Spine constructs a self-contained anchor $a_{\text{cat}}(q)$ and cardinality bounds $[lo(q), hi(q)]$ exclusively from local table samples, equi-depth histograms, and MCV summaries. In plug-in mode (Figure~\ref{fig:arch}a2, denoted \plugin{X}), any frozen optimizer or learned estimator $X$ supplies the scalar anchor $a_X(q) = \log\max(\hat{y}_X(q), 1)$ with zero base retraining or internal modification, while retaining the same local bounds.
+
+Both modes pass through the unified interface $(a(q), [lo(q), hi(q)])$ into a shared core (Figure~\ref{fig:arch}b) comprising 44-dimensional schema-and-statistics feature extraction and three heterogeneous cross-fitted experts (\texttt{Stage~I}), a z-scored two-level \texttt{Schema-RAG} retrieval-augmented historical reliability memory (non-generative, providing context signals rather than generated predictions) and OOD/disagreement trigger (\texttt{Stage~II}), and a two-stage sparse router (\texttt{Stage~III}) that either bypasses neural routing along consensus path \texttt{Q1} (42.6\%--55.8\% of test queries) or invokes the \texttt{Q2} 56-dimensional $1.5$-entmax sparse gate protected by an optional sliding-window online feedback monitor and veto guard. Offline, canonical SQL deduplication removes 26--394 overlapping pool queries relative to $\mathcal{D}_{\text{test}}$, and 5-fold template-grouped \texttt{GroupKFold} cross-fitting plus symmetric leave-one-template-out (LOTO) gate calibration compile into a 10.80--11.21\,MB deployment bundle; online single-subplan inference executes in 0.532--0.709\,ms median CPU latency (0.547--0.729\,ms mean).
+
+\subsection{Dual Spine and 44-Dimensional Representation}
+\label{sec:method_spine}
+
+\textbf{Endogenous Catalog Spine.} In standalone deployment, \method{} computes an endogenous anchor without querying any external DBMS optimizer. Offline catalog construction (\texttt{ANALYZE}) scans base-table snapshots (retaining all numeric attributes and short string/categorical columns while excluding wide free-text blobs, without inspecting any test queries) to build 64-bin equi-depth histograms, top-64 most-common values (MCVs), 4-character prefix NDVs for \texttt{LIKE} filters, key frequency quantiles on non-unique join keys, and a uniform row sample of up to $60{,}000$ rows per table. For query $q$, filtered table sizes $f_t = N_t \cdot s_t$ are evaluated by testing the table's predicate conjunction directly over its uniform sample, preserving arbitrary intra-table attribute correlations, with equi-depth MCV/histogram fallback when needed. Across connected join components, the spine applies greedy minimum-growth containment estimation,
+\begin{equation}
+\label{eq:join_fanout}
+\begin{aligned}
+n &\leftarrow \frac{n \cdot f_v}{\max\!\big(\mathrm{ndv}_{\text{eff}}(u.k),\, \mathrm{ndv}_{\text{eff}}(v.k)\big)}, \\
+\mathrm{ndv}_{\text{eff}}(t, c) &= \max\!\big(\min(\mathrm{ndv}(t.c), f_t), 1\big),
+\end{aligned}
+\end{equation}
+and geometrically blends a rank-aligned frequency-quantile estimator ($w_{\text{hub}}{=}0.25$) on many-to-many star components sharing a single non-unique join key to capture key-skew resonance. In plug-in mode (\plugin{X}), \method{} retains the local synopses for feature extraction and replaces only $a(q)$ with $\log \max(\hat{y}_X(q), 1)$.
+
+\textbf{Feasible Cardinality Bounds.} Rather than trusting tight independence bounds that break under skewed many-to-many joins, \method{} derives cardinality bounds $[lo(q), hi(q)]$ around the filtered Cartesian bound $C(q) = \max(\prod_t f_t, \max_t f_t)$ using widening factor $\alpha_{\text{band}}{=}100$:
+\begin{equation}
+\label{eq:band}
+lo(q) = 1.0, \qquad hi(q) = \alpha_{\text{band}} \cdot C(q).
+\end{equation}
+These bounds primarily supply explicit scale context $(\log lo, \log hi, \log(hi/lo))$ inside the 44-dimensional feature vector; as a post-hoc runtime output clamp, the wide interval operates purely as a zero-overhead sanity guard (triggering on $0/4{,}937$ static and $0/47{,}200$ drift queries once learned experts are calibrated).
+
+\textbf{44-d Schema-Topology and Statistics Vector.} Each query is encoded into two structured 22-dimensional blocks extracted deterministically in 108.3--217.2\,$\mu$s (including endogenous anchor estimation) using canonicalized sorted alias traversal so feature extraction remains bit-identical across runs and hash seeds:
+\begin{itemize}
+    \item \textbf{Schema Topology (22-d):} Number of tables, join edges, filter count, join density, maximum join degree, tree/cycle indicators, leaf count, join diameter, self-join count, FK edge count and ratio, Cartesian gap, equality/range/set predicate ratios, filtered-table ratio, max filters per table, PK/FK filter counts, hub-filtered indicator, and column reuse count.
+    \item \textbf{Anchor Statistics (22-d):} $a(q)$, $\log lo$, $\log hi$, cardinality bound width, per-predicate selectivity statistics (mean, min, max, std), scanned table log-size summaries (mean, max, sum), join-key $\log\mathrm{ndv}$ (mean, min), fanout log-ratios (mean, max), NDV retention ratio, join-column hub reuse, log-ratio between sample and independent histogram selectivities, filtered-table share, max predicates per table, anchor offset relative to independence, and the summed log non-null fraction across predicated columns.
+\end{itemize}
+Pool statistics $(\mu, \sigma)$ standardize the 44 features into $Z \in \mathbb{R}^{44}$ (clipping standard deviations below $10^{-6}$ to 1.0), eliminating the scale domination that distorts raw feature distances when join columns span different numerical magnitudes.
+
+\subsection{Heterogeneous Experts and Leak-Free OOF Cross-Fitting}
+\label{sec:method_experts}
+
+No single parametric loss or model class excels across both common predicates and extreme join tails. \method{} trains three complementary experts over the 45-dimensional expert matrix $X_e = [Z, a(q)] \in \mathbb{R}^{45}$:
+\begin{enumerate}
+    \item \textbf{Huber Residual Tree ($L$):} A LightGBM regressor (250 trees, 63 leaves, learning rate 0.06) optimizing Huber($\delta{=}0.9$) over the anchor residual $r(q) = y_{\log}(q) - a(q)$. Anchored residual learning excels on typical queries and crisp threshold boundaries, producing $\hat{y}^{\log}_L(q) = a(q) + \mathrm{clip}(\hat{r}_L(X_e), -m_{\text{dev}}, m_{\text{dev}})$ where $m_{\text{dev}}$ is the 99.5th percentile of absolute training residuals.
+    \item \textbf{Direct $L_2$ Tree ($T_2$):} A LightGBM regressor (250 trees, 63 leaves, L2 regularization $\lambda_2{=}2.0$) predicting $y_{\log}(q)$ directly with quadratic loss. Direct quadratic optimization penalizes large log-residuals heavily and operates independently of anchor subtraction errors, clamped into $[\log lo(q), \log hi(q)]$.
+    \item \textbf{Smooth Neural MLP ($N$):} A 2-hidden-layer $(96, 48)$ neural network with \texttt{LayerNorm} and \texttt{SiLU} activations trained via Huber($\delta{=}2.0$) on $y_{\log}(q)$ directly. Its smooth decision surface generalizes differently from axis-aligned tree splits across continuous selectivity ranges and executes via cached NumPy dense weights on CPU with zero PyTorch dispatch overhead, clamped into $[\log lo(q), \log hi(q)]$ at inference.
+\end{enumerate}
+
+To prevent information leakage from expert memorization into the downstream fusion gate, \method{} partitions $\mathcal{D}_{\text{pool}}$ into 5 folds via \texttt{GroupKFold} keyed by the CRC32 hash of canonical template keys $t(q)$ (Figure~\ref{fig:oof_crossfit}). Each fold trains $(L^{(f)}, T_2^{(f)}, N^{(f)})$ exclusively on the other four folds to populate unbiased out-of-fold log-predictions $(\hat{y}^{\text{oof}}_L, \hat{y}^{\text{oof}}_{T_2}, \hat{y}^{\text{oof}}_N)$, before refitting the deployment experts $(f_L, f_{T_2}, f_N)$ on the full pool.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig2_oof_crossfit.pdf}
+\caption{\textbf{Offline leak-free cross-fitting and calibration protocol.} Canonical SQL deduplication, 5-fold template-grouped cross-fitting (\texttt{GroupKFold}), and symmetric LOTO gate calibration eliminate pool--test and template memorization leakage.}
+\label{fig:oof_crossfit}
+\end{figure}
+
+\subsection{Two-Level Schema-RAG Historical Query Memory}
+\label{sec:method_rag}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig3_schema_rag.pdf}
+\caption{\textbf{Two-level \texttt{Schema-RAG} historical query memory.} At runtime, \texttt{Schema-RAG} cascades through exact join-subgraph, coarse table-set, and global buckets with distance and recency decay, supplying 6-d reliability context strictly to \texttt{Q2} rather than entering the prediction simplex.}
+\label{fig:schema_rag}
+\end{figure}
+
+As shown in Figure~\ref{fig:schema_rag}, instead of scanning a flat global matrix of raw vectors, Schema-RAG organizes up to $60{,}000$ historical pool slots (capping per-bucket candidates at $8{,}192$ via deterministic stride subsampling) using a two-level structural index over exact join-subgraph keys, coarse table-set buckets, and template signatures. Given query $q$ with standardized features $z \in \mathbb{R}^{44}$, lookup resolves the exact structural bucket first (preferring matching template sub-buckets when at least two supporting slots exist), falls back to the coarse structural bucket ($\mathbb{I}_{\text{degr}}{=}1$), or degrades to the global pool ($\mathbb{I}_{\text{cov}}{=}0$).
+
+Inside the selected bucket (enforcing symmetric leave-one-template-out masking during offline gate training so neither training nor validation queries ever see same-template residuals, and clamping $k \le |\text{valid bucket}|$ to prevent singleton self-leakage), squared Euclidean distances $d_j^2 = \|z - Z_j\|_2^2$ identify up to top $k{=}8$ neighbors, whose influence combines a distance kernel ($\tau_{\text{mem}}{=}0.25$) and sliding-window recency decay ($H_{1/2}{=}4{,}000$ query steps):
+\begin{equation}
+\label{eq:rag_weights}
+\alpha_j = \frac{\exp\!\big(-(d_j^2 - d_{(1)}^2)/\tau_{\text{mem}}\big)\, 2^{-\mathrm{age}_j / H_{1/2}}}{\sum_{l=1}^{k} \exp\!\big(-(d_l^2 - d_{(1)}^2)/\tau_{\text{mem}}\big)\, 2^{-\mathrm{age}_l / H_{1/2}}}.
+\end{equation}
+Using stored true spine residuals $r_j = y_{\log}(q_j) - a(q_j)$, retrieval outputs both a trust-attenuated residual and explicit reliability signals:
+\begin{align}
+\label{eq:rag_outputs}
+r_{\text{mem}}(q) &= \tau_{\text{trust}} \sum_{j=1}^{k} \alpha_j r_j, \qquad \sigma_r(q) = \sqrt{\sum_{j=1}^{k} \alpha_j (r_j - \bar{r})^2}, \\
+d_{\text{knn}}(q) &= (1 + 0.35\,\mathbb{I}_{\text{degr}})\sqrt{\max(d_{(1)}^2, 0)},
+\end{align}
+where $\tau_{\text{trust}} = \min(1, k/3)$ is attenuated by $0.7$ on coarse-bucket fallback and $e^{-1}$ on global fallback. Crucially, Schema-RAG serves strictly as reliability context inside \texttt{Q2}, never as an unguarded candidate in the fusion simplex.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig2b_routing_gate_veto.pdf}
+\caption{\textbf{Core routing, $1.5$-entmax sparse gating, and online drift control.} \textbf{(a)} Orthogonal distance and expert-disagreement tests route low-spread in-distribution queries along the \texttt{Q1} consensus path (42.6\%--55.8\%). \textbf{(b)} When triggered, \texttt{Q2} passes 56-d context through a \texttt{SiLU} MLP and temperature-scaled $1.5$-entmax to prune unreliable candidates to zero (86.9\%--98.1\% in \texttt{Q2}). \textbf{(c)} Online \texttt{DriftMonitor} and \texttt{evidence\_veto} keep net adjustments sign-aligned and bounded within realized bias envelopes.}
+\label{fig:gate}
+\end{figure}
+
+\subsection{Risk-Hedged \texorpdfstring{$1.5$}{1.5}-Entmax Sparse Gate}
+\label{sec:method_gate}
+
+When experts diverge or leave the training support, \method{} invokes the neural fusion gate depicted in Figure~\ref{fig:gate}b. First, we assemble the 56-dimensional gate input directly from $Z$ and clamped residuals without secondary rescaling:
+\begin{equation}
+\label{eq:xg}
+\begin{aligned}
+x_g(q) = \big[&Z(q),\; a(q),\; d_L,\; d_{T_2},\; d_N,\; \tilde{r}_{\text{mem}},\; \log(1{+}d_{\text{knn}}), \\
+&\log(1{+}\sigma_r),\; \mathbb{I}_{\text{cov}},\; \mathbb{I}_{\text{tmpl}},\; \mathbb{I}_{\text{degr}},\; d_{12},\; \tilde{s}(q)\big] \in \mathbb{R}^{56},
+\end{aligned}
+\end{equation}
+where $d_e = \mathrm{clip}(\hat{y}^{\log}_e - a, -12, 12)$ for $e \in \{L, T_2, N\}$, $\tilde{r}_{\text{mem}} = \mathrm{clip}(r_{\text{mem}}, -12, 12)$, $d_{12} = \min(|\hat{y}^{\log}_L - \hat{y}^{\log}_{T_2}|, 12)$, and $\tilde{s}(q) = \min(s(q), 12)$ caps the pairwise expert disagreement $s(q) = \max_{i,j \in \{L, T_2, N\}} |\hat{y}^{\log}_i - \hat{y}^{\log}_j|$.
+
+A compact two-hidden-layer \texttt{SiLU} MLP ($56 \to 64 \to 32 \to 4$, dropout 0.15) maps $x_g$ directly to logits $z \in \mathbb{R}^4$. Instead of dense softmax, which assigns strictly positive weight to misbehaving experts, we apply temperature-scaled $1.5$-entmax~\cite{peters2019sparse} with $T{=}2.0$:
+\begin{equation}
+\label{eq:entmax}
+w(q) = \mathrm{entmax}_{1.5}\!\left(\frac{z}{T}\right) \in \Delta^3, \qquad w_i = \frac{\big[\frac{1}{2}\frac{z_i}{T} + \tau^*(z/T)\big]_+^2}{\sum_j \big[\frac{1}{2}\frac{z_j}{T} + \tau^*(z/T)\big]_+^2},
+\end{equation}
+producing closed-form exact zeros over candidates $[a, L, T_2, N]$ (evaluated backward using a masked square-root guard when the discriminant vanishes) and yielding the log-space hedged estimate $\hat{y}_{\text{gate}}(q) = \exp\!\big(\sum_{e \in \{a,L,T_2,N\}} w_e \hat{y}^{\log}_e\big)$. Here ``risk-hedged'' refers to empirical upper-tail containment via sparse convex pruning and feedback bounding rather than an analytical worst-case guarantee or CVaR optimization objective: the gate minimizes Huber($\delta{=}2.5$) against $y_{\log}$ over frozen OOF candidates with template-grouped early stopping (patience 25). At single-query inference, a branchless 1D NumPy forward pass computes Eq.~\eqref{eq:entmax} in 26.2--37.3\,$\mu$s.
+
+\subsection{Two-Stage Sparse Router and Drift Guard}
+\label{sec:method_scheduler}
+
+During offline calibration, \method{} extracts three pool thresholds: $d_{\text{ood}}$ at the 99th percentile of leave-one-template-out Schema-RAG nearest-neighbor distances (applied with in-bucket safety scale $\gamma_{\text{ood}}{=}2.0$, structural-miss distance inflation $\gamma_{\text{struct}}{=}2.0$ when $\mathbb{I}_{\text{cov}}{=}0$, and feature support guard $|z|_{\max} > 8.0$), disagreement threshold $\tau_{\text{dis}}$ at the median OOF expert spread $s(q)$, and dispersion threshold $\sigma_\tau = \max(Q_{0.90}(\sigma_r), 0.05)$. Concretely, defining the effective distance $d_{\text{eff}}(q) = d_{\text{knn}}(q)\cdot\big(1 + (\gamma_{\text{struct}}-1)(1 - \mathbb{I}_{\text{cov}})\big)$, the support guard flags $\mathrm{ood} \iff \big(d_{\text{eff}}(q) > \gamma_{\text{ood}}\cdot d_{\text{ood}}\big) \lor (z_{\max} > 8.0)$ (equivalently tightening the raw distance threshold from $2\,d_{\text{ood}}$ under structural coverage to $1\,d_{\text{ood}}$ on a structural bucket miss). It also fits a 3-way consensus simplex $w_{\text{fast}} \in \Delta^2$ over agreeing OOF predictions ($s(q) \le \tau_{\text{dis}}$) via Huber($\delta{=}2.0$) BFGS optimization.
+
+At runtime (Figure~\ref{fig:gate}a and Algorithm~\ref{alg:hedgece_infer}), orthogonal OOD and disagreement tests execute a two-stage routing policy:
+\begin{itemize}
+    \item \textbf{\texttt{Q1} Fast Consensus ($\neg\text{OOD} \land s(q) \le \tau_{\text{dis}} \land \sigma_r \le \sigma_\tau$):} Skip the neural gate feature assembly and MLP forward pass completely; return $\hat{y}_{\log} = w_{\text{fast}}^\top [\hat{y}^{\log}_L, \hat{y}^{\log}_{T_2}, \hat{y}^{\log}_N]$.
+    \item \textbf{\texttt{Q2} Sparse Hedge Gate ($\text{OOD} \lor s(q) > \tau_{\text{dis}} \lor \sigma_r > \sigma_\tau$):} Evaluate the 56-d $1.5$-entmax gate in Eq.~\eqref{eq:entmax} to select and blend reliable candidates dynamically whenever consensus fails or queries leave local training support.
+\end{itemize}
+Finally, whenever online execution feedback is enabled (denoted \texttt{w/ FB}, as opposed to feedback-disabled \texttt{w/o FB}; Figure~\ref{fig:gate}c), the monitor tracks the latest $W{=}256$ realized query residuals $r_t = \log y_t - a(q_t)$ (requiring at least $64$ observations) for bias magnitude $|\bar{r}_W|$ and sign consistency $c_W$. Across both \texttt{Q1} and \texttt{Q2}, the online veto guard restricts the net correction $\delta = \hat{y}_{\log} - a(q)$ to stay sign-aligned with the observed bias (when $|\bar{r}_W| \ge 0.25, c_W \ge 0.70$) within $|\delta| \le |\bar{r}_W| + 0.5$ (and $0.0$ when no systematic bias shift is confirmed), before clamping $\exp(\hat{y}_{\log})$ to $[lo(q), hi(q)]$.
+
+\begin{algorithm}[t]
+\caption{Online Two-Stage Sparse-Gated Inference}
+\label{alg:hedgece_infer}
+\DontPrintSemicolon
+\KwIn{Query $q$; spine $a(q)$, band $[lo, hi]$; experts $(f_L, f_{T_2}, f_N)$; \texttt{Schema-RAG}; gate $g_\theta$; thresholds $(d_{\text{ood}}, \gamma_{\text{ood}}{=}2, \gamma_{\text{struct}}{=}2, \tau_{\text{dis}}, \sigma_\tau)$; optional monitor $M$}
+\KwOut{Estimated cardinality $\hat{y}_{\text{HedgeCE}}$}
+Extract 44-d vector $\rightarrow$ standardize $Z$; compute $X_e = [Z, a]$ and $z_{\max} = \|Z\|_\infty$\;
+Evaluate experts $c = [a, \hat{y}^{\log}_L, \hat{y}^{\log}_{T_2}, \hat{y}^{\log}_N]^\top$ and spread $s(q) = \max_{i,j \in \{L,T_2,N\}} |c_i - c_j|$\;
+Query \texttt{Schema-RAG}$(Z, \text{struct}, \text{tmpl}) \rightarrow (r_{\text{mem}}, d_{\text{knn}}, \sigma_r, \mathbb{I}_{\text{cov}}, \mathbb{I}_{\text{tmpl}}, \mathbb{I}_{\text{degr}})$\;
+$d_{\text{eff}} \leftarrow d_{\text{knn}}\cdot\big(1 + (\gamma_{\text{struct}}-1)(1-\mathbb{I}_{\text{cov}})\big)$\;
+$\text{ood} \leftarrow (d_{\text{eff}} > \gamma_{\text{ood}}\cdot d_{\text{ood}}) \lor (z_{\max} > 8.0)$;\quad $\text{dis} \leftarrow s(q) > \tau_{\text{dis}} \lor (\sigma_r > \sigma_\tau \land \sigma_r > 0.05)$\;
+\uIf{$\neg\mathrm{ood} \land \neg\mathrm{dis}$}{
+    $\hat{y}_{\log} \leftarrow w_{\text{fast}}^\top c_{L,T_2,N}$ \tcp*{Q1 Consensus: skip gate}
+}
+\Else{
+    Assemble $x_g \in \mathbb{R}^{56}$ via Eq.~\eqref{eq:xg}; compute $w \leftarrow \mathrm{entmax}_{1.5}(g_\theta(x_g)/T)$\;
+    $\hat{y}_{\log} \leftarrow w^\top c$ \tcp*{Q2 Sparse Hedge Gate}
+}
+\If{$M$ is enabled}{
+    $\hat{y}_{\log} \leftarrow a(q) + \mathrm{Veto}(\hat{y}_{\log} - a(q), M)$
+}
+\Return{$\mathrm{clip}(\exp(\hat{y}_{\log}), lo, hi)$}
+\end{algorithm}

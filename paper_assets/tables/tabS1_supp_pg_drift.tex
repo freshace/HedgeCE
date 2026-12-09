@@ -1,0 +1,31 @@
+% Supplementary Table S1: PG-anchored HedgeCE@PG static & 24-tier drift safety audit
+\begin{table*}[t]
+\centering
+\scriptsize
+\caption{Audit of \texttt{HedgeCE@PG} on STATS: (Part~A) static accuracy ($N{=}2{,}749$) across $Q_{50}$--$Q_{99}$ and $\mathrm{GM\text{-}Q}$ against PostgreSQL; (Part~B) 24-tier SQL drift (47,200 queries), where online feedback achieves \textbf{24/24} $\mathrm{GM\text{-}Q}$ and \textbf{24/24} $Q_{99}$ wins vs.\ PostgreSQL whereas unguarded \texttt{Equal-3 (PG)} degrades on 3/24 tiers. \textbf{Bold} marks column minima per block.}
+\label{tab:supp_pg_drift}
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.12}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrc}
+\toprule
+\multicolumn{9}{l}{\textit{Part A: Static STATS Comparison ($N{=}2{,}749$, Full $Q_{50}$--$Q_{99}$ and $\mathrm{GM\text{-}Q}$)}} \\
+Method & $Q_{50}$ & $Q_{75}$ & $Q_{90}$ & $Q_{95}$ & $Q_{99}$ & Mean & $\mathrm{GM\text{-}Q}$ & Holm $p$ ($\log Q$) vs.\ PG \\
+\midrule
+PostgreSQL & 1.87 & 5.02 & 20.27 & 73.35 & 1,600 & 826.7 & 3.325 & --- \\
+HedgeCE@PG (49,908 matched) & \textbf{1.62} & \textbf{3.45} & 13.63 & 45.61 & 1,694 & \textbf{627.4} & 2.766 & $p_{\text{Holm}}{<}0.001$ \\
+\textbf{HedgeCE@PG (main dedup, 49,908)} & 1.63 & 3.46 & \textbf{13.58} & \textbf{45.21} & \textbf{1,450} & 627.5 & \textbf{2.759} & $p_{\text{Holm}}{<}0.001$ \\
+\midrule
+\multicolumn{9}{l}{\textit{Part B: Full 24-Tier WDB SQL Drift (47,200 Statements, $\mathrm{GM\text{-}Q}$ with Mean $Q_{50}$ in Parentheses, plus w/ FB $Q_{95}$ / $Q_{99}$)}} \\
+Drift Family (Tiers, SQLs) & PostgreSQL & Equal-3 (PG) & HedgeCE@PG (w/o FB) & HedgeCE@PG (w/ FB) & w/ FB $Q_{95}$ & w/ FB $Q_{99}$ & Equal-3 Wins ($\mathrm{GM\text{-}Q}$) & w/ FB Wins ($\mathrm{GM\text{-}Q}$ / $Q_{95}$) \\
+\midrule
+Value Shift (8 tiers, 15,213) & 681.7 (550.7) & 7.683 (5.24) & \textbf{6.656} (5.04) & 7.819 (5.36) & 162.1 & 2,082 & 8/8 & \textbf{8/8 / 8/8} \\
+Table Count (5 tiers, 9,997) & 57.36 (14.50) & 32.15 (6.98) & 30.12 (6.47) & \textbf{29.53} (8.10) & 901,063 & 95.17M & 5/5 & \textbf{5/5 / 4/5} \\
+Predicate Count (9 tiers, 17,991) & 12.45 (4.83) & \textbf{8.459} (3.01) & 8.608 (3.16) & 11.77 (4.63) & 6,662 & 10.82M & 9/9 & \textbf{9/9 / 9/9} \\
+Label Shift (2 tiers, 3,999) & 10.89 (4.49) & \textbf{7.796} (2.80) & 7.839 (2.87) & 10.29 (4.06) & 2,412 & 2.87M & 2/2 & \textbf{2/2 / 2/2} \\
+\midrule
+All 24 Tiers (47,200) & 244.8 (188.8) & 13.08 (4.56) & \textbf{12.38} (4.45) & 14.03 (5.55) & 190,475 & 24.12M & 24/24 & \textbf{24/24 / 23/24} \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

@@ -1,0 +1,52 @@
+% Supplementary Table S2: Full Q50-Q99 + Max quantiles across 12 plug-in configs
+\begin{table*}[t]
+\centering
+\scriptsize
+\caption{Complete Q-error quantile ladder ($Q_{50}$--$Q_{99}$, Max) and $\mathrm{GM\text{-}Q}$ for the 12 plug-in configurations. Best value in every column per $(dataset, X)$ block is in \textbf{bold}.}
+\label{tab:supp_plugin_quantiles}
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.12}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllrrrrrrr}
+\toprule
+Dataset & Base $X$ & Variant & $Q_{50}$ $\downarrow$ & $Q_{75}$ $\downarrow$ & $Q_{90}$ $\downarrow$ & $Q_{95}$ $\downarrow$ & $Q_{99}$ $\downarrow$ & Max $\downarrow$ & $\mathrm{GM\text{-}Q}$ $\downarrow$ \\
+\midrule
+STATS & PG & Base PG & 1.87 & 5.02 & 20.27 & 73.35 & \textbf{1,600} & \textbf{765,164} & 3.325 \\
+ &  & \textbf{HedgeCE@PG} & \textbf{1.62} & \textbf{3.45} & \textbf{13.63} & \textbf{45.61} & 1,694 & 1.01M & \textbf{2.766} \\
+\cmidrule(lr){2-10}
+STATS & PRICE & Base PRICE & 1.87 & 4.38 & 12.46 & 35.55 & 580.0 & \textbf{76,031} & 2.948 \\
+ &  & \textbf{HedgeCE@PRICE} & \textbf{1.73} & \textbf{3.38} & \textbf{9.58} & \textbf{23.35} & \textbf{532.0} & 144,338 & \textbf{2.589} \\
+\cmidrule(lr){2-10}
+STATS & MSCN & Base MSCN & 3.38 & 11.15 & 57.69 & 224.6 & 2,991 & \textbf{89,419} & 5.909 \\
+ &  & \textbf{HedgeCE@MSCN} & \textbf{2.05} & \textbf{4.98} & \textbf{18.86} & \textbf{60.52} & \textbf{1,111} & 202,104 & \textbf{3.416} \\
+\cmidrule(lr){2-10}
+STATS & FactorJoin & Base FactorJoin & 2.87 & 9.04 & 29.60 & 79.50 & 1,077 & 22,426 & 4.282 \\
+ &  & \textbf{HedgeCE@FactorJoin} & \textbf{1.67} & \textbf{2.92} & \textbf{6.96} & \textbf{18.13} & \textbf{233.8} & \textbf{15,860} & \textbf{2.360} \\
+\midrule
+IMDB & PG & Base PG & 1.96 & 4.17 & 19.04 & 49.44 & 879.6 & 3,432 & 3.108 \\
+ &  & \textbf{HedgeCE@PG} & \textbf{1.40} & \textbf{2.48} & \textbf{4.44} & \textbf{9.19} & \textbf{26.80} & \textbf{117.8} & \textbf{1.889} \\
+\cmidrule(lr){2-10}
+IMDB & PRICE & Base PRICE & \textbf{1.78} & \textbf{2.98} & 8.40 & 16.15 & 70.90 & 235.1 & \textbf{2.452} \\
+ &  & \textbf{HedgeCE@PRICE} & 2.35 & 4.23 & \textbf{7.78} & \textbf{11.28} & \textbf{24.67} & \textbf{149.7} & 2.773 \\
+\cmidrule(lr){2-10}
+IMDB & MSCN & Base MSCN & 2.72 & 5.07 & 16.91 & 27.38 & 101.4 & 417.3 & 3.468 \\
+ &  & \textbf{HedgeCE@MSCN} & \textbf{1.48} & \textbf{2.51} & \textbf{6.34} & \textbf{9.58} & \textbf{23.92} & \textbf{83.82} & \textbf{1.978} \\
+\cmidrule(lr){2-10}
+IMDB & FactorJoin & Base FactorJoin & 2.84 & 5.49 & 13.04 & \textbf{23.17} & \textbf{67.37} & \textbf{106.1} & 3.312 \\
+ &  & \textbf{HedgeCE@FactorJoin} & \textbf{1.38} & \textbf{2.43} & \textbf{7.03} & 34.78 & 2,512 & 20,130 & \textbf{2.368} \\
+\midrule
+ERGAST-F1 & PG & Base PG & 1.60 & 3.30 & 11.30 & 27.48 & 114.2 & 533.0 & 2.410 \\
+ &  & \textbf{HedgeCE@PG} & \textbf{1.37} & \textbf{2.12} & \textbf{3.82} & \textbf{5.96} & \textbf{19.60} & \textbf{58.60} & \textbf{1.724} \\
+\cmidrule(lr){2-10}
+ERGAST-F1 & PRICE & Base PRICE & \textbf{1.43} & 2.48 & 6.45 & 14.58 & 67.97 & 830.4 & 2.062 \\
+ &  & \textbf{HedgeCE@PRICE} & \textbf{1.43} & \textbf{2.07} & \textbf{3.87} & \textbf{5.94} & \textbf{20.39} & \textbf{62.35} & \textbf{1.760} \\
+\cmidrule(lr){2-10}
+ERGAST-F1 & MSCN & Base MSCN & 3.68 & 10.25 & 28.00 & 77.87 & 910.7 & 23,835 & 5.193 \\
+ &  & \textbf{HedgeCE@MSCN} & \textbf{1.59} & \textbf{2.48} & \textbf{4.50} & \textbf{7.70} & \textbf{22.78} & \textbf{196.6} & \textbf{1.955} \\
+\cmidrule(lr){2-10}
+ERGAST-F1 & FactorJoin & Base FactorJoin & 1.41 & 3.04 & 17.37 & 54.83 & 371.5 & 7,857 & 2.488 \\
+ &  & \textbf{HedgeCE@FactorJoin} & \textbf{1.31} & \textbf{1.97} & \textbf{3.67} & \textbf{6.09} & \textbf{21.38} & \textbf{56.66} & \textbf{1.656} \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

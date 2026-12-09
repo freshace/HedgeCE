@@ -1,0 +1,35 @@
+% Table 1: Standalone main benchmark performance for HedgeCE
+\begin{table}[!htb]
+\centering
+\scriptsize
+\caption{Standalone cardinality estimation performance across STATS, IMDB, and ERGAST-F1 (\textbf{bold}: best per column; $^{\dagger\dagger}$: $p_{\text{Holm}}<0.01$ vs.\ \texttt{HedgeCE}).}
+\label{tab:main_benchmarks}
+\setlength{\tabcolsep}{1.8pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Method & $Q_{50}$ $\downarrow$ & $Q_{90}$ $\downarrow$ & $Q_{95}$ $\downarrow$ & $Q_{99}$ $\downarrow$ & Max $\downarrow$ & Mean $\downarrow$ & $\mathrm{GM\text{-}Q}$ $\downarrow$ \\
+\midrule
+\multicolumn{8}{l}{\textit{STATS ($N{=}2{,}749$)}} \\
+PostgreSQL & 1.87 & 20.27 & 73.35 & 1,600 & 765,164 & 826.7 & 3.325$^{\dagger\dagger}$ \\
+PRICE & 1.87 & \textbf{12.46} & \textbf{35.55} & \textbf{580.0} & 76,031 & 145.9 & 2.948$^{\dagger\dagger}$ \\
+MSCN & 3.38 & 57.69 & 224.6 & 2,991 & 89,419 & 224.0 & 5.909$^{\dagger\dagger}$ \\
+FactorJoin & 2.87 & 29.60 & 79.50 & 1,077 & \textbf{22,426} & \textbf{64.17} & 4.282$^{\dagger\dagger}$ \\
+\textbf{HedgeCE} & \textbf{1.68} & 13.27 & 42.27 & 673.5 & 87,488 & 104.7 & \textbf{2.749} \\
+\midrule
+\multicolumn{8}{l}{\textit{IMDB ($N{=}766$)}} \\
+PostgreSQL & 1.96 & 19.04 & 49.44 & 879.6 & 3,432 & 35.48 & 3.108$^{\dagger\dagger}$ \\
+PRICE & 1.78 & 8.40 & 16.15 & 70.90 & 235.1 & 5.51 & 2.452$^{\dagger\dagger}$ \\
+MSCN & 2.72 & 16.91 & 27.38 & 101.4 & 417.3 & 8.35 & 3.468$^{\dagger\dagger}$ \\
+FactorJoin & 2.84 & 13.04 & 23.17 & 67.37 & 106.1 & 6.23 & 3.312$^{\dagger\dagger}$ \\
+\textbf{HedgeCE} & \textbf{1.45} & \textbf{3.67} & \textbf{6.64} & \textbf{22.63} & \textbf{42.23} & \textbf{2.42} & \textbf{1.776} \\
+\midrule
+\multicolumn{8}{l}{\textit{ERGAST-F1 ($N{=}1{,}422$)}} \\
+PostgreSQL & 1.60 & 11.30 & 27.48 & 114.2 & 533.0 & 7.43 & 2.410$^{\dagger\dagger}$ \\
+PRICE & 1.43 & 6.45 & 14.58 & 67.97 & 830.4 & 5.07 & 2.062$^{\dagger\dagger}$ \\
+MSCN & 3.68 & 28.00 & 77.87 & 910.7 & 23,835 & 76.13 & 5.193$^{\dagger\dagger}$ \\
+FactorJoin & 1.41 & 17.37 & 54.83 & 371.5 & 7,857 & 22.57 & 2.488$^{\dagger\dagger}$ \\
+\textbf{HedgeCE} & \textbf{1.38} & \textbf{4.28} & \textbf{6.54} & \textbf{21.70} & \textbf{61.00} & \textbf{2.46} & \textbf{1.766} \\
+\bottomrule
+\end{tabular}
+\end{table}

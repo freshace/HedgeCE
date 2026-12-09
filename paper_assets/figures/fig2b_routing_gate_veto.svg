@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="88.4mm" height="122.0mm" viewBox="0 0 342 472">
+<defs>
+  <style>
+    .serif { font-family: "Times New Roman", "Liberation Serif", "DejaVu Serif", serif; fill: #1F2937; }
+    .sans { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+    .lane-a1 { font-size: 10.5px; font-weight: 700; fill: #16325C; }
+    .lane-b { font-size: 10.5px; font-weight: 700; fill: #224A1B; }
+    .lane-c { font-size: 10.5px; font-weight: 700; fill: #784405; }
+    .hdr { font-size: 9.6px; font-weight: bold; fill: #111827; }
+    .sub { font-size: 8.6px; fill: #374151; }
+    .navy { font-size: 9.0px; font-weight: bold; fill: #1B365D; }
+    .green { font-size: 9.0px; font-weight: bold; fill: #166534; }
+    .amber { font-size: 9.0px; font-weight: bold; fill: #92400E; }
+  </style>
+  <marker id="arr2bv" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+    <path d="M 0 1.4 L 9 5 L 0 8.6 z" fill="#1F2937"/>
+  </marker>
+  <marker id="arr2bg" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+    <path d="M 0 1.4 L 9 5 L 0 8.6 z" fill="#166534"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="342" height="472" fill="#FFFFFF"/>
+<rect x="6" y="6" width="304" height="138" rx="10.0" fill="#EEF4FA" stroke="#5B86B8" stroke-width="1.25"/>
+<text x="158" y="22" class="sans lane-a1" text-anchor="middle">(a) Two-Stage Sparse Router</text>
+<polygon points="80,34 148,79 80,124 12,79" fill="#FBF0D1" stroke="#1F2937" stroke-width="1.0"/>
+<text x="80" y="71" class="serif hdr" text-anchor="middle">OOD or Disagree?</text>
+<text x="80" y="83" class="serif sub" text-anchor="middle">d_eff &gt; 2&#x00B7;d_ood</text>
+<text x="80" y="94" class="serif sub" text-anchor="middle">or s(q) &gt; &#x03C4;_dis</text>
+<line x1="109" y1="53" x2="176" y2="53" stroke="#166534" stroke-width="1.15" marker-end="url(#arr2bg)"/>
+<text x="146" y="48" class="serif green" text-anchor="middle">No</text>
+<line x1="109" y1="105" x2="176" y2="105" stroke="#1F2937" stroke-width="1.15" marker-end="url(#arr2bv)"/>
+<text x="146" y="117" class="serif amber" text-anchor="middle">Yes</text>
+<rect x="176" y="32" width="124" height="42" rx="7.0" fill="#FFFFFF" stroke="#6A8D52" stroke-width="1.0"/>
+<text x="238" y="49" class="serif green" text-anchor="middle">Q1 Fast (43&#x2013;56%)</text>
+<text x="238" y="63" class="serif sub" text-anchor="middle">w_fast^T [L, T2, N]</text>
+<rect x="176" y="84" width="124" height="42" rx="7.0" fill="#F6E4BE" stroke="#B7791F" stroke-width="1.0"/>
+<text x="238" y="101" class="serif amber" text-anchor="middle">Q2 Path &#x2192; Gate</text>
+<text x="238" y="115" class="serif sub" text-anchor="middle">Invoke 56-d 1.5-Entmax</text>
+<rect x="6" y="156" width="304" height="142" rx="10.0" fill="#EDF4E8" stroke="#6A8D52" stroke-width="1.25"/>
+<text x="180" y="173" class="sans lane-b" text-anchor="middle">(b) Q2 Conditional 1.5-Entmax Gate</text>
+<rect x="18" y="184" width="132" height="42" rx="7.0" fill="#D2E4B8" stroke="#1F2937" stroke-width="1.0"/>
+<text x="84" y="202" class="serif hdr" text-anchor="middle">Context x_g &#x2208; &#x211D;&#x2075;&#x2076;</text>
+<text x="84" y="216" class="serif sub" text-anchor="middle">[Z, a, d_{L,T2,N}, RAG, s]</text>
+<line x1="150" y1="205" x2="166" y2="205" stroke="#1F2937" stroke-width="1.15" marker-end="url(#arr2bv)"/>
+<rect x="166" y="184" width="132" height="42" rx="7.0" fill="#CFE2F3" stroke="#1F2937" stroke-width="1.0"/>
+<text x="232" y="202" class="serif hdr" text-anchor="middle">SiLU MLP</text>
+<text x="232" y="216" class="serif sub" text-anchor="middle">56 &#x2192; 64 &#x2192; 32 &#x2192; 4</text>
+<line x1="232" y1="226" x2="232" y2="244" stroke="#1F2937" stroke-width="1.15" marker-end="url(#arr2bv)"/>
+<rect x="166" y="244" width="132" height="44" rx="7.0" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.0"/>
+<text x="232" y="261" class="serif hdr" text-anchor="middle">1.5-Entmax (z / T)</text>
+<text x="232" y="276" class="serif navy" text-anchor="middle">&#x2265;1 zero on 87&#x2013;98% Q2</text>
+<line x1="166" y1="266" x2="150" y2="266" stroke="#1F2937" stroke-width="1.15" marker-end="url(#arr2bv)"/>
+<rect x="18" y="244" width="132" height="44" rx="7.0" fill="#F6E4BE" stroke="#B7791F" stroke-width="1.0"/>
+<text x="84" y="261" class="serif hdr" text-anchor="middle">Log-Space Fusion</text>
+<text x="84" y="276" class="serif sub" text-anchor="middle">&#x03A3; w_e c_e (w &#x2208; &#x0394;&#x00B3;)</text>
+<rect x="6" y="310" width="304" height="156" rx="10.0" fill="#FCF5E5" stroke="#B7791F" stroke-width="1.25"/>
+<text x="218" y="326" class="sans lane-c" text-anchor="middle">(c) Online DriftMonitor &amp; Clamp</text>
+<rect x="18" y="336" width="138" height="46" rx="7.0" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.0"/>
+<text x="87" y="355" class="serif hdr" text-anchor="middle">evidence_veto(&#x03B4;)</text>
+<text x="87" y="370" class="serif sub" text-anchor="middle">L&#x2265;1: &#x00B1;(|r&#x0304;|+0.5) ; L0: &#x00B1;&#x03C4;_v</text>
+<rect x="176" y="336" width="124" height="46" rx="7.0" fill="#DAE6F2" stroke="#1B365D" stroke-width="1.0"/>
+<text x="238" y="355" class="serif navy" text-anchor="middle">Clamp [lo, hi]</text>
+<text x="238" y="370" class="serif hdr" text-anchor="middle">&#x2192; &#x0177;_HedgeCE</text>
+<rect x="18" y="408" width="138" height="46" rx="7.0" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.0"/>
+<text x="87" y="427" class="serif hdr" text-anchor="middle">Feedback (W = 256)</text>
+<text x="87" y="441" class="serif sub" text-anchor="middle">r_t = log y_t &#x2212; a(q_t)</text>
+<polygon points="238,404 300,431 238,458 176,431" fill="#FBF0D1" stroke="#1F2937" stroke-width="1.0"/>
+<text x="238" y="428" class="serif hdr" text-anchor="middle">Drift?</text>
+<text x="238" y="441" class="serif sub" text-anchor="middle">|r&#x0304;|&#x2265;.25, c&#x2265;.70</text>
+<polyline points="238,126 238,149 48,149 48,184" fill="none" stroke="#1F2937" stroke-width="1.15" marker-end="url(#arr2bv)"/>
+<line x1="84" y1="288" x2="84" y2="336" stroke="#1F2937" stroke-width="1.15" marker-end="url(#arr2bv)"/>
+<text x="66" y="305" class="serif navy" text-anchor="middle">&#x0177;_log</text>
+<polyline points="300,53 322,53 322,303 122,303 122,336" fill="none" stroke="#166534" stroke-width="1.15" stroke-dasharray="4,2.5" marker-end="url(#arr2bg)"/>
+<text x="333" y="178" class="serif green" text-anchor="middle" transform="rotate(90 333 178)">Q1 skips MLP &#x2192;</text>
+<line x1="156" y1="359" x2="176" y2="359" stroke="#1F2937" stroke-width="1.15" marker-end="url(#arr2bv)"/>
+<line x1="156" y1="431" x2="176" y2="431" stroke="#1F2937" stroke-width="1.15" marker-end="url(#arr2bv)"/>
+<polyline points="238,404 238,393 87,393 87,382" fill="none" stroke="#B7791F" stroke-width="1.15" stroke-dasharray="3,2" marker-end="url(#arr2bv)"/>
+<text x="192" y="390" class="serif amber" text-anchor="middle">Regime (Yes: L&#x2265;1 / No: L0)</text>
+</svg>

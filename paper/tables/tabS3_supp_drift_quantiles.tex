@@ -1,0 +1,51 @@
+% Supplementary Table S3: Full Q50-Q99 tier-averaged quantiles across 24-tier SQL drift
+\begin{table*}[t]
+\centering
+\scriptsize
+\caption{Tier-averaged Q-error quantiles ($Q_{50}$--$Q_{99}$) and $\mathrm{GM\text{-}Q}$ across the four WDB shift families and all 24 tiers (47,200 queries). Best value in every column per block is in \textbf{bold}.}
+\label{tab:supp_drift_quantiles}
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.12}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrr}
+\toprule
+Drift Family & Method & $Q_{50}$ $\downarrow$ & $Q_{75}$ $\downarrow$ & $Q_{90}$ $\downarrow$ & $Q_{95}$ $\downarrow$ & $Q_{99}$ $\downarrow$ & $\mathrm{GM\text{-}Q}$ $\downarrow$ \\
+\midrule
+Value Shift (8 tiers) & PostgreSQL & 550.7 & 3,323 & 18,116 & 39,400 & 115,877 & 681.7 \\
+ & PRICE & 21.78 & 146.6 & 839.0 & 2,159 & 7,067 & 31.39 \\
+ & MSCN & 21.15 & 92.04 & 310.7 & 649.5 & 2,964 & 23.19 \\
+ & FactorJoin & 26.48 & 104.8 & 324.6 & 632.4 & 2,267 & 24.27 \\
+ & HedgeCE (w/o FB) & \textbf{9.72} & \textbf{43.93} & \textbf{240.2} & \textbf{518.9} & \textbf{1,538} & \textbf{13.96} \\
+ & \textbf{HedgeCE (w/ FB)} & 10.36 & 49.27 & 284.9 & 630.4 & 2,179 & 15.26 \\
+\midrule
+Table Count (5 tiers) & PostgreSQL & 14.50 & 404.4 & 87,639 & 2.33M & 1.59B & 57.36 \\
+ & PRICE & 8.68 & 194.2 & 21,142 & 768,916 & 224.1M & 35.42 \\
+ & MSCN & 6.89 & 116.2 & 5,674 & 74,944 & 2.11M & 21.28 \\
+ & FactorJoin & 31.91 & 379.1 & 48,388 & 1.08M & 233.4M & 96.73 \\
+ & HedgeCE (w/o FB) & \textbf{5.27} & 108.1 & 6,154 & 28,287 & 781,826 & 18.80 \\
+ & \textbf{HedgeCE (w/ FB)} & 6.71 & \textbf{69.13} & \textbf{1,661} & \textbf{8,749} & \textbf{143,744} & \textbf{16.18} \\
+\midrule
+Predicate Count (9 tiers) & PostgreSQL & 4.83 & 28.55 & 561.7 & 9,225 & 10.93M & 12.45 \\
+ & PRICE & 3.74 & 15.06 & 228.0 & 2,846 & 2.32M & 8.869 \\
+ & MSCN & 5.35 & 30.72 & 343.6 & 2,285 & 216,324 & 11.78 \\
+ & FactorJoin & 7.63 & 37.62 & 380.9 & 4,729 & 3.10M & 14.61 \\
+ & HedgeCE (w/o FB) & \textbf{2.47} & 10.67 & 148.6 & 1,851 & 65,267 & 6.115 \\
+ & \textbf{HedgeCE (w/ FB)} & 2.68 & \textbf{10.16} & \textbf{96.91} & \textbf{661.2} & \textbf{25,940} & \textbf{5.771} \\
+\midrule
+Label Shift (2 tiers) & PostgreSQL & 4.49 & 26.45 & 332.7 & 2,466 & 2.87M & 10.89 \\
+ & PRICE & 3.95 & 22.95 & 502.7 & 4,896 & 5.76M & 12.02 \\
+ & MSCN & 22.26 & 127.5 & 3,701 & 25,165 & 1.95M & 37.32 \\
+ & FactorJoin & 6.21 & 33.99 & 389.1 & 2,408 & 1.17M & 12.85 \\
+ & HedgeCE (w/o FB) & \textbf{2.40} & 12.50 & 134.6 & 1,561 & 46,830 & 6.086 \\
+ & \textbf{HedgeCE (w/ FB)} & 2.51 & \textbf{10.49} & \textbf{68.25} & \textbf{516.1} & \textbf{15,846} & \textbf{5.431} \\
+\midrule
+All 24 Tiers (47,200 SQLs) & PostgreSQL & 188.8 & 1,205 & 24,535 & 503,116 & 335.7M & 244.8 \\
+ & PRICE & 10.80 & 96.89 & 4,812 & 162,386 & 48.05M & 22.17 \\
+ & MSCN & 12.34 & 77.03 & 1,723 & 18,784 & 683,540 & 19.69 \\
+ & FactorJoin & 18.85 & 130.9 & 10,364 & 227,099 & 49.88M & 34.79 \\
+ & HedgeCE (w/o FB) & \textbf{5.47} & 42.21 & 1,429 & 6,890 & 191,771 & 11.37 \\
+ & \textbf{HedgeCE (w/ FB)} & 6.07 & \textbf{35.51} & \textbf{483.1} & \textbf{2,324} & \textbf{41,721} & \textbf{11.07} \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

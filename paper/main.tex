@@ -1,0 +1,107 @@
+% ====================================================================
+% HedgeCE - English Journal Manuscript (Elsevier Information Systems)
+% Title: HedgeCE: Risk-Hedged Sparse Gating over Heterogeneous Experts
+%        for Drift-Resilient Cardinality Estimation
+% ====================================================================
+\documentclass[final,5p,times,twocolumn]{elsarticle}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{makecell}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{placeins}
+\usepackage{stfloats}
+\usepackage[ruled,vlined,linesnumbered]{algorithm2e}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\journal{Information Systems}
+\raggedbottom
+\renewcommand{\topfraction}{0.90}
+\renewcommand{\bottomfraction}{0.88}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.75}
+\renewcommand{\dbltopfraction}{0.90}
+\renewcommand{\dblfloatpagefraction}{0.75}
+\setcounter{topnumber}{4}
+\setcounter{dbltopnumber}{3}
+\setcounter{totalnumber}{6}
+
+\newcommand{\method}{\texttt{HedgeCE}}
+\newcommand{\plugin}[1]{\texttt{HedgeCE@#1}}
+
+\widowpenalty=10000
+\clubpenalty=10000
+\brokenpenalty=200
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{\method{}: Risk-Hedged Sparse Gating over Heterogeneous Experts for Drift-Resilient Cardinality Estimation}
+
+\author[inst1]{Taotao Cheng}
+\ead{t1208554@gmail.com}
+
+\author[inst1]{Jia Xu\corref{cor1}}
+\ead{xufine@163.com}
+
+\author[inst1]{Ying Tan}
+\ead{ty7499@swun.edu.cn}
+
+\author[inst2]{Jianying Chen}
+\ead{chenjy@swun.edu.cn}
+
+\cortext[cor1]{Corresponding author.}
+
+\affiliation[inst1]{organization={School of Mathematics, Southwest Minzu University},
+            city={Chengdu},
+            postcode={610041},
+            country={China}}
+
+\affiliation[inst2]{organization={School of Computer Science (Software School), Southwest Minzu University},
+            city={Chengdu},
+            postcode={610041},
+            country={China}}
+
+\begin{abstract}
+Cost-based query optimizers rely on accurate cardinality estimation (CE), yet single estimators often produce large tail errors or fail on unseen queries. Meanwhile, static ensembles propagate inaccurate predictions under workload drift. To address these limitations, we present \method{}, a risk-hedged sparse gating framework over heterogeneous experts supporting both standalone and plug-in CE deployment. \method{} pairs a unified dual-spine interface, built on either a local sample-and-fanout catalog spine or any frozen base estimator, with three cross-fitted experts trained on 44 schema-topology and anchor-statistics features. At inference, a calibrated consensus path bypasses neural gating on 42.6\%--55.8\% of low-disagreement queries; otherwise, a two-stage router invokes temperature-scaled $1.5$-entmax sparse gating informed by two-level historical reliability context and a sliding-window online feedback guard. Across deduplicated STATS, IMDB, and ERGAST-F1 benchmarks, standalone \method{} achieves the lowest median and geometric mean Q-error, significantly outperforming PostgreSQL, PRICE, MSCN, and FactorJoin (Holm-corrected $p \le 0.006$). As a plug-in across 12 configurations over these four baselines, \method{} significantly reduces log Q-error on 11/12 configurations ($p \le 0.004$) and lowers 95th-percentile Q-error on 11/12. Under 24-tier zero-retrain SQL drift (47,200 queries), \method{} limits mean 95th-percentile Q-error to 2,324 versus 18,784--503,116 for baselines, while plug-in \method{} cuts 99th-percentile PostgreSQL~16.6 Plan-error by 55\% on ERGAST-F1 and 72\% on JOB-Light ($p < 0.001$). It executes in 0.53--0.71\,ms single-subplan (1.51--2.17\,ms batched multi-subplan) median CPU latency within a 10.8--11.2\,MB footprint, providing a practical CE backend for relational database systems under evolving workloads without GPU serving.
+\end{abstract}
+
+\begin{keyword}
+Cardinality estimation \sep Query optimization \sep Sparse gating \sep Mixture-of-experts \sep Workload drift \sep Tail-error control
+\end{keyword}
+
+\end{frontmatter}
+
+\input{sections/01_introduction}
+\input{sections/02_related_work}
+\input{sections/03_problem}
+\input{sections/04_methodology}
+\input{sections/05_experiments}
+\input{sections/06_conclusion}
+
+\section*{CRediT authorship contribution statement}
+\textbf{Taotao Cheng:} Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Visualization, Writing -- original draft, Writing -- review \& editing.
+\textbf{Jia Xu:} Conceptualization, Methodology, Validation, Formal analysis, Writing -- review \& editing.
+\textbf{Ying Tan:} Methodology, Supervision, Funding acquisition, Writing -- review \& editing.
+\textbf{Jianying Chen:} Resources, Supervision, Writing -- review \& editing.
+
+\section*{Declaration of competing interest}
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+\section*{Data and code availability}
+The source code, preprocessing scripts, and reproduction artifacts of \method{} are publicly available at \url{https://github.com/freshace/HedgeCE}. All benchmark datasets (STATS, IMDB, ERGAST-F1, and WDB) are publicly available.
+
+\section*{Acknowledgements}
+This work was supported by the National Natural Science Foundation of China (Grant No.~62673404).
+
+\section*{Declaration of generative AI and AI-assisted technologies in the writing process}
+During the preparation of this work the authors used generative AI tools in order to improve readability and language clarity. After using these tools, the authors reviewed and edited the content as needed and take full responsibility for the content of the published article.
+
+\bibliographystyle{elsarticle-num}
+{\small\setlength{\bibsep}{2pt plus 0.3pt}\bibliography{references}}
+
+\end{document}
