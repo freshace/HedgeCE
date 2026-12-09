@@ -1,0 +1,93 @@
+{
+ "dataset": "stats",
+ "anchor_source": "planner",
+ "catalog": {
+  "n_bins": 64,
+  "top_k_mcv": 64,
+  "prefix_len": 4,
+  "sample_rows": 60000,
+  "chunk_rows": 400000,
+  "max_code_values": 400000,
+  "numeric_tol": 1e-12
+ },
+ "anchor": {
+  "mode": "sample",
+  "join_mode": "fanout",
+  "hub_weight": 0.25,
+  "band_alpha": 100.0,
+  "floor": 1.0,
+  "hist_blend": 0.0,
+  "cap_log_gap": 30.0
+ },
+ "memory": {
+  "k": 8,
+  "max_slots": 60000,
+  "max_candidates": 8192,
+  "zscore": true,
+  "cosine": false,
+  "temperature": 0.25,
+  "decay_half_life": 4000.0,
+  "min_support": 3,
+  "density_k": 8,
+  "ood_quantile": 0.99,
+  "fallback_global": true,
+  "fallback_penalty": 1.0,
+  "degraded_trust": 0.7,
+  "degraded_distance_penalty": 0.35,
+  "portable_features": "meta"
+ },
+ "gate": {
+  "hidden": [
+   64,
+   32
+  ],
+  "alpha": 1.5,
+  "temperature": 2.0,
+  "dropout": 0.15,
+  "lr": 0.003,
+  "weight_decay": 0.01,
+  "epochs": 180,
+  "patience": 25,
+  "batch_size": 1024,
+  "huber_delta": 2.5,
+  "entropy_reg": 0.0,
+  "anchor_prior": 0.0,
+  "seed": 42,
+  "candidates": "oof",
+  "tail_weight": false,
+  "modulate": false
+ },
+ "scheduler": {
+  "d_ood": null,
+  "d_quantile": 0.99,
+  "z_ood": 8.0,
+  "ood_scale": 2.0,
+  "require_structure": false,
+  "structure_d_scale": 2.0,
+  "disagree_tau": null,
+  "disagree_quantile": 0.5,
+  "sigma_tau": null,
+  "sigma_quantile": 0.9,
+  "drift_window": 256,
+  "drift_min_feedback": 64,
+  "drift_mean_tau": 0.25,
+  "drift_sign_consistency": 0.7,
+  "drift_severe_tau": 0.6,
+  "drift_confirm_frac": 0.7,
+  "abstain_shrink": 1.0,
+  "max_log_scale": 1.0,
+  "max_scale_ratio": 3.0,
+  "quad4_trust": 0.75,
+  "portable_mem_weight": 0.75,
+  "veto_tau": 0.0,
+  "q1_policy": "convex",
+  "veto_slack": 0.5,
+  "enable_ood_override": false,
+  "quad4_nocov_cap": 0.5
+ },
+ "seeds": [
+  42
+ ],
+ "device": "cpu",
+ "n_boot": 2000
+}
