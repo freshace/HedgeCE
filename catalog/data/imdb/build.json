@@ -1,0 +1,37 @@
+{
+ "dataset": "imdb",
+ "tables": 21,
+ "rows_total": 74190187.0,
+ "columns_with_stats": 107,
+ "sample_tables": {
+  "aka_name": 59644,
+  "aka_title": 60434,
+  "cast_info": 60144,
+  "char_name": 60072,
+  "comp_cast_type": 4,
+  "company_name": 60172,
+  "company_type": 4,
+  "complete_cast": 59889,
+  "info_type": 113,
+  "keyword": 59912,
+  "kind_type": 7,
+  "link_type": 18,
+  "movie_companies": 60036,
+  "movie_info": 60327,
+  "movie_info_idx": 59681,
+  "movie_keyword": 60269,
+  "movie_link": 29997,
+  "name": 60102,
+  "person_info": 59911,
+  "role_type": 12,
+  "title": 60135
+ },
+ "coverage": {
+  "columns": 107.0,
+  "with_stats": 107.0,
+  "coverage": 1.0
+ },
+ "mode": "schema",
+ "seconds": 92.4,
+ "n_queries": 0
+}

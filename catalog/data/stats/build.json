@@ -1,0 +1,24 @@
+{
+ "dataset": "stats",
+ "tables": 8,
+ "rows_total": 1029842.0,
+ "columns_with_stats": 43,
+ "sample_tables": {
+  "badges": 60060,
+  "comments": 59927,
+  "posthistory": 60251,
+  "postlinks": 11102,
+  "posts": 60108,
+  "tags": 1032,
+  "users": 40325,
+  "votes": 60343
+ },
+ "coverage": {
+  "columns": 43.0,
+  "with_stats": 43.0,
+  "coverage": 1.0
+ },
+ "mode": "schema",
+ "seconds": 4.3,
+ "n_queries": 0
+}

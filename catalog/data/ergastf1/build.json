@@ -1,0 +1,30 @@
+{
+ "dataset": "ergastf1",
+ "tables": 14,
+ "rows_total": 545866.0,
+ "columns_with_stats": 98,
+ "sample_tables": {
+  "circuits": 73,
+  "constructorresults": 11082,
+  "constructors": 208,
+  "constructorstandings": 11836,
+  "drivers": 840,
+  "driverstandings": 31578,
+  "laptimes": 60574,
+  "pitstops": 6070,
+  "qualifying": 7397,
+  "races": 976,
+  "results": 23657,
+  "seasons": 68,
+  "status": 134,
+  "target": 31578
+ },
+ "coverage": {
+  "columns": 98.0,
+  "with_stats": 98.0,
+  "coverage": 1.0
+ },
+ "mode": "schema",
+ "seconds": 2.7,
+ "n_queries": 0
+}
