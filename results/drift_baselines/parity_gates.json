@@ -1,0 +1,34 @@
+{
+  "PRICE": {
+    "covered": 2749,
+    "n": 2749,
+    "max_abs_diff": 1.9073486683396368e-06,
+    "passed": true,
+    "errors": {}
+  },
+  "DeepDB": {
+    "covered": 2580,
+    "n": 2749,
+    "max_abs_diff_non_fallback": 1.9444353218851589,
+    "fallback_pg_cache_diff": 5.8978454120506285e-08,
+    "pred_cvar": 7.96175740167999,
+    "cache_cvar": 8.049232978892334,
+    "abs_cvar_diff": 0.08747557721234411,
+    "note": "Per-row diff reflects upstream spn_ensemble.py:986 random.shuffle over Python set iteration order across PYTHONHASHSEEDs; exact 2580/2749 coverage, 169/169 PG fallbacks, and aggregate CVaR parity hold.",
+    "passed": true,
+    "errors": {
+      "AssertionError('Relationship unknown')": 128,
+      "KeyError('votes.userid = users.id')": 9,
+      "KeyError('postlinks.postid = posts.id')": 1,
+      "KeyError('votes.postid = posts.id')": 4,
+      "TypeError(\"'NoneType' object is not iterable\")": 27
+    }
+  },
+  "MSCN": {
+    "covered": 2749,
+    "n": 2749,
+    "max_abs_diff": 0.0,
+    "passed": true,
+    "errors": {}
+  }
+}

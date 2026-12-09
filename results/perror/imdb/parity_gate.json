@@ -1,0 +1,26 @@
+{
+  "dataset": "imdb",
+  "n": 766,
+  "PRICE": {
+    "covered": 766,
+    "n": 766,
+    "max_abs_diff": 3.8146975036568165e-06,
+    "passed": true,
+    "errors": {}
+  },
+  "MSCN": {
+    "covered": 766,
+    "n": 766,
+    "max_abs_diff": 0.0,
+    "passed": true,
+    "errors": {}
+  },
+  "pythonhashseed": "0",
+  "FactorJoin": {
+    "covered": 766,
+    "n": 766,
+    "max_abs_diff": 0.0,
+    "passed": true,
+    "errors": {}
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "dataset": "ergastf1",
+  "n": 1422,
+  "PRICE": {
+    "covered": 1422,
+    "n": 1422,
+    "max_abs_diff": 3.814697322468419e-06,
+    "passed": true,
+    "errors": {}
+  },
+  "MSCN": {
+    "covered": 1422,
+    "n": 1422,
+    "max_abs_diff": 0.0,
+    "passed": true,
+    "errors": {}
+  },
+  "pythonhashseed": "0",
+  "FactorJoin": {
+    "covered": 1422,
+    "n": 1422,
+    "max_abs_diff": 0.0,
+    "passed": true,
+    "errors": {}
+  }
+}

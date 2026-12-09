@@ -1,0 +1,22 @@
+{
+ "dataset": "IMDB",
+ "dataset_key": "imdb",
+ "n_queries": 766,
+ "warmup": 30,
+ "reps": 3,
+ "anchor_us": 44.29,
+ "feat_total_us": 108.25,
+ "L_us": 51.78,
+ "T2_us": 51.54,
+ "N_us": 48.61,
+ "memory_us": 51.25,
+ "gate_us": 37.32,
+ "predict_one_ms": 0.554,
+ "mean_ms": 0.5471,
+ "p50_ms": 0.5386,
+ "p75_ms": 0.6086,
+ "p90_ms": 0.68,
+ "p95_ms": 0.7193,
+ "p99_ms": 0.8308,
+ "max_ms": 1.0021
+}

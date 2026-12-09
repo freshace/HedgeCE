@@ -1,0 +1,22 @@
+{
+ "dataset": "ERGAST-F1",
+ "dataset_key": "ergastf1",
+ "n_queries": 1422,
+ "warmup": 30,
+ "reps": 3,
+ "anchor_us": 45.34,
+ "feat_total_us": 120.87,
+ "L_us": 51.52,
+ "T2_us": 50.37,
+ "N_us": 47.34,
+ "memory_us": 59.68,
+ "gate_us": 34.2,
+ "predict_one_ms": 0.5536,
+ "mean_ms": 0.5512,
+ "p50_ms": 0.5324,
+ "p75_ms": 0.6333,
+ "p90_ms": 0.7341,
+ "p95_ms": 0.8076,
+ "p99_ms": 0.9009,
+ "max_ms": 0.9987
+}

@@ -1,0 +1,24 @@
+{
+  "dataset": "joblight",
+  "n": 70,
+  "PRICE": {
+    "covered": 70,
+    "n": 70,
+    "passed": true,
+    "errors": {}
+  },
+  "MSCN": {
+    "covered": 70,
+    "n": 70,
+    "max_abs_diff": 0.0,
+    "passed": true,
+    "errors": {}
+  },
+  "pythonhashseed": "0",
+  "FactorJoin": {
+    "covered": 70,
+    "n": 70,
+    "passed": true,
+    "errors": {}
+  }
+}

@@ -1,0 +1,22 @@
+{
+ "dataset": "STATS",
+ "dataset_key": "stats",
+ "n_queries": 2749,
+ "warmup": 30,
+ "reps": 3,
+ "anchor_us": 77.22,
+ "feat_total_us": 217.17,
+ "L_us": 52.57,
+ "T2_us": 47.81,
+ "N_us": 48.25,
+ "memory_us": 60.66,
+ "gate_us": 26.17,
+ "predict_one_ms": 0.7341,
+ "mean_ms": 0.7292,
+ "p50_ms": 0.7087,
+ "p75_ms": 0.8597,
+ "p90_ms": 1.0224,
+ "p95_ms": 1.1063,
+ "p99_ms": 1.2721,
+ "max_ms": 1.5724
+}

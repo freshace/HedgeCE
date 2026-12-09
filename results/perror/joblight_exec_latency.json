@@ -1,0 +1,3069 @@
+{
+ "dataset": "joblight",
+ "port": 55433,
+ "timeout_ms": 30000,
+ "reps": 1,
+ "seconds": 579.8,
+ "summary": {
+  "PG16": {
+   "n": 67,
+   "timeouts": 5,
+   "n_non_timeout_plan": 62,
+   "total_exec_s": 425.277727,
+   "mean_exec_ms": 6347.42876119403,
+   "p50_exec_ms": 2307.591,
+   "p90_exec_ms": 23526.1098,
+   "p95_exec_ms": 30000.0,
+   "p99_exec_ms": 30000.0,
+   "max_exec_ms": 30000.0,
+   "mean_plan_ms": 0.37883870967741934,
+   "mean_plan_ms_all_incl_timeout_zero": 0.3505671641791045,
+   "vs_pg_boot": null
+  },
+  "PRICE": {
+   "n": 67,
+   "timeouts": 6,
+   "n_non_timeout_plan": 61,
+   "total_exec_s": 411.672167,
+   "mean_exec_ms": 6144.360701492537,
+   "p50_exec_ms": 2114.0,
+   "p90_exec_ms": 21553.020999999997,
+   "p95_exec_ms": 30000.0,
+   "p99_exec_ms": 30000.0,
+   "max_exec_ms": 30000.0,
+   "mean_plan_ms": 0.3885901639344262,
+   "mean_plan_ms_all_incl_timeout_zero": 0.3537910447761194,
+   "vs_pg_boot": {
+    "delta_log_mean": -0.10364119860105259,
+    "p_boot": 0.191,
+    "p_holm": 0.9550000000000001,
+    "p_holm_6way_incl_oracle": 0.9550000000000001
+   }
+  },
+  "MSCN": {
+   "n": 67,
+   "timeouts": 6,
+   "n_non_timeout_plan": 61,
+   "total_exec_s": 434.305931,
+   "mean_exec_ms": 6482.178074626865,
+   "p50_exec_ms": 1877.711,
+   "p90_exec_ms": 23075.290799999995,
+   "p95_exec_ms": 30000.0,
+   "p99_exec_ms": 30000.0,
+   "max_exec_ms": 30000.0,
+   "mean_plan_ms": 0.4169836065573771,
+   "mean_plan_ms_all_incl_timeout_zero": 0.37964179104477613,
+   "vs_pg_boot": {
+    "delta_log_mean": -0.047039919557974486,
+    "p_boot": 0.622,
+    "p_holm": 1.0,
+    "p_holm_6way_incl_oracle": 1.0
+   }
+  },
+  "FactorJoin": {
+   "n": 67,
+   "timeouts": 7,
+   "n_non_timeout_plan": 60,
+   "total_exec_s": 457.287867,
+   "mean_exec_ms": 6825.1920447761195,
+   "p50_exec_ms": 2512.152,
+   "p90_exec_ms": 24850.790399999987,
+   "p95_exec_ms": 30000.0,
+   "p99_exec_ms": 30000.0,
+   "max_exec_ms": 30000.0,
+   "mean_plan_ms": 0.46033333333333337,
+   "mean_plan_ms_all_incl_timeout_zero": 0.4122388059701493,
+   "vs_pg_boot": {
+    "delta_log_mean": 0.03430948171429549,
+    "p_boot": 0.68,
+    "p_holm": 1.0,
+    "p_holm_6way_incl_oracle": 1.0
+   }
+  },
+  "HedgeCE": {
+   "n": 67,
+   "timeouts": 6,
+   "n_non_timeout_plan": 61,
+   "total_exec_s": 441.66512800000004,
+   "mean_exec_ms": 6592.016835820896,
+   "p50_exec_ms": 2259.165,
+   "p90_exec_ms": 25324.625399999994,
+   "p95_exec_ms": 30000.0,
+   "p99_exec_ms": 30000.0,
+   "max_exec_ms": 30000.0,
+   "mean_plan_ms": 0.39978688524590167,
+   "mean_plan_ms_all_incl_timeout_zero": 0.3639850746268657,
+   "vs_pg_boot": {
+    "delta_log_mean": -0.049858071797075354,
+    "p_boot": 0.577,
+    "p_holm": 1.0,
+    "p_holm_6way_incl_oracle": 1.0
+   }
+  },
+  "HedgeCE@PG": {
+   "n": 67,
+   "timeouts": 6,
+   "n_non_timeout_plan": 61,
+   "total_exec_s": 431.713486,
+   "mean_exec_ms": 6443.484865671641,
+   "p50_exec_ms": 2307.591,
+   "p90_exec_ms": 24076.796999999995,
+   "p95_exec_ms": 30000.0,
+   "p99_exec_ms": 30000.0,
+   "max_exec_ms": 30000.0,
+   "mean_plan_ms": 0.40840983606557374,
+   "mean_plan_ms_all_incl_timeout_zero": 0.3718358208955224,
+   "vs_pg_boot": {
+    "delta_log_mean": -0.05418938779585414,
+    "p_boot": 0.567,
+    "p_holm": 1.0,
+    "p_holm_6way_incl_oracle": 1.0
+   }
+  },
+  "TrueCard": {
+   "n": 67,
+   "timeouts": 6,
+   "n_non_timeout_plan": 61,
+   "total_exec_s": 426.32080099999996,
+   "mean_exec_ms": 6362.997029850746,
+   "p50_exec_ms": 2030.989,
+   "p90_exec_ms": 23869.624799999998,
+   "p95_exec_ms": 30000.0,
+   "p99_exec_ms": 30000.0,
+   "max_exec_ms": 30000.0,
+   "mean_plan_ms": 0.40068852459016396,
+   "mean_plan_ms_all_incl_timeout_zero": 0.36480597014925376,
+   "vs_pg_boot": {
+    "delta_log_mean": -0.1513871048521951,
+    "p_boot": 0.037,
+    "p_holm_6way_incl_oracle": 0.22199999999999998,
+    "p_holm": null
+   }
+  }
+ },
+ "rows": [
+  {
+   "q": 0,
+   "cluster": "('movie_companies', 'movie_info_idx', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'))|(('movie_companies', 'company_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'))",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 1.751,
+     "plan_ms": 0.192,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 1.751,
+     "plan_ms": 0.192,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 1.751,
+     "plan_ms": 0.192,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 1.751,
+     "plan_ms": 0.192,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 1.751,
+     "plan_ms": 0.192,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 1.751,
+     "plan_ms": 0.192,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 1.751,
+     "plan_ms": 0.192,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 1
+  },
+  {
+   "q": 1,
+   "cluster": "('movie_companies', 'movie_info_idx', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'))|(('movie_companies', 'company_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'), ('title', 'production_year', 'LT'))",
+   "n_tables": 3,
+   "methods": {
+    "PRICE": {
+     "exec_ms": 0.531,
+     "plan_ms": 0.27,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 0.531,
+     "plan_ms": 0.27,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 0.531,
+     "plan_ms": 0.27,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 0.531,
+     "plan_ms": 0.27,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 0.091,
+     "plan_ms": 0.207,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 0.091,
+     "plan_ms": 0.207,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 0.531,
+     "plan_ms": 0.27,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 2
+  },
+  {
+   "q": 2,
+   "cluster": "('movie_companies', 'movie_info_idx', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'))|(('movie_companies', 'company_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 0.757,
+     "plan_ms": 0.181,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 0.757,
+     "plan_ms": 0.181,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 0.757,
+     "plan_ms": 0.181,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 0.757,
+     "plan_ms": 0.181,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 0.757,
+     "plan_ms": 0.181,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 0.757,
+     "plan_ms": 0.181,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 0.757,
+     "plan_ms": 0.181,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 1
+  },
+  {
+   "q": 3,
+   "cluster": "('movie_companies', 'movie_info_idx', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'))|(('movie_companies', 'company_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 0.06,
+     "plan_ms": 0.133,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 0.06,
+     "plan_ms": 0.133,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 0.079,
+     "plan_ms": 0.165,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 0.079,
+     "plan_ms": 0.165,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 0.079,
+     "plan_ms": 0.165,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 0.079,
+     "plan_ms": 0.165,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 0.079,
+     "plan_ms": 0.165,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 2
+  },
+  {
+   "q": 4,
+   "cluster": "('movie_companies', 'movie_keyword', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_keyword', 'keyword_id', 'EQ'),)",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 119.842,
+     "plan_ms": 0.236,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 119.842,
+     "plan_ms": 0.236,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 119.842,
+     "plan_ms": 0.236,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 119.842,
+     "plan_ms": 0.236,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 164.961,
+     "plan_ms": 0.322,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 164.961,
+     "plan_ms": 0.322,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 119.842,
+     "plan_ms": 0.236,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 2
+  },
+  {
+   "q": 5,
+   "cluster": "('movie_info', 'movie_keyword', 'title')|(('movie_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('title', 'production_year', 'GT'),)",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 10224.611,
+     "plan_ms": 0.225,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 10224.611,
+     "plan_ms": 0.225,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 10224.611,
+     "plan_ms": 0.225,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 10224.611,
+     "plan_ms": 0.225,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 6538.88,
+     "plan_ms": 0.421,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 6538.88,
+     "plan_ms": 0.421,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 11325.667,
+     "plan_ms": 1.454,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 3
+  },
+  {
+   "q": 6,
+   "cluster": "('movie_info', 'movie_keyword', 'title')|(('movie_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('title', 'production_year', 'GT'),)",
+   "n_tables": 3,
+   "methods": {
+    "TrueCard": {
+     "exec_ms": 3039.957,
+     "plan_ms": 0.263,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 2238.131,
+     "plan_ms": 0.243,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 3963.999,
+     "plan_ms": 0.278,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 3963.999,
+     "plan_ms": 0.278,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 3963.999,
+     "plan_ms": 0.278,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 3963.999,
+     "plan_ms": 0.278,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 4152.592,
+     "plan_ms": 0.259,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 4
+  },
+  {
+   "q": 7,
+   "cluster": "('movie_info', 'movie_keyword', 'title')|(('movie_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('title', 'production_year', 'GT'),)",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 20530.261,
+     "plan_ms": 0.238,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 20530.261,
+     "plan_ms": 0.238,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 20530.261,
+     "plan_ms": 0.238,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 20530.261,
+     "plan_ms": 0.238,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 13570.569,
+     "plan_ms": 0.342,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 22741.874,
+     "plan_ms": 0.274,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 20581.431,
+     "plan_ms": 0.247,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 4
+  },
+  {
+   "q": 8,
+   "cluster": "('movie_info_idx', 'movie_keyword', 'title')|(('movie_info_idx', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 956.622,
+     "plan_ms": 0.236,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 956.622,
+     "plan_ms": 0.236,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 956.622,
+     "plan_ms": 0.236,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 956.622,
+     "plan_ms": 0.236,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 956.622,
+     "plan_ms": 0.236,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 956.622,
+     "plan_ms": 0.236,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 956.622,
+     "plan_ms": 0.236,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 1
+  },
+  {
+   "q": 9,
+   "cluster": "('movie_info_idx', 'movie_keyword', 'title')|(('movie_info_idx', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 3,
+   "methods": {
+    "MSCN": {
+     "exec_ms": 349.379,
+     "plan_ms": 0.304,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 349.379,
+     "plan_ms": 0.304,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 690.237,
+     "plan_ms": 0.21,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 690.237,
+     "plan_ms": 0.21,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 690.237,
+     "plan_ms": 0.21,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 690.237,
+     "plan_ms": 0.21,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 690.237,
+     "plan_ms": 0.21,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 2
+  },
+  {
+   "q": 10,
+   "cluster": "('movie_info_idx', 'movie_keyword', 'title')|(('movie_info_idx', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 1258.167,
+     "plan_ms": 0.276,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 1258.167,
+     "plan_ms": 0.276,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 1258.167,
+     "plan_ms": 0.276,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 1258.167,
+     "plan_ms": 0.276,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 1258.167,
+     "plan_ms": 0.276,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 1258.167,
+     "plan_ms": 0.276,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 1258.167,
+     "plan_ms": 0.276,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 1
+  },
+  {
+   "q": 11,
+   "cluster": "('movie_companies', 'movie_info', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'))|(('movie_companies', 'company_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 2990.274,
+     "plan_ms": 0.257,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 2990.274,
+     "plan_ms": 0.257,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 2990.274,
+     "plan_ms": 0.257,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 2990.274,
+     "plan_ms": 0.257,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 2990.274,
+     "plan_ms": 0.257,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 1891.743,
+     "plan_ms": 0.278,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 3737.13,
+     "plan_ms": 0.37,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 3
+  },
+  {
+   "q": 12,
+   "cluster": "('movie_companies', 'movie_info', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'))|(('movie_companies', 'company_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 2307.591,
+     "plan_ms": 0.322,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 2307.591,
+     "plan_ms": 0.322,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 2307.591,
+     "plan_ms": 0.322,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 2307.591,
+     "plan_ms": 0.322,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 870.629,
+     "plan_ms": 0.308,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 870.629,
+     "plan_ms": 0.308,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 3352.186,
+     "plan_ms": 0.278,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 3
+  },
+  {
+   "q": 13,
+   "cluster": "('movie_companies', 'movie_info', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'))|(('movie_companies', 'company_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 3710.068,
+     "plan_ms": 0.29,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 3710.068,
+     "plan_ms": 0.29,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 3710.068,
+     "plan_ms": 0.29,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 3710.068,
+     "plan_ms": 0.29,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 3710.068,
+     "plan_ms": 0.29,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 3081.229,
+     "plan_ms": 0.318,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 3710.068,
+     "plan_ms": 0.29,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 2
+  },
+  {
+   "q": 14,
+   "cluster": "('cast_info', 'movie_keyword', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_keyword', 'keyword_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 0.309,
+     "plan_ms": 0.204,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 0.309,
+     "plan_ms": 0.204,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 0.309,
+     "plan_ms": 0.204,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 0.309,
+     "plan_ms": 0.204,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 0.309,
+     "plan_ms": 0.204,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 0.309,
+     "plan_ms": 0.204,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 0.309,
+     "plan_ms": 0.204,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 1
+  },
+  {
+   "q": 15,
+   "cluster": "('cast_info', 'movie_keyword', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('title', 'production_year', 'GT'),)",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 106.669,
+     "plan_ms": 0.267,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 106.669,
+     "plan_ms": 0.267,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 106.669,
+     "plan_ms": 0.267,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 106.669,
+     "plan_ms": 0.267,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 117.308,
+     "plan_ms": 0.359,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 107.137,
+     "plan_ms": 0.247,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 107.137,
+     "plan_ms": 0.247,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 3
+  },
+  {
+   "q": 16,
+   "cluster": "('cast_info', 'movie_keyword', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_keyword', 'keyword_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 0.116,
+     "plan_ms": 0.182,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 0.116,
+     "plan_ms": 0.182,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 0.116,
+     "plan_ms": 0.182,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 0.116,
+     "plan_ms": 0.182,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 0.116,
+     "plan_ms": 0.182,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 0.116,
+     "plan_ms": 0.182,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 0.121,
+     "plan_ms": 0.205,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 2
+  },
+  {
+   "q": 17,
+   "cluster": "('cast_info', 'movie_keyword', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_keyword', 'keyword_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 0.234,
+     "plan_ms": 0.137,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 0.234,
+     "plan_ms": 0.137,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 0.234,
+     "plan_ms": 0.137,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 0.234,
+     "plan_ms": 0.137,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 0.234,
+     "plan_ms": 0.137,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 0.234,
+     "plan_ms": 0.137,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 0.234,
+     "plan_ms": 0.137,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 1
+  },
+  {
+   "q": 18,
+   "cluster": "('cast_info', 'movie_keyword', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('title', 'production_year', 'GT'),)",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 18677.971,
+     "plan_ms": 0.22,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 18677.971,
+     "plan_ms": 0.22,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 18677.971,
+     "plan_ms": 0.22,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 18677.971,
+     "plan_ms": 0.22,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 19808.296,
+     "plan_ms": 0.328,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 19808.296,
+     "plan_ms": 0.328,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 20913.116,
+     "plan_ms": 1.421,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 3
+  },
+  {
+   "q": 22,
+   "cluster": "('cast_info', 'movie_companies', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_companies', 'movie_id', 'title', 'id'))|(('cast_info', 'role_id', 'EQ'),)",
+   "n_tables": 3,
+   "methods": {
+    "MSCN": {
+     "exec_ms": 7695.412,
+     "plan_ms": 0.375,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 4537.772,
+     "plan_ms": 0.33,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 4537.772,
+     "plan_ms": 0.33,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 4537.772,
+     "plan_ms": 0.33,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 4537.772,
+     "plan_ms": 0.33,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 4537.772,
+     "plan_ms": 0.33,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 4537.772,
+     "plan_ms": 0.33,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 2
+  },
+  {
+   "q": 23,
+   "cluster": "('cast_info', 'movie_companies', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_companies', 'movie_id', 'title', 'id'))|(('cast_info', 'role_id', 'EQ'),)",
+   "n_tables": 3,
+   "methods": {
+    "MSCN": {
+     "exec_ms": 3704.976,
+     "plan_ms": 0.352,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 3704.976,
+     "plan_ms": 0.352,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 2259.165,
+     "plan_ms": 0.322,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 2259.165,
+     "plan_ms": 0.322,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 2259.165,
+     "plan_ms": 0.322,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 2259.165,
+     "plan_ms": 0.322,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 2259.165,
+     "plan_ms": 0.322,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 2
+  },
+  {
+   "q": 24,
+   "cluster": "('cast_info', 'movie_companies', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_companies', 'movie_id', 'title', 'id'))|(('cast_info', 'role_id', 'EQ'),)",
+   "n_tables": 3,
+   "methods": {
+    "MSCN": {
+     "exec_ms": 573.955,
+     "plan_ms": 0.337,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 554.801,
+     "plan_ms": 0.222,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 554.801,
+     "plan_ms": 0.222,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 554.801,
+     "plan_ms": 0.222,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 554.801,
+     "plan_ms": 0.222,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 554.801,
+     "plan_ms": 0.222,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 554.801,
+     "plan_ms": 0.222,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 2
+  },
+  {
+   "q": 25,
+   "cluster": "('cast_info', 'movie_companies', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_companies', 'movie_id', 'title', 'id'))|(('cast_info', 'role_id', 'EQ'), ('title', 'production_year', 'GT'), ('title', 'production_year', 'LT'))",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 3539.726,
+     "plan_ms": 0.323,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 3539.726,
+     "plan_ms": 0.323,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 3539.726,
+     "plan_ms": 0.323,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 3539.726,
+     "plan_ms": 0.323,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 3539.726,
+     "plan_ms": 0.323,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 3539.726,
+     "plan_ms": 0.323,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 3539.726,
+     "plan_ms": 0.323,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 1
+  },
+  {
+   "q": 26,
+   "cluster": "('cast_info', 'movie_companies', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_companies', 'movie_id', 'title', 'id'))|(('cast_info', 'role_id', 'EQ'), ('title', 'production_year', 'GT'), ('title', 'production_year', 'LT'))",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 2030.989,
+     "plan_ms": 0.232,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 2030.989,
+     "plan_ms": 0.232,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 2030.989,
+     "plan_ms": 0.232,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 10699.254,
+     "plan_ms": 0.317,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 2644.087,
+     "plan_ms": 0.303,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 2644.087,
+     "plan_ms": 0.303,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 2030.989,
+     "plan_ms": 0.232,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 3
+  },
+  {
+   "q": 27,
+   "cluster": "('cast_info', 'movie_companies', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_companies', 'movie_id', 'title', 'id'))|(('cast_info', 'role_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 5158.576,
+     "plan_ms": 0.25,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 5158.576,
+     "plan_ms": 0.25,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 5158.576,
+     "plan_ms": 0.25,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 5158.576,
+     "plan_ms": 0.25,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 5158.576,
+     "plan_ms": 0.25,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 5158.576,
+     "plan_ms": 0.25,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 5158.576,
+     "plan_ms": 0.25,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 1
+  },
+  {
+   "q": 28,
+   "cluster": "('cast_info', 'movie_companies', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_companies', 'movie_id', 'title', 'id'))|(('cast_info', 'role_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 3,
+   "methods": {
+    "MSCN": {
+     "exec_ms": 5226.677,
+     "plan_ms": 0.254,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 3481.993,
+     "plan_ms": 0.237,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 3481.993,
+     "plan_ms": 0.237,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 3481.993,
+     "plan_ms": 0.237,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 3481.993,
+     "plan_ms": 0.237,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 3481.993,
+     "plan_ms": 0.237,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 3481.993,
+     "plan_ms": 0.237,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 2
+  },
+  {
+   "q": 29,
+   "cluster": "('cast_info', 'movie_companies', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_companies', 'movie_id', 'title', 'id'))|(('title', 'production_year', 'GT'),)",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 11129.335,
+     "plan_ms": 0.256,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 11129.335,
+     "plan_ms": 0.256,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 11129.335,
+     "plan_ms": 0.256,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 11129.335,
+     "plan_ms": 0.256,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 11129.335,
+     "plan_ms": 0.256,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 11129.335,
+     "plan_ms": 0.256,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 11129.335,
+     "plan_ms": 0.256,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 1
+  },
+  {
+   "q": 30,
+   "cluster": "('movie_companies', 'movie_keyword', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_companies', 'company_type_id', 'EQ'), ('movie_keyword', 'keyword_id', 'EQ'), ('title', 'production_year', 'GT'), ('title', 'production_year', 'LT'))",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 37.941,
+     "plan_ms": 0.222,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 37.941,
+     "plan_ms": 0.222,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 37.941,
+     "plan_ms": 0.222,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 37.941,
+     "plan_ms": 0.222,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 37.941,
+     "plan_ms": 0.222,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 37.941,
+     "plan_ms": 0.222,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 37.941,
+     "plan_ms": 0.222,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 1
+  },
+  {
+   "q": 31,
+   "cluster": "('movie_companies', 'movie_keyword', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_companies', 'company_type_id', 'EQ'), ('movie_keyword', 'keyword_id', 'EQ'))",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 41.294,
+     "plan_ms": 0.21,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 41.294,
+     "plan_ms": 0.21,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 41.294,
+     "plan_ms": 0.21,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 41.294,
+     "plan_ms": 0.21,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 41.294,
+     "plan_ms": 0.21,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 41.294,
+     "plan_ms": 0.21,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 41.294,
+     "plan_ms": 0.21,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 1
+  },
+  {
+   "q": 32,
+   "cluster": "('movie_companies', 'movie_keyword', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('title', 'production_year', 'GT'),)",
+   "n_tables": 3,
+   "methods": {
+    "MSCN": {
+     "exec_ms": 5283.828,
+     "plan_ms": 0.367,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 5217.148,
+     "plan_ms": 0.377,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 5217.148,
+     "plan_ms": 0.377,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 5217.148,
+     "plan_ms": 0.377,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 5217.148,
+     "plan_ms": 0.377,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 5217.148,
+     "plan_ms": 0.377,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 5217.148,
+     "plan_ms": 0.377,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 2
+  },
+  {
+   "q": 33,
+   "cluster": "('movie_companies', 'movie_info', 'movie_info_idx', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'))|(('movie_companies', 'company_type_id', 'EQ'), ('movie_info', 'info_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'), ('title', 'production_year', 'LT'))",
+   "n_tables": 4,
+   "methods": {
+    "MSCN": {
+     "exec_ms": 587.638,
+     "plan_ms": 0.652,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 587.638,
+     "plan_ms": 0.652,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 587.638,
+     "plan_ms": 0.652,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 587.638,
+     "plan_ms": 0.652,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 634.877,
+     "plan_ms": 0.413,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 634.877,
+     "plan_ms": 0.413,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 1431.527,
+     "plan_ms": 0.431,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 3
+  },
+  {
+   "q": 34,
+   "cluster": "('movie_companies', 'movie_info', 'movie_info_idx', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'))|(('movie_info', 'info_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'))",
+   "n_tables": 4,
+   "methods": {
+    "PG16": {
+     "exec_ms": 1.085,
+     "plan_ms": 0.406,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 1.029,
+     "plan_ms": 0.469,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 1.029,
+     "plan_ms": 0.469,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 1.029,
+     "plan_ms": 0.469,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 1.029,
+     "plan_ms": 0.469,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 1.029,
+     "plan_ms": 0.469,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 1.029,
+     "plan_ms": 0.469,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 2
+  },
+  {
+   "q": 35,
+   "cluster": "('movie_companies', 'movie_info', 'movie_info_idx', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'))|(('movie_companies', 'company_type_id', 'EQ'), ('movie_info', 'info_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'), ('title', 'production_year', 'LT'))",
+   "n_tables": 4,
+   "methods": {
+    "PG16": {
+     "exec_ms": 1651.099,
+     "plan_ms": 0.386,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 1651.099,
+     "plan_ms": 0.386,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 1646.003,
+     "plan_ms": 0.453,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 1646.003,
+     "plan_ms": 0.453,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 1646.003,
+     "plan_ms": 0.453,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 1646.003,
+     "plan_ms": 0.453,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 1601.279,
+     "plan_ms": 0.41,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 3
+  },
+  {
+   "q": 36,
+   "cluster": "('movie_companies', 'movie_info', 'movie_info_idx', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'))|(('movie_companies', 'company_type_id', 'EQ'), ('movie_info', 'info_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'kind_id', 'EQ'))",
+   "n_tables": 4,
+   "methods": {
+    "HedgeCE": {
+     "exec_ms": 1903.763,
+     "plan_ms": 0.433,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 2529.494,
+     "plan_ms": 0.393,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 2529.494,
+     "plan_ms": 0.393,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 2039.613,
+     "plan_ms": 0.725,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 2039.613,
+     "plan_ms": 0.725,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 2039.613,
+     "plan_ms": 0.725,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 1903.763,
+     "plan_ms": 0.433,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 3
+  },
+  {
+   "q": 37,
+   "cluster": "('movie_info', 'movie_info_idx', 'movie_keyword', 'title')|(('movie_info', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_info', 'info_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'kind_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 4,
+   "methods": {
+    "PG16": {
+     "exec_ms": 328.315,
+     "plan_ms": 0.358,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 328.315,
+     "plan_ms": 0.358,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 328.315,
+     "plan_ms": 0.358,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 328.315,
+     "plan_ms": 0.358,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 328.315,
+     "plan_ms": 0.358,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 328.315,
+     "plan_ms": 0.358,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 753.687,
+     "plan_ms": 0.453,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 2
+  },
+  {
+   "q": 38,
+   "cluster": "('movie_info', 'movie_info_idx', 'movie_keyword', 'title')|(('movie_info', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_info', 'info_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'kind_id', 'EQ'))",
+   "n_tables": 4,
+   "methods": {
+    "PRICE": {
+     "exec_ms": 2024.508,
+     "plan_ms": 0.4,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 1877.711,
+     "plan_ms": 0.519,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 2427.874,
+     "plan_ms": 0.367,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 2427.874,
+     "plan_ms": 0.367,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 2427.874,
+     "plan_ms": 0.367,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 2427.874,
+     "plan_ms": 0.367,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 2314.801,
+     "plan_ms": 0.562,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 4
+  },
+  {
+   "q": 39,
+   "cluster": "('movie_info', 'movie_info_idx', 'movie_keyword', 'title')|(('movie_info', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_info', 'info_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 4,
+   "methods": {
+    "PG16": {
+     "exec_ms": 1539.85,
+     "plan_ms": 0.392,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 1539.85,
+     "plan_ms": 0.392,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 1539.85,
+     "plan_ms": 0.392,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 1539.85,
+     "plan_ms": 0.392,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 1539.85,
+     "plan_ms": 0.392,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 1826.043,
+     "plan_ms": 0.403,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 2273.624,
+     "plan_ms": 0.41,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 3
+  },
+  {
+   "q": 40,
+   "cluster": "('movie_companies', 'movie_info', 'movie_keyword', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_info', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 4,
+   "methods": {
+    "PG16": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "PRICE": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "TrueCard": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "MSCN": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "HedgeCE": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "FactorJoin": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    }
+   },
+   "n_distinct_plans": 5
+  },
+  {
+   "q": 41,
+   "cluster": "('movie_companies', 'movie_info', 'movie_keyword', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_info', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'), ('title', 'production_year', 'LT'))",
+   "n_tables": 4,
+   "methods": {
+    "HedgeCE": {
+     "exec_ms": 28680.822,
+     "plan_ms": 0.504,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 16730.748,
+     "plan_ms": 0.426,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 24184.533,
+     "plan_ms": 0.484,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 25561.251,
+     "plan_ms": 0.483,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 25561.251,
+     "plan_ms": 0.483,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 25561.251,
+     "plan_ms": 0.483,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    }
+   },
+   "n_distinct_plans": 5
+  },
+  {
+   "q": 42,
+   "cluster": "('movie_companies', 'movie_info', 'movie_keyword', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_info', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 4,
+   "methods": {
+    "TrueCard": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "PG16": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "PRICE": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "MSCN": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "HedgeCE": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "FactorJoin": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    }
+   },
+   "n_distinct_plans": 6
+  },
+  {
+   "q": 43,
+   "cluster": "('cast_info', 'movie_companies', 'movie_keyword', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_companies', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_keyword', 'keyword_id', 'EQ'),)",
+   "n_tables": 4,
+   "methods": {
+    "TrueCard": {
+     "exec_ms": 1300.687,
+     "plan_ms": 0.455,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 1575.945,
+     "plan_ms": 0.462,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 1575.945,
+     "plan_ms": 0.462,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 1245.35,
+     "plan_ms": 0.503,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 1176.216,
+     "plan_ms": 0.435,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 1694.764,
+     "plan_ms": 0.409,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 1176.216,
+     "plan_ms": 0.435,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 5
+  },
+  {
+   "q": 44,
+   "cluster": "('cast_info', 'movie_info', 'movie_info_idx', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'))|(('movie_info', 'info_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'))",
+   "n_tables": 4,
+   "methods": {
+    "MSCN": {
+     "exec_ms": 1479.52,
+     "plan_ms": 0.408,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 1114.985,
+     "plan_ms": 0.377,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 1114.985,
+     "plan_ms": 0.377,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 1114.985,
+     "plan_ms": 0.377,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 1114.985,
+     "plan_ms": 0.377,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 1114.985,
+     "plan_ms": 0.377,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 1834.289,
+     "plan_ms": 0.443,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 3
+  },
+  {
+   "q": 45,
+   "cluster": "('cast_info', 'movie_info', 'movie_info_idx', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'))|(('movie_info', 'info_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'), ('title', 'production_year', 'LT'))",
+   "n_tables": 4,
+   "methods": {
+    "PG16": {
+     "exec_ms": 1220.799,
+     "plan_ms": 0.489,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 1220.799,
+     "plan_ms": 0.489,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 1220.799,
+     "plan_ms": 0.489,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 1220.799,
+     "plan_ms": 0.489,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 1220.799,
+     "plan_ms": 0.489,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 1220.799,
+     "plan_ms": 0.489,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 3721.629,
+     "plan_ms": 0.488,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 2
+  },
+  {
+   "q": 46,
+   "cluster": "('cast_info', 'movie_info', 'movie_info_idx', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'))|(('movie_info', 'info_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'))",
+   "n_tables": 4,
+   "methods": {
+    "MSCN": {
+     "exec_ms": 7584.269,
+     "plan_ms": 0.483,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 7584.269,
+     "plan_ms": 0.483,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 6674.53,
+     "plan_ms": 0.377,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 6674.53,
+     "plan_ms": 0.377,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 4206.254,
+     "plan_ms": 0.375,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 4206.254,
+     "plan_ms": 0.375,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 7584.269,
+     "plan_ms": 0.483,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 3
+  },
+  {
+   "q": 47,
+   "cluster": "('cast_info', 'movie_companies', 'movie_info', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'))|(('cast_info', 'role_id', 'EQ'), ('movie_info', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'), ('title', 'production_year', 'LT'))",
+   "n_tables": 4,
+   "methods": {
+    "MSCN": {
+     "exec_ms": 6407.63,
+     "plan_ms": 0.431,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 5460.293,
+     "plan_ms": 0.605,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 5460.293,
+     "plan_ms": 0.605,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 5460.293,
+     "plan_ms": 0.605,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 5633.072,
+     "plan_ms": 0.624,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 5011.176,
+     "plan_ms": 0.47,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 5460.293,
+     "plan_ms": 0.605,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 4
+  },
+  {
+   "q": 48,
+   "cluster": "('cast_info', 'movie_companies', 'movie_info', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'))|(('cast_info', 'role_id', 'EQ'), ('movie_info', 'info_type_id', 'EQ'))",
+   "n_tables": 4,
+   "methods": {
+    "HedgeCE": {
+     "exec_ms": 18521.324,
+     "plan_ms": 0.44,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 18521.324,
+     "plan_ms": 0.44,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 18521.324,
+     "plan_ms": 0.44,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 15750.512,
+     "plan_ms": 0.414,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 15750.512,
+     "plan_ms": 0.414,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 17526.834,
+     "plan_ms": 0.484,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 15750.512,
+     "plan_ms": 0.414,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 3
+  },
+  {
+   "q": 49,
+   "cluster": "('cast_info', 'movie_companies', 'movie_info', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'))|(('cast_info', 'role_id', 'EQ'), ('movie_info', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 4,
+   "methods": {
+    "MSCN": {
+     "exec_ms": 13429.15,
+     "plan_ms": 0.468,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 12633.096,
+     "plan_ms": 0.524,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 12633.096,
+     "plan_ms": 0.524,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 12251.151,
+     "plan_ms": 0.41,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 12251.151,
+     "plan_ms": 0.41,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 13035.644,
+     "plan_ms": 0.695,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 12633.096,
+     "plan_ms": 0.524,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 4
+  },
+  {
+   "q": 50,
+   "cluster": "('cast_info', 'movie_keyword', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('title', 'kind_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 3,
+   "methods": {
+    "MSCN": {
+     "exec_ms": 21417.984,
+     "plan_ms": 0.381,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 21417.984,
+     "plan_ms": 0.381,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 23087.161,
+     "plan_ms": 0.249,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 23087.161,
+     "plan_ms": 0.249,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 23087.161,
+     "plan_ms": 0.249,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 23087.161,
+     "plan_ms": 0.249,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 21417.984,
+     "plan_ms": 0.381,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 2
+  },
+  {
+   "q": 51,
+   "cluster": "('cast_info', 'movie_keyword', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('title', 'kind_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 3,
+   "methods": {
+    "PG16": {
+     "exec_ms": 9472.132,
+     "plan_ms": 0.23,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 9472.132,
+     "plan_ms": 0.23,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 11538.17,
+     "plan_ms": 0.267,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 11538.17,
+     "plan_ms": 0.267,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 11538.17,
+     "plan_ms": 0.267,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 11538.17,
+     "plan_ms": 0.267,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 11538.17,
+     "plan_ms": 0.267,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 2
+  },
+  {
+   "q": 52,
+   "cluster": "('movie_companies', 'movie_info', 'movie_keyword', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_companies', 'company_type_id', 'EQ'), ('movie_keyword', 'keyword_id', 'EQ'), ('title', 'production_year', 'GT'), ('title', 'production_year', 'LT'))",
+   "n_tables": 4,
+   "methods": {
+    "PG16": {
+     "exec_ms": 88.556,
+     "plan_ms": 0.457,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 88.556,
+     "plan_ms": 0.457,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 88.556,
+     "plan_ms": 0.457,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 88.556,
+     "plan_ms": 0.457,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 88.556,
+     "plan_ms": 0.457,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 88.556,
+     "plan_ms": 0.457,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 88.556,
+     "plan_ms": 0.457,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 1
+  },
+  {
+   "q": 53,
+   "cluster": "('movie_companies', 'movie_info', 'movie_keyword', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_companies', 'company_type_id', 'EQ'), ('movie_keyword', 'keyword_id', 'EQ'), ('title', 'production_year', 'GT'), ('title', 'production_year', 'LT'))",
+   "n_tables": 4,
+   "methods": {
+    "PG16": {
+     "exec_ms": 71.16,
+     "plan_ms": 0.394,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 71.16,
+     "plan_ms": 0.394,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 71.16,
+     "plan_ms": 0.394,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 71.16,
+     "plan_ms": 0.394,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 71.16,
+     "plan_ms": 0.394,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 71.16,
+     "plan_ms": 0.394,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 71.16,
+     "plan_ms": 0.394,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 1
+  },
+  {
+   "q": 54,
+   "cluster": "('movie_companies', 'movie_info', 'movie_keyword', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_companies', 'company_type_id', 'EQ'), ('movie_keyword', 'keyword_id', 'EQ'), ('title', 'production_year', 'GT'), ('title', 'production_year', 'LT'))",
+   "n_tables": 4,
+   "methods": {
+    "HedgeCE@PG": {
+     "exec_ms": 170.682,
+     "plan_ms": 0.464,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 136.12,
+     "plan_ms": 0.46,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 136.12,
+     "plan_ms": 0.46,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 136.12,
+     "plan_ms": 0.46,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 136.12,
+     "plan_ms": 0.46,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 136.12,
+     "plan_ms": 0.46,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 136.12,
+     "plan_ms": 0.46,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 2
+  },
+  {
+   "q": 55,
+   "cluster": "('movie_companies', 'movie_info', 'movie_info_idx', 'movie_keyword', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_info', 'info_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 5,
+   "methods": {
+    "PG16": {
+     "exec_ms": 3160.216,
+     "plan_ms": 0.897,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 2292.255,
+     "plan_ms": 1.339,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 2114.0,
+     "plan_ms": 0.785,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 2114.0,
+     "plan_ms": 0.785,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 1868.814,
+     "plan_ms": 1.145,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 1868.814,
+     "plan_ms": 1.145,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 4724.782,
+     "plan_ms": 2.242,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 5
+  },
+  {
+   "q": 56,
+   "cluster": "('movie_companies', 'movie_info', 'movie_info_idx', 'movie_keyword', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_info', 'info_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 5,
+   "methods": {
+    "PRICE": {
+     "exec_ms": 1673.204,
+     "plan_ms": 0.805,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 1673.204,
+     "plan_ms": 0.805,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 1488.978,
+     "plan_ms": 0.727,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 1488.978,
+     "plan_ms": 0.727,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 1488.978,
+     "plan_ms": 0.727,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 1788.789,
+     "plan_ms": 0.965,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 2512.152,
+     "plan_ms": 0.831,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 4
+  },
+  {
+   "q": 57,
+   "cluster": "('cast_info', 'movie_companies', 'movie_info', 'movie_keyword', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('cast_info', 'role_id', 'EQ'), ('movie_info', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 5,
+   "methods": {
+    "MSCN": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "PG16": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "TrueCard": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "HedgeCE": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "PRICE": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "FactorJoin": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    }
+   },
+   "n_distinct_plans": 7
+  },
+  {
+   "q": 58,
+   "cluster": "('cast_info', 'movie_companies', 'movie_info', 'movie_keyword', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('cast_info', 'role_id', 'EQ'), ('movie_companies', 'company_id', 'EQ'), ('movie_info', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 5,
+   "methods": {
+    "PRICE": {
+     "exec_ms": 25.199,
+     "plan_ms": 0.808,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 25.199,
+     "plan_ms": 0.808,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 104.382,
+     "plan_ms": 0.824,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 32.403,
+     "plan_ms": 0.897,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 30.302,
+     "plan_ms": 0.835,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 432.427,
+     "plan_ms": 0.77,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 33.5,
+     "plan_ms": 0.826,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 6
+  },
+  {
+   "q": 59,
+   "cluster": "('cast_info', 'movie_companies', 'movie_info', 'movie_keyword', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('cast_info', 'role_id', 'EQ'), ('movie_info', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 5,
+   "methods": {
+    "PG16": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "TrueCard": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "MSCN": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "PRICE": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "HedgeCE": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "FactorJoin": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    }
+   },
+   "n_distinct_plans": 6
+  },
+  {
+   "q": 60,
+   "cluster": "('cast_info', 'movie_info', 'movie_info_idx', 'movie_keyword', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_info', 'info_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'))",
+   "n_tables": 5,
+   "methods": {
+    "PRICE": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "TrueCard": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "MSCN": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "HedgeCE": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "PG16": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "FactorJoin": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    }
+   },
+   "n_distinct_plans": 6
+  },
+  {
+   "q": 61,
+   "cluster": "('cast_info', 'movie_info', 'movie_info_idx', 'movie_keyword', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_info', 'info_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 5,
+   "methods": {
+    "PG16": {
+     "exec_ms": 3487.045,
+     "plan_ms": 0.73,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 3487.045,
+     "plan_ms": 0.73,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 3487.045,
+     "plan_ms": 0.73,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 5318.508,
+     "plan_ms": 0.782,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 5318.508,
+     "plan_ms": 0.782,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 4770.707,
+     "plan_ms": 0.995,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 9121.883,
+     "plan_ms": 0.928,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 4
+  },
+  {
+   "q": 62,
+   "cluster": "('cast_info', 'movie_info_idx', 'movie_keyword', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'kind_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 4,
+   "methods": {
+    "PG16": {
+     "exec_ms": 7220.45,
+     "plan_ms": 0.459,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 7220.45,
+     "plan_ms": 0.459,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 7220.45,
+     "plan_ms": 0.459,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 10556.154,
+     "plan_ms": 0.455,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 10556.154,
+     "plan_ms": 0.455,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 10556.154,
+     "plan_ms": 0.455,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 11090.363,
+     "plan_ms": 0.407,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 3
+  },
+  {
+   "q": 63,
+   "cluster": "('cast_info', 'movie_info_idx', 'movie_keyword', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'kind_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 4,
+   "methods": {
+    "HedgeCE": {
+     "exec_ms": 6937.983,
+     "plan_ms": 0.417,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 6937.983,
+     "plan_ms": 0.417,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 6705.322,
+     "plan_ms": 0.414,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 4508.92,
+     "plan_ms": 0.368,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 4508.92,
+     "plan_ms": 0.368,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 4508.92,
+     "plan_ms": 0.368,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 7682.257,
+     "plan_ms": 0.551,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 4
+  },
+  {
+   "q": 64,
+   "cluster": "('movie_companies', 'movie_info', 'movie_keyword', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_companies', 'company_type_id', 'EQ'), ('movie_keyword', 'keyword_id', 'EQ'), ('title', 'production_year', 'EQ'))",
+   "n_tables": 4,
+   "methods": {
+    "PG16": {
+     "exec_ms": 30.662,
+     "plan_ms": 0.365,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 30.662,
+     "plan_ms": 0.365,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 30.662,
+     "plan_ms": 0.365,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 30.662,
+     "plan_ms": 0.365,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 30.662,
+     "plan_ms": 0.365,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 30.662,
+     "plan_ms": 0.365,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 30.662,
+     "plan_ms": 0.365,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 1
+  },
+  {
+   "q": 65,
+   "cluster": "('movie_companies', 'movie_info', 'movie_info_idx', 'movie_keyword', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_info', 'info_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 5,
+   "methods": {
+    "HedgeCE": {
+     "exec_ms": 5388.274,
+     "plan_ms": 0.783,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 5388.274,
+     "plan_ms": 0.783,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 5212.612,
+     "plan_ms": 0.793,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 6026.358,
+     "plan_ms": 0.795,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 4676.942,
+     "plan_ms": 1.012,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 7656.439,
+     "plan_ms": 0.722,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 6309.486,
+     "plan_ms": 0.73,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 6
+  },
+  {
+   "q": 66,
+   "cluster": "('movie_companies', 'movie_info', 'movie_info_idx', 'movie_keyword', 'title')|(('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_info', 'info_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 5,
+   "methods": {
+    "PG16": {
+     "exec_ms": 5060.119,
+     "plan_ms": 0.747,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 3248.885,
+     "plan_ms": 0.819,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 3033.022,
+     "plan_ms": 0.786,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 3368.789,
+     "plan_ms": 0.8,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 3503.44,
+     "plan_ms": 0.885,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 3503.44,
+     "plan_ms": 0.885,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 4982.453,
+     "plan_ms": 0.819,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 6
+  },
+  {
+   "q": 67,
+   "cluster": "('cast_info', 'movie_companies', 'movie_info', 'movie_keyword', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('cast_info', 'role_id', 'EQ'), ('movie_info', 'info_type_id', 'EQ'), ('movie_keyword', 'keyword_id', 'EQ'), ('title', 'production_year', 'GT'), ('title', 'production_year', 'LT'))",
+   "n_tables": 5,
+   "methods": {
+    "PG16": {
+     "exec_ms": 2073.592,
+     "plan_ms": 0.702,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 228.161,
+     "plan_ms": 0.846,
+     "timed_out": false
+    },
+    "MSCN": {
+     "exec_ms": 228.161,
+     "plan_ms": 0.846,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 228.161,
+     "plan_ms": 0.846,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 159.228,
+     "plan_ms": 0.837,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 159.228,
+     "plan_ms": 0.837,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 160.808,
+     "plan_ms": 0.775,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 4
+  },
+  {
+   "q": 68,
+   "cluster": "('cast_info', 'movie_companies', 'movie_info', 'movie_keyword', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_companies', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('cast_info', 'role_id', 'EQ'), ('movie_info', 'info_type_id', 'EQ'), ('movie_keyword', 'keyword_id', 'EQ'), ('title', 'production_year', 'GT'), ('title', 'production_year', 'LT'))",
+   "n_tables": 5,
+   "methods": {
+    "MSCN": {
+     "exec_ms": 60.367,
+     "plan_ms": 0.815,
+     "timed_out": false
+    },
+    "HedgeCE": {
+     "exec_ms": 60.367,
+     "plan_ms": 0.815,
+     "timed_out": false
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 60.367,
+     "plan_ms": 0.815,
+     "timed_out": false
+    },
+    "PRICE": {
+     "exec_ms": 43.951,
+     "plan_ms": 0.865,
+     "timed_out": false
+    },
+    "TrueCard": {
+     "exec_ms": 43.951,
+     "plan_ms": 0.865,
+     "timed_out": false
+    },
+    "PG16": {
+     "exec_ms": 552.613,
+     "plan_ms": 0.859,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 50.8,
+     "plan_ms": 0.768,
+     "timed_out": false
+    }
+   },
+   "n_distinct_plans": 4
+  },
+  {
+   "q": 69,
+   "cluster": "('cast_info', 'movie_info', 'movie_info_idx', 'movie_keyword', 'title')|(('cast_info', 'movie_id', 'title', 'id'), ('movie_info', 'movie_id', 'title', 'id'), ('movie_info_idx', 'movie_id', 'title', 'id'), ('movie_keyword', 'movie_id', 'title', 'id'))|(('movie_info', 'info_type_id', 'EQ'), ('movie_info_idx', 'info_type_id', 'EQ'), ('title', 'production_year', 'GT'))",
+   "n_tables": 5,
+   "methods": {
+    "PRICE": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "MSCN": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "HedgeCE": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "HedgeCE@PG": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "TrueCard": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    },
+    "PG16": {
+     "exec_ms": 28363.485,
+     "plan_ms": 0.662,
+     "timed_out": false
+    },
+    "FactorJoin": {
+     "exec_ms": 30000.0,
+     "plan_ms": 0.0,
+     "timed_out": true,
+     "error": "canceling statement due to statement timeout\n"
+    }
+   },
+   "n_distinct_plans": 3
+  }
+ ]
+}

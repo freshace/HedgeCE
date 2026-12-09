@@ -1,0 +1,26 @@
+{
+  "dataset": "stats",
+  "n": 2749,
+  "PRICE": {
+    "covered": 2749,
+    "n": 2749,
+    "max_abs_diff": 1.9073486683396368e-06,
+    "passed": true,
+    "errors": {}
+  },
+  "MSCN": {
+    "covered": 2749,
+    "n": 2749,
+    "max_abs_diff": 0.0,
+    "passed": true,
+    "errors": {}
+  },
+  "pythonhashseed": "random",
+  "FactorJoin": {
+    "covered": 2749,
+    "n": 2749,
+    "max_abs_diff": 0.0,
+    "passed": true,
+    "errors": {}
+  }
+}
